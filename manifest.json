@@ -1,7 +1,7 @@
 {
   "name": "NuvioSentinel Reviewed",
   "version": "1.0.20261228",
-  "description": "Reviewed, pinned, licensed providers (26). Revision 22d3a59bd781.",
+  "description": "Reviewed, pinned, licensed providers (26). Revision b0c7043acbd2.",
   "author": "NuvioSentinel",
   "scrapers": [
     {
@@ -522,7 +522,7 @@
     }
   ],
   "sentinel": {
-    "revision": "22d3a59bd781",
-    "generatedAt": "2026-12-28T21:38:59.001Z"
+    "revision": "b0c7043acbd2",
+    "generatedAt": "2026-12-28T22:05:01.093Z"
   }
 }
