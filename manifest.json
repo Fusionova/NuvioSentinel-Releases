@@ -1,0 +1,528 @@
+{
+  "name": "NuvioSentinel Reviewed",
+  "version": "1.0.20261228",
+  "description": "Reviewed, pinned, licensed providers (26). Revision 22d3a59bd781.",
+  "author": "NuvioSentinel",
+  "scrapers": [
+    {
+      "id": "moviesdrive",
+      "name": "MoviesDrive",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/moviesdrive.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "4khdhub",
+      "name": "4KHDHub",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.2",
+      "filename": "code/P02/providers/4khdhub.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "hdhub4u",
+      "name": "HDHub4u",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.1.0",
+      "filename": "code/P02/providers/hdhub4u.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "vegamovies",
+      "name": "VegaMovies",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/vegamovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "castle",
+      "name": "Castle",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/castle.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "anizone",
+      "name": "AniZone",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/anizone.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "moviebox",
+      "name": "MovieBox",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.1.0",
+      "filename": "code/P02/providers/moviebox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "movix-vf",
+      "name": "Movix VF",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/movix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "fr"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "topcartoons",
+      "name": "TopCartoons",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/topcartoons.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "torrentio",
+      "name": "Torrentio",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/torrentio.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "vidrock",
+      "name": "VidRock",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/vidrock.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "animeworld",
+      "name": "AnimeWorld",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/animeworld.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "animesalt",
+      "name": "AnimeSalt",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/animesalt.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "anizen",
+      "name": "AniZen",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/anizen.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "anikage",
+      "name": "AniKage",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "2.4.0",
+      "filename": "code/P02/providers/anikage.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "gokuhd",
+      "name": "GokuHD",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/gokuhd.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ja"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "animesky",
+      "name": "AnimeSky",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/animesky.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "en",
+        "ja"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "P09-hdhub4u",
+      "name": "HDHub4u",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.1.0",
+      "filename": "code/P09/providers/hdhub4u.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "redflix",
+      "name": "RedFlix",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/redflix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "kurage",
+      "name": "Kurage",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/kurage.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.1",
+      "filename": "code/P09/providers/moviesmod.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/reanime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "einthusan",
+      "name": "Einthusan",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/einthusan.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn",
+        "bn",
+        "mr",
+        "pa"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "2.1.0",
+      "filename": "code/P23/providers/vidlink.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "tamilmv",
+      "name": "TamilMV",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/tamilmv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "formats": []
+    },
+    {
+      "id": "xdmovies",
+      "name": "XDmovies",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/xdmovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": []
+    }
+  ],
+  "sentinel": {
+    "revision": "22d3a59bd781",
+    "generatedAt": "2026-12-28T21:38:59.001Z"
+  }
+}
