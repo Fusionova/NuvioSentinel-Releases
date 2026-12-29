@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "261d7a6f800d",
+  "revision": "ab6ee48e900d",
   "scope": "SECURITY_REVIEW_METADATA_ONLY_NOT_INSTALLABLE",
   "providers": [
     {
@@ -572,6 +572,13 @@
     },
     {
       "sourceId": "P05",
+      "entryId": "aniarsiv",
+      "sha256": "d1bb892ac4c34823a87eb5b7e87d0b586557ba6aa6a862b57fd65bfd32d1ef5c",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/aniarsiv.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
       "entryId": "animeler",
       "sha256": "bc9e8c1cda8e718802fe73ceed3311f18dd2aab8d978a400e9a8bb3f4044be70",
       "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/animeler.js",
@@ -586,9 +593,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "asyadizileriizle",
-      "sha256": "e1d33c02c5b80e51da3762ced39df699306973cdfd982105ec1e59b24ca2d3e0",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyadizileriizle.js",
+      "entryId": "asyadizi",
+      "sha256": "fccd52cddab7442be4a02ad558e04ba648ce43fbc49e8f301ef3bc0846db5b78",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyadizi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
