@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-b347ab7c5ccf2be59e3b1ced",
+      "type": "tv",
+      "name": "Hrt2",
+      "description": "IPTV-org playlist · HR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-10f4ac9a50276e5121f04a3e",
+      "type": "tv",
+      "name": "Hrt3",
+      "description": "IPTV-org playlist · HR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-de373dd1ddf0429191cd30ca",
+      "type": "tv",
+      "name": "Hrt4",
+      "description": "IPTV-org playlist · HR · Playback not verified"
+    }
+  ]
+}

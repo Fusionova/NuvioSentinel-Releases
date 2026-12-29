@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-ca3b99e4af9169cff0ad8151",
+      "type": "tv",
+      "name": "Egykertv",
+      "description": "IPTV-org playlist · HU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-508f6cbace22f7f533eb1315",
+      "type": "tv",
+      "name": "Ewtnbonumtv",
+      "description": "IPTV-org playlist · HU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c5b9d1cd146d226ebe0ef977",
+      "type": "tv",
+      "name": "Hangulattv",
+      "description": "IPTV-org playlist · HU · Playback not verified"
+    }
+  ]
+}

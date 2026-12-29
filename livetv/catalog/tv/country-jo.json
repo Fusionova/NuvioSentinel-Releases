@@ -1,0 +1,58 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-209b8146e6af102fa280dadd",
+      "type": "tv",
+      "name": "Altaghiertv",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2610e14985d5eac3e6ddf0e2",
+      "type": "tv",
+      "name": "Jordanarchive",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-413f9b0f2e04791fd055a4cd",
+      "type": "tv",
+      "name": "Jordancomedy",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4c886c19f2afc2c3784cb8c6",
+      "type": "tv",
+      "name": "Jordandrama",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-53aa4704094816c6fed98cab",
+      "type": "tv",
+      "name": "Jordankitchen",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-12210d420ceda966f57e5739",
+      "type": "tv",
+      "name": "Jordansongs",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3a4c10362edfc56f690ebe9b",
+      "type": "tv",
+      "name": "Jordansport",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0bbc0290b1fa20bca82449ed",
+      "type": "tv",
+      "name": "Jordantourism",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4f56f0768be7c84dfee5ee04",
+      "type": "tv",
+      "name": "Jordantv",
+      "description": "IPTV-org playlist · JO · Playback not verified"
+    }
+  ]
+}

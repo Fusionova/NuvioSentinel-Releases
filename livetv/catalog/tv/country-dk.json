@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-b7f336282d2497f71c3391ff",
+      "type": "tv",
+      "name": "Drramasjang",
+      "description": "IPTV-org playlist · DK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f9ed062177e5f2d0b16df31e",
+      "type": "tv",
+      "name": "Tv2bornholm",
+      "description": "IPTV-org playlist · DK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f6746150c492f78b5d163ab6",
+      "type": "tv",
+      "name": "Tvfromthedanishparliament",
+      "description": "IPTV-org playlist · DK · Playback not verified"
+    }
+  ]
+}

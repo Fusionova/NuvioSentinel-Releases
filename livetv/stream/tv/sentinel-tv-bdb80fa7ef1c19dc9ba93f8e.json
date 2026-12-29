@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Tamtv",
+      "title": "Reviewed playlist link · rights unverified",
+      "url": "https://rtmp.tamtv.com.ve/tmp_hls/stream/index.m3u8"
+    }
+  ]
+}

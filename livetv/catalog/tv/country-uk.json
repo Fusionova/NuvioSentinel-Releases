@@ -1,0 +1,52 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-65d9bb9122670a0eeb232c3a",
+      "type": "tv",
+      "name": "Aathavantv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e8d163e58742f8b815d9477c",
+      "type": "tv",
+      "name": "Bbcnews · Europe",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5a0672135ab05c308aa1b833",
+      "type": "tv",
+      "name": "Englishclubtv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2763fd3624f2ca056c67fa9a",
+      "type": "tv",
+      "name": "Godtv · Asia",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9070e65e4d74b08ffb7421af",
+      "type": "tv",
+      "name": "Nollyafrica",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9dfb730f9fdd45d1207729b0",
+      "type": "tv",
+      "name": "Setarehtv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-988fc52f8204b968d37f9aab",
+      "type": "tv",
+      "name": "Teletubbies",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f1be553637241d82f590142e",
+      "type": "tv",
+      "name": "Zeeone · French",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-7cd708a0efb8903ba02dec5f",
+      "type": "tv",
+      "name": "Farraplay",
+      "description": "IPTV-org playlist · PY · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-10a179b3b0a37a4f603952f5",
+      "type": "tv",
+      "name": "Megatv",
+      "description": "IPTV-org playlist · PY · Playback not verified"
+    }
+  ]
+}

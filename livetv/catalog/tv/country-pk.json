@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-11dab7a5a11c880fcd0c6473",
+      "type": "tv",
+      "name": "Madanichannelenglish",
+      "description": "IPTV-org playlist · PK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e95afbbe578257caab22856c",
+      "type": "tv",
+      "name": "Madanichannelurdu",
+      "description": "IPTV-org playlist · PK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-49e0862ff11d4e595de74a7e",
+      "type": "tv",
+      "name": "Pmitv",
+      "description": "IPTV-org playlist · PK · Playback not verified"
+    }
+  ]
+}

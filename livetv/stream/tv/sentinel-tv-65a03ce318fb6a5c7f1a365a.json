@@ -1,0 +1,9 @@
+{
+  "streams": [
+    {
+      "name": "Taltv",
+      "title": "Reviewed playlist link · rights unverified",
+      "url": "https://mediaserver1.castpin.com/hls/taltv/index.m3u8"
+    }
+  ]
+}

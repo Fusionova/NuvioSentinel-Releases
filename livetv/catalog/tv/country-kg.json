@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-0010ed72f1d9707f3cdf7864",
+      "type": "tv",
+      "name": "Balastan",
+      "description": "IPTV-org playlist · KG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-40a545070a1cfba802449be1",
+      "type": "tv",
+      "name": "Madaniyat",
+      "description": "IPTV-org playlist · KG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8257ae0f678ce8f64993e602",
+      "type": "tv",
+      "name": "Utrk",
+      "description": "IPTV-org playlist · KG · Playback not verified"
+    }
+  ]
+}

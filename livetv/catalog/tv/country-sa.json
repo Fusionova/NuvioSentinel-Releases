@@ -1,0 +1,34 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-42c572fde79603caceff9bd9",
+      "type": "tv",
+      "name": "Alwesamtv",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5ac74605b9b44f52aa2f958f",
+      "type": "tv",
+      "name": "Iqraaafricaeurope",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-eea7a58b8dec779358d6bb04",
+      "type": "tv",
+      "name": "Iqraaarabic",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e0e083696a0ec0eba5703ffa",
+      "type": "tv",
+      "name": "Iqraaquran",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-ac9db6d98885856138392e34",
+      "type": "tv",
+      "name": "Rashidalmajed",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    }
+  ]
+}

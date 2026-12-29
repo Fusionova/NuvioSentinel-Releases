@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-5169be01c54c2fa905fb2b1f",
+      "type": "tv",
+      "name": "Kurirtv",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b65b2918a3e290e4c5642d5a",
+      "type": "tv",
+      "name": "Rtvnovipazar",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d14c2032ca6e7e2ec36a3b45",
+      "type": "tv",
+      "name": "Supertvsmederevo",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    }
+  ]
+}

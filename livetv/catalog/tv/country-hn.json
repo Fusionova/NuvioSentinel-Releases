@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-f5637017ab3aa5c2f581fddb",
+      "type": "tv",
+      "name": "Avivatv",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-620d9913fd5406d64fc91518",
+      "type": "tv",
+      "name": "Aztecahonduras",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a9acd2c766701466f6bf9d7a",
+      "type": "tv",
+      "name": "Canal5ellider",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-06aeeeda26c97c8b57a88982",
+      "type": "tv",
+      "name": "Unahutv",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    }
+  ]
+}

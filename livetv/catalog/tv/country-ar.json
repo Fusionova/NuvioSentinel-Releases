@@ -1,0 +1,46 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-285183989b6660284e12b2c7",
+      "type": "tv",
+      "name": "Airedesantafe",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3be63eadb3e4c269c2a6726c",
+      "type": "tv",
+      "name": "Argentinisimasatelital",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6417eb09d7b128f6d03a7991",
+      "type": "tv",
+      "name": "Garagetvlatinamerica",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e82f0a8d9191106c78c8095d",
+      "type": "tv",
+      "name": "La100",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-111c887f6b2446a5da6d7111",
+      "type": "tv",
+      "name": "Radiosublimegraciatv",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dd41c75335e810765596850f",
+      "type": "tv",
+      "name": "Thecabbinfm",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-252c655749ec64a566d5c3a2",
+      "type": "tv",
+      "name": "Vtv",
+      "description": "IPTV-org playlist · AR · Playback not verified"
+    }
+  ]
+}

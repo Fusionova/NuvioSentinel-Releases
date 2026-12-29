@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-045e8af6b6424ca9099928b8",
+      "type": "tv",
+      "name": "Aparttv",
+      "description": "IPTV-org playlist · LU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8ea7cf8e4b349a50b8093449",
+      "type": "tv",
+      "name": "Dudelangetv",
+      "description": "IPTV-org playlist · LU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8060241a6230a802c7a96ef7",
+      "type": "tv",
+      "name": "Mierschtv",
+      "description": "IPTV-org playlist · LU · Playback not verified"
+    }
+  ]
+}

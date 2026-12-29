@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-2786ae3247ce3a7a122a476f",
+      "type": "tv",
+      "name": "Atlantictv",
+      "description": "IPTV-org playlist · TT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4930880697aa64462653b417",
+      "type": "tv",
+      "name": "Riddimhopetv",
+      "description": "IPTV-org playlist · TT · Playback not verified"
+    }
+  ]
+}

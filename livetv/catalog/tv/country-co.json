@@ -1,0 +1,118 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-dab76e905f5570fffacf64aa",
+      "type": "tv",
+      "name": "Atvcolombia",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dd19c482c948ae63d4d60d02",
+      "type": "tv",
+      "name": "Bluradio",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3c500275faea7498cf69adc4",
+      "type": "tv",
+      "name": "Bumtelevision",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-df74150a00b83bc250bed54c",
+      "type": "tv",
+      "name": "Canal8tvplus",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f64e6a50e91ed4b8dacd9f63",
+      "type": "tv",
+      "name": "Canalcalimatv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6bcf946f9f961dd0972728a2",
+      "type": "tv",
+      "name": "Canalmastelevision",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d8196bc6e98bb7a026bab077",
+      "type": "tv",
+      "name": "Canalnets",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0cc5aa4d53ecbbc6e96e91a9",
+      "type": "tv",
+      "name": "Cncbugavision",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1fb6378b6adb168f901a05ea",
+      "type": "tv",
+      "name": "Cncsantanderdequilichao",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8c362b826b7e96a2b9e8e218",
+      "type": "tv",
+      "name": "Eureka",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2864553fc630fc260b1290f9",
+      "type": "tv",
+      "name": "Frecuenciaftv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1603223a539029821d0098d2",
+      "type": "tv",
+      "name": "Lamoradaradiotv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4e8802167dcc7929f59a9999",
+      "type": "tv",
+      "name": "Masmusicafm",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9bce7557cd4b7e1aad4c478b",
+      "type": "tv",
+      "name": "Noticiero90minutos",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c7d94cdf97329a7911a3f8b7",
+      "type": "tv",
+      "name": "Origenchannel",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-39a37f1035864c6a8d057227",
+      "type": "tv",
+      "name": "Radiolakalle969fmbogota",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4f48f5e170a99d43ff475309",
+      "type": "tv",
+      "name": "Suramtv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e7b988cc12b34c06f1d27344",
+      "type": "tv",
+      "name": "Tvrivera",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c50af09a039b1a02b96bdc3a",
+      "type": "tv",
+      "name": "Veotelevision",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    }
+  ]
+}

@@ -1,0 +1,82 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-150e1027b43d83744b7885bc",
+      "type": "tv",
+      "name": "Dmf",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-fc76040cd6377486c5826817",
+      "type": "tv",
+      "name": "Dw · English",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-955290acf4f99988a0d1059f",
+      "type": "tv",
+      "name": "Erztvstollberg",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6bd26625025c51e643d43ddd",
+      "type": "tv",
+      "name": "Grjngowesternmovies",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-770bb6fcea732428d8f5695e",
+      "type": "tv",
+      "name": "Istuff",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c3b35b5a038eda43bee822cf",
+      "type": "tv",
+      "name": "Labor14",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1fa82b51722787effb1d5ebd",
+      "type": "tv",
+      "name": "Magentamusik360",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d759cb2765df4dd023f9b6e6",
+      "type": "tv",
+      "name": "Parlamentsfernsehen1",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b08f63fcb9b1d716d9a6caf0",
+      "type": "tv",
+      "name": "Rbbfernsehen",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3906c9bbad089e3956975199",
+      "type": "tv",
+      "name": "Sachsenfernsehenchemnitz",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6ae11d656727e33a2e9578bc",
+      "type": "tv",
+      "name": "Sat1gold",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0f61bcdf0bff3ee25d43dc90",
+      "type": "tv",
+      "name": "Tva",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-594a5b4a57b06823a2411161",
+      "type": "tv",
+      "name": "Wdrfernsehen · Koln",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    }
+  ]
+}

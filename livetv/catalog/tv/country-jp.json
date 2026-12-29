@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-5640ea8bd7873898a65ae848",
+      "type": "tv",
+      "name": "Nhkworldjapan",
+      "description": "IPTV-org playlist · JP · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b8bd231b1ece2999166d0c45",
+      "type": "tv",
+      "name": "Weathernews",
+      "description": "IPTV-org playlist · JP · Playback not verified"
+    }
+  ]
+}

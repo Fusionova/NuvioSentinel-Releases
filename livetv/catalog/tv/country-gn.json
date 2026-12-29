@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-41e6ded3410b3c1b40814f22",
+      "type": "tv",
+      "name": "Guineetv1",
+      "description": "IPTV-org playlist · GN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-527f1e9ecd6b01b99c483870",
+      "type": "tv",
+      "name": "Ibmsoultv",
+      "description": "IPTV-org playlist · GN · Playback not verified"
+    }
+  ]
+}

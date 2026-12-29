@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-5f67cd442b7192bb95f64685",
+      "type": "tv",
+      "name": "Canal9",
+      "description": "IPTV-org playlist · CH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-85f334627d2b2ad23f0eda29",
+      "type": "tv",
+      "name": "Carac3",
+      "description": "IPTV-org playlist · CH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f31fb0062e348d7e77756a1e",
+      "type": "tv",
+      "name": "Radiodiscounttv",
+      "description": "IPTV-org playlist · CH · Playback not verified"
+    }
+  ]
+}

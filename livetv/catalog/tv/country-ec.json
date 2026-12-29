@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-38c74a06b4409cea284dd2d4",
+      "type": "tv",
+      "name": "Ecuavisa · Guayaquil",
+      "description": "IPTV-org playlist · EC · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-55c0d4963d040359722a095d",
+      "type": "tv",
+      "name": "Educatv",
+      "description": "IPTV-org playlist · EC · Playback not verified"
+    }
+  ]
+}

@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "Vyas",
-      "title": "Public live feed",
-      "url": "https://playhls.media.nic.in/hls/live/vyas/vyas.m3u8"
-    }
-  ]
-}

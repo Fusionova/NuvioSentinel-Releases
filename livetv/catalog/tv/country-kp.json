@@ -1,0 +1,22 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-1db04e79446ba99f0d2c5859",
+      "type": "tv",
+      "name": "Koreancentraltelevision",
+      "description": "IPTV-org playlist · KP · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cce64e51495b65b16aa4c27a",
+      "type": "tv",
+      "name": "Ryongnamsantelevision",
+      "description": "IPTV-org playlist · KP · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-7408a2ed3dce0c4df6ea606a",
+      "type": "tv",
+      "name": "Sportstelevision",
+      "description": "IPTV-org playlist · KP · Playback not verified"
+    }
+  ]
+}

@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-de912bee1d99b69bf425ee45",
+      "type": "tv",
+      "name": "Blueskytv",
+      "description": "IPTV-org playlist · GR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-991a45e6df5c10607a27ce0c",
+      "type": "tv",
+      "name": "Enachannel",
+      "description": "IPTV-org playlist · GR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4f2c9ee6e98f6b62b623f9ce",
+      "type": "tv",
+      "name": "Eurotv",
+      "description": "IPTV-org playlist · GR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-db55b4aeffc07b498f1d0e10",
+      "type": "tv",
+      "name": "Kontrachannel",
+      "description": "IPTV-org playlist · GR · Playback not verified"
+    }
+  ]
+}

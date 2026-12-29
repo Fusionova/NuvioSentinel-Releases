@@ -1,0 +1,46 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-8d5e8e2f58f66763e79adb4c",
+      "type": "tv",
+      "name": "Foxsportsnews",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a0dea1fef60fa9cf23b9707e",
+      "type": "tv",
+      "name": "News24",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-43e6f4d9e50691230bb1a1ab",
+      "type": "tv",
+      "name": "News24weather",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b8eb86a98eb1a85edf917b1b",
+      "type": "tv",
+      "name": "News24world",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3ca79c5f7b4cc3a0c0799bd8",
+      "type": "tv",
+      "name": "Skyracing1",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b8e37001c48142076c5c8fe1",
+      "type": "tv",
+      "name": "Skyracing2",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6adaa304148f77cd0decdf94",
+      "type": "tv",
+      "name": "Weatherspy",
+      "description": "IPTV-org playlist · AU · Playback not verified"
+    }
+  ]
+}

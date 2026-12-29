@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "France 24 (Spanish)",
-      "title": "Public live feed",
-      "url": "https://live.france24.com/hls/live/2037220-b/F24_ES_HI_HLS/master_5000.m3u8"
-    }
-  ]
-}

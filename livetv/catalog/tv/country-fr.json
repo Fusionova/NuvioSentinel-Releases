@@ -1,0 +1,64 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-18bb583c97241a7d30a379aa",
+      "type": "tv",
+      "name": "4kurd",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cc4815865dcd3ce0605fb3d9",
+      "type": "tv",
+      "name": "Africanewsenglish",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-84f784b47f5788d10dfb2799",
+      "type": "tv",
+      "name": "Africanewsfrench",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6413661c3d12df1cc849dd00",
+      "type": "tv",
+      "name": "Cinewestern",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9a470ede314ff529d029c90c",
+      "type": "tv",
+      "name": "Euronewsgreek",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-116d9a2e1f675aa55e8c05ae",
+      "type": "tv",
+      "name": "Euronewshungarian",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5fbfc2b22ca830e85d40a1ff",
+      "type": "tv",
+      "name": "Euronewsrussian",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9e466ce87c8551558982b38a",
+      "type": "tv",
+      "name": "Qwesttv",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-76240fa8f47c3a7450e5a666",
+      "type": "tv",
+      "name": "Tv5mondechefs",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1221a09cf6e605580c95b4f2",
+      "type": "tv",
+      "name": "Tv7colmar",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    }
+  ]
+}

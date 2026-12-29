@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-af12a1bc77f5e6032ad702a3",
+      "type": "tv",
+      "name": "Ocko",
+      "description": "IPTV-org playlist · CZ · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c284264eb89ed7d53cd4b47d",
+      "type": "tv",
+      "name": "Ockoblack",
+      "description": "IPTV-org playlist · CZ · Playback not verified"
+    }
+  ]
+}

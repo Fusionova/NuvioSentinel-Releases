@@ -1,5 +1,5 @@
 {
-  "schema": 1,
+  "schema": 2,
   "sources": [
     {
       "id": "india",
@@ -16,14 +16,24 @@
     "rows": 11962,
     "malformed": 0,
     "unsupportedDirective": 788,
-    "unsafeUrl": 3483,
-    "unverifiedOrigin": 7685,
-    "dnsRejected": 0,
-    "duplicates": 2,
-    "variantLimit": 0,
-    "approvedStreams": 4,
-    "approvedChannels": 4
+    "unsafeUrl": 3520,
+    "unsupportedFormat": 38,
+    "dnsRejected": 282,
+    "duplicates": 178,
+    "aiFlagged": 0,
+    "aiPending": 6324,
+    "approvedStreams": 832,
+    "approvedChannels": 831
+  },
+  "ai": {
+    "origins": 2686,
+    "approved": 327,
+    "flagged": 0,
+    "pending": 2359,
+    "calls": 6,
+    "cached": 287,
+    "reviewed": 40
   },
   "mediaPlayback": "NOT_TESTED",
-  "scope": "reviewed_public_source_subset"
+  "scope": "data_security_review_content_rights_unverified"
 }

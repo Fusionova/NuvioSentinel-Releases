@@ -1,8 +1,8 @@
 {
   "id": "org.fusionova.sentinel.livetv",
-  "version": "1.0.0",
+  "version": "2.0.0",
   "name": "Sentinel Live TV",
-  "description": "Reviewed public live TV feeds. Direct playback, no client-side plugin code.",
+  "description": "Data-only security-reviewed IPTV links. Availability and rights not verified. No local plugin code.",
   "types": [
     "tv"
   ],
@@ -17,13 +17,13 @@
   "catalogs": [
     {
       "type": "tv",
-      "id": "all",
-      "name": "Live TV"
+      "id": "india",
+      "name": "India Live TV"
     },
     {
       "type": "tv",
-      "id": "india",
-      "name": "India Live TV"
+      "id": "india-2",
+      "name": "India Live TV 2"
     },
     {
       "type": "tv",
@@ -32,8 +32,508 @@
     },
     {
       "type": "tv",
-      "id": "news",
-      "name": "Live News"
+      "id": "international-2",
+      "name": "International Live TV 2"
+    },
+    {
+      "type": "tv",
+      "id": "international-3",
+      "name": "International Live TV 3"
+    },
+    {
+      "type": "tv",
+      "id": "international-4",
+      "name": "International Live TV 4"
+    },
+    {
+      "type": "tv",
+      "id": "international-5",
+      "name": "International Live TV 5"
+    },
+    {
+      "type": "tv",
+      "id": "international-6",
+      "name": "International Live TV 6"
+    },
+    {
+      "type": "tv",
+      "id": "international-7",
+      "name": "International Live TV 7"
+    },
+    {
+      "type": "tv",
+      "id": "country-ae",
+      "name": "AE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-al",
+      "name": "AL Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ar",
+      "name": "AR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-au",
+      "name": "AU Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-az",
+      "name": "AZ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ba",
+      "name": "BA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bd",
+      "name": "BD Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-be",
+      "name": "BE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bf",
+      "name": "BF Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bg",
+      "name": "BG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bj",
+      "name": "BJ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bo",
+      "name": "BO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-bq",
+      "name": "BQ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-br",
+      "name": "BR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ca",
+      "name": "CA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cg",
+      "name": "CG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ch",
+      "name": "CH Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cl",
+      "name": "CL Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cn",
+      "name": "CN Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-co",
+      "name": "CO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cr",
+      "name": "CR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cw",
+      "name": "CW Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-cz",
+      "name": "CZ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-de",
+      "name": "DE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-dk",
+      "name": "DK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-do",
+      "name": "DO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ec",
+      "name": "EC Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-er",
+      "name": "ER Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-es",
+      "name": "ES Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-fr",
+      "name": "FR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-gn",
+      "name": "GN Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-gr",
+      "name": "GR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-gt",
+      "name": "GT Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-hk",
+      "name": "HK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-hn",
+      "name": "HN Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-hr",
+      "name": "HR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-hu",
+      "name": "HU Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-id",
+      "name": "ID Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-il",
+      "name": "IL Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-iq",
+      "name": "IQ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ir",
+      "name": "IR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-is",
+      "name": "IS Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-it",
+      "name": "IT Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-jo",
+      "name": "JO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-jp",
+      "name": "JP Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ke",
+      "name": "KE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-kg",
+      "name": "KG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-kh",
+      "name": "KH Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-kp",
+      "name": "KP Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-kr",
+      "name": "KR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-lc",
+      "name": "LC Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-lk",
+      "name": "LK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-lt",
+      "name": "LT Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-lu",
+      "name": "LU Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-lv",
+      "name": "LV Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-md",
+      "name": "MD Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ml",
+      "name": "ML Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-mw",
+      "name": "MW Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-mx",
+      "name": "MX Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-mz",
+      "name": "MZ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ne",
+      "name": "NE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ng",
+      "name": "NG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-nl",
+      "name": "NL Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-no",
+      "name": "NO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-om",
+      "name": "OM Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-pa",
+      "name": "PA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-pe",
+      "name": "PE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-pk",
+      "name": "PK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-pl",
+      "name": "PL Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-py",
+      "name": "PY Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-qa",
+      "name": "QA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ro",
+      "name": "RO Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-rs",
+      "name": "RS Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ru",
+      "name": "RU Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-rw",
+      "name": "RW Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-sa",
+      "name": "SA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-se",
+      "name": "SE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-sg",
+      "name": "SG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-si",
+      "name": "SI Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-sk",
+      "name": "SK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-sn",
+      "name": "SN Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-sy",
+      "name": "SY Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tj",
+      "name": "TJ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tm",
+      "name": "TM Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tr",
+      "name": "TR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tt",
+      "name": "TT Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tw",
+      "name": "TW Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-tz",
+      "name": "TZ Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ua",
+      "name": "UA Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-ug",
+      "name": "UG Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-uk",
+      "name": "UK Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-us",
+      "name": "US Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-us-2",
+      "name": "US Live TV 2"
+    },
+    {
+      "type": "tv",
+      "id": "country-ve",
+      "name": "VE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-za",
+      "name": "ZA Live TV"
     }
   ]
 }

@@ -1,0 +1,76 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-8250eb9054609b031c78d320",
+      "type": "tv",
+      "name": "Boliviapuntotv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-71fed90fb0229779b980617d",
+      "type": "tv",
+      "name": "Gogoplaytv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b5edd8f8bf86eeece40789f0",
+      "type": "tv",
+      "name": "Imperialtv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-474d1c7a3d5c74ecfedffc3f",
+      "type": "tv",
+      "name": "Pimediatv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e496ea501eb926522c4812b8",
+      "type": "tv",
+      "name": "Ptv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-938296d0faafdaff3a3b3d9b",
+      "type": "tv",
+      "name": "Radiotvmega",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-7b2d0c9c93736a3b7cd0f984",
+      "type": "tv",
+      "name": "Ratelevision",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8a720824c1b7aef229598945",
+      "type": "tv",
+      "name": "Redadvenirtv · Ksce",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c6dd8b57a71020099beece9f",
+      "type": "tv",
+      "name": "Spccanal15",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d448e7b447956370be5288fe",
+      "type": "tv",
+      "name": "Sucremantatv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-134c7cf79325eb91db6c37ad",
+      "type": "tv",
+      "name": "Tele6",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-7b48850ce52cd2fef7a2b042",
+      "type": "tv",
+      "name": "Tvcarigso",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    }
+  ]
+}

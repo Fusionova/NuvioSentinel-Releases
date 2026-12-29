@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-00d74e0838c32d9add8867dc",
+      "type": "tv",
+      "name": "Cmalayalamtv",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-47ed5c835370207424f51e2e",
+      "type": "tv",
+      "name": "Erfanhalghehtv",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8781c5ee23beeb0d84e2c12c",
+      "type": "tv",
+      "name": "Hydertv",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3a15a790e4800d7e0861021a",
+      "type": "tv",
+      "name": "Icnet3",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    }
+  ]
+}

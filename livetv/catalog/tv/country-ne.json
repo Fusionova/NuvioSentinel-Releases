@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-65a03ce318fb6a5c7f1a365a",
+      "type": "tv",
+      "name": "Taltv",
+      "description": "IPTV-org playlist · NE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9bac9015bae563c2ceeebda5",
+      "type": "tv",
+      "name": "Telesahel",
+      "description": "IPTV-org playlist · NE · Playback not verified"
+    }
+  ]
+}

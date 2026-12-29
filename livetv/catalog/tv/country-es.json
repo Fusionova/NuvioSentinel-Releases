@@ -1,0 +1,112 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-460e647e6175e3d8c82fab25",
+      "type": "tv",
+      "name": "Canal3tvbiar",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0bd2ffca918ecab8ba0920b9",
+      "type": "tv",
+      "name": "Canal7televalencia",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-428142f487901c6f2e7593b8",
+      "type": "tv",
+      "name": "Canalparlamento",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f58ad49a7b9dd41c02f5a149",
+      "type": "tv",
+      "name": "Clan",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8b40dac38361f8d214e56b43",
+      "type": "tv",
+      "name": "Congresodelosdiputados1",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e76cefeae10c1486c24b0551",
+      "type": "tv",
+      "name": "Congresodelosdiputados2",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-00ab633acadcc0cd3a945746",
+      "type": "tv",
+      "name": "Congresodelosdiputados3",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-21b45010f1821128a537feda",
+      "type": "tv",
+      "name": "Congresodelosdiputados4",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5f3732a55578c79ee090f059",
+      "type": "tv",
+      "name": "Congresodelosdiputados5",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5be3a659774974d4339ebee5",
+      "type": "tv",
+      "name": "La2canarias",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-71f9e83f794dbb6c960a0f23",
+      "type": "tv",
+      "name": "La2catalunya",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-db7e71778fb8b4002af4efff",
+      "type": "tv",
+      "name": "Maestrattv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f562b5e5e0ee47dbb7385f50",
+      "type": "tv",
+      "name": "Mixiatv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-33758abb8b60964e0870f493",
+      "type": "tv",
+      "name": "Negociostv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-61e3e05b43c70e3c30327812",
+      "type": "tv",
+      "name": "Platzitv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-38fa14f33d4565b557caf8fe",
+      "type": "tv",
+      "name": "Tac12campdetarragona",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d61be24fc968d294b367df5e",
+      "type": "tv",
+      "name": "Telesafor",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-86fd0284319fe6be5b780041",
+      "type": "tv",
+      "name": "Trece",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    }
+  ]
+}

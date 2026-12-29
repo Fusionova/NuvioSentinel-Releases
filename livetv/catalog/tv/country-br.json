@@ -1,0 +1,118 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-4e4626081c6d244df5b7fa21",
+      "type": "tv",
+      "name": "Ararunatv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b4c6ee5227ec3c0e8a7d9504",
+      "type": "tv",
+      "name": "Canalfdr",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e8fd9f0a117bd43ff8453243",
+      "type": "tv",
+      "name": "Canallibras",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-48ff0451c9a77008a76433b2",
+      "type": "tv",
+      "name": "Conectamaistv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-32f0f73d75a447dce177bcb2",
+      "type": "tv",
+      "name": "Fontetv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4e2eb510d62f5d33826783d6",
+      "type": "tv",
+      "name": "Lamorerockshowwebtv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-7b1a870d6d9f6e79bdf1df5d",
+      "type": "tv",
+      "name": "Mkkwebtv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c15a252f765967ebf81198b6",
+      "type": "tv",
+      "name": "Mytimemovienetwork",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-40074c24f9c01ace60ed1395",
+      "type": "tv",
+      "name": "Redemeionorte",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-bc60fcde2ef30f0a7e97b6b5",
+      "type": "tv",
+      "name": "Redesptv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e9a7f198b6f472aab23b375f",
+      "type": "tv",
+      "name": "Sbtnews",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-ba8dbd753b4d79e535ace01f",
+      "type": "tv",
+      "name": "Tvaliancacatarinense",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5791c9e5a7eefc61ffa5369d",
+      "type": "tv",
+      "name": "Tvbrasiloeste",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cdd335f29242a0ada34b20d2",
+      "type": "tv",
+      "name": "Tvbrusque",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8e2f2f9addce1a4cebbf3829",
+      "type": "tv",
+      "name": "Tvdiariomacapa",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f4db033ff273c4dc95979b34",
+      "type": "tv",
+      "name": "Tvideonews",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-16fe1107ca39ba1641396d03",
+      "type": "tv",
+      "name": "Tvmegabrejo",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0ed4a120f8c9d990df4b4557",
+      "type": "tv",
+      "name": "Tvpadrecicero",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-21a841244bbbcc8a69749142",
+      "type": "tv",
+      "name": "Tvuniversal",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    }
+  ]
+}

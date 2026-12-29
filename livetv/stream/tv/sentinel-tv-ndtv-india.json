@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "NDTV India",
-      "title": "Public live feed",
-      "url": "https://backupndtvindiaelemarchana.akamaized.net/hls/live/2004134/ndtvindia/master_1.m3u8"
-    }
-  ]
-}

@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-17e6d1fbf7e6504195349695",
+      "type": "tv",
+      "name": "Channelstv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f287ef2d39f393091c9c70a0",
+      "type": "tv",
+      "name": "Fortistv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1d27dc2a16365eedc7616287",
+      "type": "tv",
+      "name": "Rapidtv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9ac1bf79c0fb2b6925d93ebf",
+      "type": "tv",
+      "name": "Soundcitytv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    }
+  ]
+}

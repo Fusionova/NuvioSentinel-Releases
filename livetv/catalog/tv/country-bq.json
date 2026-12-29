@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-1220efc4ce506b3db4a927bc",
+      "type": "tv",
+      "name": "Bonairetv",
+      "description": "IPTV-org playlist · BQ · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f9208e91bd2800243a3959df",
+      "type": "tv",
+      "name": "Energiatv",
+      "description": "IPTV-org playlist · BQ · Playback not verified"
+    }
+  ]
+}
