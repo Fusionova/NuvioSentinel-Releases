@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2551a1d55f43",
+  "revision": "8239f9cebfe2",
   "scope": "SECURITY_REVIEW_METADATA_ONLY_NOT_INSTALLABLE",
   "providers": [
     {
@@ -771,6 +771,13 @@
       "entryId": "dizifilmizle",
       "sha256": "6baa20f7029fd16efda70c788805634417404371be6c9724763bb05d7f744f97",
       "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizifilmizle.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "dizifon",
+      "sha256": "7a1704b0802cd3b3c072db9ca84c5025c2e66a51bd56eddb0bf67b7246159c4c",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizifon.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
