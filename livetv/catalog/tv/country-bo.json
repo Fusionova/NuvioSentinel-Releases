@@ -61,6 +61,12 @@
       "description": "IPTV-org playlist · BO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-13335afb1575c1c0f1fb8b3b",
+      "type": "tv",
+      "name": "Tdtmultimedia",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-134c7cf79325eb91db6c37ad",
       "type": "tv",
       "name": "Tele6",

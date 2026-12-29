@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-e977a36614c126e3cb3018b6",
+      "type": "tv",
+      "name": "Aniplusasia",
+      "description": "IPTV-org playlist · SG · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-99c68699959b0cd8b0cfe7d9",
       "type": "tv",
       "name": "Crimeplusinvestigationasia",

@@ -43,6 +43,12 @@
       "description": "IPTV-org playlist · MX · Playback not verified"
     },
     {
+      "id": "sentinel-tv-0252d32e057eb9bf8046593a",
+      "type": "tv",
+      "name": "Filmex",
+      "description": "IPTV-org playlist · MX · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-69978b80a18b8b66c3bf9fbc",
       "type": "tv",
       "name": "Mexiquensetv",

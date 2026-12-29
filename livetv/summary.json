@@ -18,21 +18,21 @@
     "unsupportedDirective": 788,
     "unsafeUrl": 3520,
     "unsupportedFormat": 38,
-    "dnsRejected": 282,
-    "duplicates": 178,
+    "dnsRejected": 74,
+    "duplicates": 190,
     "aiFlagged": 0,
-    "aiPending": 6324,
-    "approvedStreams": 832,
-    "approvedChannels": 831
+    "aiPending": 6321,
+    "approvedStreams": 1031,
+    "approvedChannels": 1029
   },
   "ai": {
-    "origins": 2686,
-    "approved": 327,
+    "origins": 2783,
+    "approved": 420,
     "flagged": 0,
-    "pending": 2359,
-    "calls": 6,
-    "cached": 287,
-    "reviewed": 40
+    "pending": 2363,
+    "calls": 9,
+    "cached": 340,
+    "reviewed": 80
   },
   "mediaPlayback": "NOT_TESTED",
   "scope": "data_security_review_content_rights_unverified"

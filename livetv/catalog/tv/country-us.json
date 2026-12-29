@@ -7,6 +7,12 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-fa59799846947b3e8b599029",
+      "type": "tv",
+      "name": "Abc · Kmghtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-ac517bd9f4af01ec9370538a",
       "type": "tv",
       "name": "Abc · Kstptv",
@@ -43,9 +49,21 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-e1a6e10b54b1698da709d0e8",
+      "type": "tv",
+      "name": "Allblkgems",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-39e830f17a6fddc043d1a1b4",
       "type": "tv",
       "name": "Alwaysfunnyvideos",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-17ad369bde86e6256534aef0",
+      "type": "tv",
+      "name": "Amgatv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -58,6 +76,12 @@
       "id": "sentinel-tv-53d9d99b88c2ab7c034ba67e",
       "type": "tv",
       "name": "Amutv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2f4ade20965f4bb17cda8eb1",
+      "type": "tv",
+      "name": "Artntv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -97,9 +121,21 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-12cace593df927607b838b6f",
+      "type": "tv",
+      "name": "Cbs · Kmtvtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-081824cea26165804b0e5d7a",
       "type": "tv",
       "name": "Cbs · Krtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-109a7336ffa4b6a22469fda2",
+      "type": "tv",
+      "name": "Cbs · Kztv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -130,6 +166,12 @@
       "id": "sentinel-tv-154a64f706466df6b8cbdbbe",
       "type": "tv",
       "name": "Cbssportsgolazonetwork",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f28f574146926703ff43e661",
+      "type": "tv",
+      "name": "Cityoffairfieldchannel26",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -205,6 +247,12 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-32b67df1968d9a215a4025ef",
+      "type": "tv",
+      "name": "Daystartv · Wslfld",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-da14e6c002c5bf4bca2ef932",
       "type": "tv",
       "name": "Drybarcomedyplus",
@@ -253,9 +301,21 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-357409c216066b3dd2b954cb",
+      "type": "tv",
+      "name": "Fox · Wftxtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-079451a0f3d85ac653994a86",
       "type": "tv",
       "name": "Foxdeportes",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6c1cbd0d6ce4ff903dca3c27",
+      "type": "tv",
+      "name": "Fubosportsnetwork",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -268,6 +328,12 @@
       "id": "sentinel-tv-b0b0af62b6b219777cd1102e",
       "type": "tv",
       "name": "Gigglemug",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2437772e7e16e287c19127d8",
+      "type": "tv",
+      "name": "Globalfashionchannel",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -286,6 +352,12 @@
       "id": "sentinel-tv-b04af9f4dc79e58b81b42936",
       "type": "tv",
       "name": "Heartland · Eastern",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f4535c4b9a9c84ea6b2a9db5",
+      "type": "tv",
+      "name": "Highvisiontv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -322,6 +394,24 @@
       "id": "sentinel-tv-67add270b504d457219706ab",
       "type": "tv",
       "name": "Inthekitchen",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2d38f10c0429eaa4c7529294",
+      "type": "tv",
+      "name": "Itssupernaturalnetwork",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-13bcf6ca62188c697a4aaf9b",
+      "type": "tv",
+      "name": "Kfontv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-acf097137ac8411c16170976",
+      "type": "tv",
+      "name": "Kiiold104",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -391,9 +481,21 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-df6c3dc8ad5e4c9322f81029",
+      "type": "tv",
+      "name": "Metaleitortv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-a84cd6c9f10a9f59dd509a63",
       "type": "tv",
       "name": "Midsomermurders",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4750b69d22f95314d3ce547f",
+      "type": "tv",
+      "name": "Ministeriolavozdeunremanentetv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -424,6 +526,12 @@
       "id": "sentinel-tv-233a2a4e8b6e12c2c9dd9648",
       "type": "tv",
       "name": "Mythbusters · Uk",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9b0779544433953110780932",
+      "type": "tv",
+      "name": "Nbc · Kristv",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
@@ -475,6 +583,12 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-709af3aaa671cd92ee3a0cec",
+      "type": "tv",
+      "name": "Outlaw · Wggstv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-4fdf20fe76fc07dc38caef5c",
       "type": "tv",
       "name": "Pac12insider",
@@ -484,120 +598,6 @@
       "id": "sentinel-tv-21d6de1f4b91af13c6f71b63",
       "type": "tv",
       "name": "Payamearameshtv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-9ee89a39839390915385b9ba",
-      "type": "tv",
-      "name": "Pbs · Wjxt",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-deafbccc507765af588356bd",
-      "type": "tv",
-      "name": "Placid · Easthd",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-2bcd5cfc9a4fd7c44bd73eea",
-      "type": "tv",
-      "name": "Ptltvnetwork",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-664cba303aecc77cff8a49e4",
-      "type": "tv",
-      "name": "Pursuitup",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-d5db9c154cfcb37a60404914",
-      "type": "tv",
-      "name": "Qvc2",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-dbd4f64762d67f9479b88339",
-      "type": "tv",
-      "name": "Qvc3",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-b878a1c21c87b254ef14df16",
-      "type": "tv",
-      "name": "Rctv3",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-d91e1c60ac46bcd8f24340a8",
-      "type": "tv",
-      "name": "Realamericasvoice · Kpvmld",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-9f0fb70d4c48f102636d5614",
-      "type": "tv",
-      "name": "Revrylatinx",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-a48e6d0586820e20b26a0842",
-      "type": "tv",
-      "name": "Shabakeh7",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-dc64d7eaae7653fb9e8fc58f",
-      "type": "tv",
-      "name": "Sonycanalnovelas",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-57c473287b12db495eddcc88",
-      "type": "tv",
-      "name": "Tastemade · Us",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c106a4ca1eef7f655525a059",
-      "type": "tv",
-      "name": "Telecyan",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-6b2108011f845e45147409c8",
-      "type": "tv",
-      "name": "Thecarolburnettshow",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-2bd1c73b266f65b3bcef5138",
-      "type": "tv",
-      "name": "Thepetcollective · Sweden",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-239888c0e7f70e01fde3b5aa",
-      "type": "tv",
-      "name": "Unidentified",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-eef50728af7ec11afe2230bc",
-      "type": "tv",
-      "name": "Unwebtv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-6298c306404be03a9a87995b",
-      "type": "tv",
-      "name": "Velayattvnetwork",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-120db19532c6c96302223150",
-      "type": "tv",
-      "name": "Vevohiphop",
       "description": "IPTV-org playlist · US · Playback not verified"
     }
   ]

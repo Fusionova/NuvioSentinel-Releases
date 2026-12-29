@@ -17,6 +17,12 @@
       "type": "tv",
       "name": "Hrt4",
       "description": "IPTV-org playlist · HR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9f5fc3edb7b6887147fe019e",
+      "type": "tv",
+      "name": "Sbtv",
+      "description": "IPTV-org playlist · HR · Playback not verified"
     }
   ]
 }

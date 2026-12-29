@@ -67,6 +67,18 @@
       "description": "IPTV-org playlist · DO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-67425346de497618d5a8579b",
+      "type": "tv",
+      "name": "Nitidatv",
+      "description": "IPTV-org playlist · DO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-812138fdf8252be791130a46",
+      "type": "tv",
+      "name": "Senalestv",
+      "description": "IPTV-org playlist · DO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-ee43e0946e7f2fdb04218ceb",
       "type": "tv",
       "name": "Tomandjerry",

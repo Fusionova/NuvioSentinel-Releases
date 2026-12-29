@@ -19,6 +19,30 @@
       "description": "IPTV-org playlist · HN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-60f88b6a8e57e02977b123a5",
+      "type": "tv",
+      "name": "Diostvtalanga",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-db658587c1ce3ff5453c46c0",
+      "type": "tv",
+      "name": "Jbntv",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1065a4c6cf1ced8d0d4b226c",
+      "type": "tv",
+      "name": "Jemrtv",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6639a1bc5191de137fc66466",
+      "type": "tv",
+      "name": "Radiofiestademilagrostv",
+      "description": "IPTV-org playlist · HN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-06aeeeda26c97c8b57a88982",
       "type": "tv",
       "name": "Unahutv",

@@ -7,6 +7,12 @@
       "description": "IPTV-org playlist · PY · Playback not verified"
     },
     {
+      "id": "sentinel-tv-a1f59662cca93db2d40d700c",
+      "type": "tv",
+      "name": "Losangelestvradio",
+      "description": "IPTV-org playlist · PY · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-10a179b3b0a37a4f603952f5",
       "type": "tv",
       "name": "Megatv",

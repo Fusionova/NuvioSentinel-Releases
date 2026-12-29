@@ -451,6 +451,12 @@
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-784dde65de7c41102413693a",
+      "type": "tv",
+      "name": "Kaumudytv",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-f260b2313e74156d9ea9c8e5",
       "type": "tv",
       "name": "Kcnkasargod",
@@ -523,6 +529,12 @@
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-d2770fc55f5a758d76b2fe4e",
+      "type": "tv",
+      "name": "Mango",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-2be712f025bad46f93750201",
       "type": "tv",
       "name": "Manoranjangrand",
@@ -571,6 +583,12 @@
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-2a6b8c0c07dfd00534806a43",
+      "type": "tv",
+      "name": "Mediavisiontv",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-634fe1b0853a4bb14eddfb4e",
       "type": "tv",
       "name": "Mercytv",
@@ -580,24 +598,6 @@
       "id": "sentinel-tv-d97e69ba3950bc515e46b332",
       "type": "tv",
       "name": "Mh1prime",
-      "description": "IPTV-org playlist · IN · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-bf3d20a3c02de57ea19c5842",
-      "type": "tv",
-      "name": "Moontv",
-      "description": "IPTV-org playlist · IN · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-103177c7b12212866825d8c9",
-      "type": "tv",
-      "name": "Moviepunjab",
-      "description": "IPTV-org playlist · IN · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-bf857a2a24d3b87ee927b5d9",
-      "type": "tv",
-      "name": "Nambikkaitv",
       "description": "IPTV-org playlist · IN · Playback not verified"
     }
   ]

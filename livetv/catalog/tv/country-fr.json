@@ -43,9 +43,39 @@
       "description": "IPTV-org playlist · FR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-9add5a688f393d03b0bd7fab",
+      "type": "tv",
+      "name": "Evandisgospeltv",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a67256ce97e5398fd6e837ac",
+      "type": "tv",
+      "name": "Intocrime",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c88ad8632afcc15fcc01e417",
+      "type": "tv",
+      "name": "Persianacinema",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-bf1745253a8713035b1ad2fe",
+      "type": "tv",
+      "name": "Persianamedical",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-9e466ce87c8551558982b38a",
       "type": "tv",
       "name": "Qwesttv",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f9fa6ed36041d77eabaa847f",
+      "type": "tv",
+      "name": "Rmcdecouverte",
       "description": "IPTV-org playlist · FR · Playback not verified"
     },
     {

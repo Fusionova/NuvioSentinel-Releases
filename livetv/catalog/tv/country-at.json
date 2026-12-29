@@ -1,0 +1,28 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-def2a79f93a1ddb0d205a24c",
+      "type": "tv",
+      "name": "K19",
+      "description": "IPTV-org playlist · AT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-13fd7bedb44fc5c11e19b5a0",
+      "type": "tv",
+      "name": "Ktv",
+      "description": "IPTV-org playlist · AT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-86496f175df8586df94fb0b3",
+      "type": "tv",
+      "name": "Landletv",
+      "description": "IPTV-org playlist · AT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0c2f4b498ef8df5312fb52e6",
+      "type": "tv",
+      "name": "Servustv",
+      "description": "IPTV-org playlist · AT · Playback not verified"
+    }
+  ]
+}

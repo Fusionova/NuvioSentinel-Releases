@@ -13,6 +13,30 @@
       "description": "IPTV-org playlist · VE · Playback not verified"
     },
     {
+      "id": "sentinel-tv-1c5096c644f4095c1991b2ac",
+      "type": "tv",
+      "name": "Grandetv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-eeddcaf4583d9021645b8663",
+      "type": "tv",
+      "name": "Masnetworktelevision",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cc34d0ea1f53484f45ee581b",
+      "type": "tv",
+      "name": "Nortenatv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d74c76b2427d44771f422f40",
+      "type": "tv",
+      "name": "Somostv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-bdb80fa7ef1c19dc9ba93f8e",
       "type": "tv",
       "name": "Tamtv",
@@ -28,6 +52,12 @@
       "id": "sentinel-tv-1cb5cf21f29f0f8ab37337ba",
       "type": "tv",
       "name": "Tutv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f3f797bf5214f81e6e4e3390",
+      "type": "tv",
+      "name": "Tvandes",
       "description": "IPTV-org playlist · VE · Playback not verified"
     },
     {

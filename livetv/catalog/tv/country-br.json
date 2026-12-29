@@ -19,6 +19,12 @@
       "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-668a1412188f849f8153df19",
+      "type": "tv",
+      "name": "Cnnbrasil",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-48ff0451c9a77008a76433b2",
       "type": "tv",
       "name": "Conectamaistv",
@@ -28,6 +34,12 @@
       "id": "sentinel-tv-32f0f73d75a447dce177bcb2",
       "type": "tv",
       "name": "Fontetv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cfcdf62116e104a8138050b9",
+      "type": "tv",
+      "name": "J3newstv",
       "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
@@ -52,6 +64,12 @@
       "id": "sentinel-tv-40074c24f9c01ace60ed1395",
       "type": "tv",
       "name": "Redemeionorte",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3ab4e8b9017cb1c247e64017",
+      "type": "tv",
+      "name": "Redesbc",
       "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
@@ -88,6 +106,12 @@
       "id": "sentinel-tv-8e2f2f9addce1a4cebbf3829",
       "type": "tv",
       "name": "Tvdiariomacapa",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-aa9182e5814b6b249ece7252",
+      "type": "tv",
+      "name": "Tvdifusao",
       "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {

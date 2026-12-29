@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-e7e711b07d8c4139a25a5c23",
+      "type": "tv",
+      "name": "8lamarinatv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2451d7d1940d9f54c7aa2a4d",
+      "type": "tv",
+      "name": "Bomcine",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-460e647e6175e3d8c82fab25",
       "type": "tv",
       "name": "Canal3tvbiar",
@@ -10,6 +22,18 @@
       "id": "sentinel-tv-0bd2ffca918ecab8ba0920b9",
       "type": "tv",
       "name": "Canal7televalencia",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2cbd883a69a0bea29f9395ff",
+      "type": "tv",
+      "name": "Canaldiocesano",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c0bd8fe20fd290a1aab81d59",
+      "type": "tv",
+      "name": "Canalmalagartv",
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
@@ -55,6 +79,30 @@
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
+      "id": "sentinel-tv-07a622f92906cb615eab697f",
+      "type": "tv",
+      "name": "Distritotv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-49f85154428c9eb01f41d506",
+      "type": "tv",
+      "name": "Durangaldekotelebista",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1da4599e9daac8ba9b4c6038",
+      "type": "tv",
+      "name": "Elche7tv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-34cb78439422cdebd743fc45",
+      "type": "tv",
+      "name": "Empordatv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-5be3a659774974d4339ebee5",
       "type": "tv",
       "name": "La2canarias",
@@ -85,9 +133,33 @@
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
+      "id": "sentinel-tv-d37f7f316b625ab1a06d0f64",
+      "type": "tv",
+      "name": "Olympicchannel",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-61e3e05b43c70e3c30327812",
       "type": "tv",
       "name": "Platzitv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e0765d27c8c478fc370c0d38",
+      "type": "tv",
+      "name": "Radiotelevisionmarbella",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-31a68c53a4632ea1737a0746",
+      "type": "tv",
+      "name": "Squirrel",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cb12a7e611dce4ecc0e2d38f",
+      "type": "tv",
+      "name": "Squirrel2",
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
@@ -97,15 +169,45 @@
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
+      "id": "sentinel-tv-b786eb5d7fb4fa99143cd721",
+      "type": "tv",
+      "name": "Teleganes",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-d61be24fc968d294b367df5e",
       "type": "tv",
       "name": "Telesafor",
       "description": "IPTV-org playlist · ES · Playback not verified"
     },
     {
+      "id": "sentinel-tv-06facc1f3596daedeb0b71fb",
+      "type": "tv",
+      "name": "Titotv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-86fd0284319fe6be5b780041",
       "type": "tv",
       "name": "Trece",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c8669a2546e9e74dd8e2d436",
+      "type": "tv",
+      "name": "Tvg2",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2a2fa1cc8c3981f88b8604d1",
+      "type": "tv",
+      "name": "Tvojesus",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2a8fde29ab096cd363f104dd",
+      "type": "tv",
+      "name": "Tvomix",
       "description": "IPTV-org playlist · ES · Playback not verified"
     }
   ]

@@ -62,8 +62,23 @@
     },
     {
       "type": "tv",
+      "id": "international-8",
+      "name": "International Live TV 8"
+    },
+    {
+      "type": "tv",
+      "id": "international-9",
+      "name": "International Live TV 9"
+    },
+    {
+      "type": "tv",
       "id": "country-ae",
       "name": "AE Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-af",
+      "name": "AF Live TV"
     },
     {
       "type": "tv",
@@ -74,6 +89,11 @@
       "type": "tv",
       "id": "country-ar",
       "name": "AR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-at",
+      "name": "AT Live TV"
     },
     {
       "type": "tv",
@@ -132,6 +152,11 @@
     },
     {
       "type": "tv",
+      "id": "country-bz",
+      "name": "BZ Live TV"
+    },
+    {
+      "type": "tv",
       "id": "country-ca",
       "name": "CA Live TV"
     },
@@ -172,6 +197,11 @@
     },
     {
       "type": "tv",
+      "id": "country-cy",
+      "name": "CY Live TV"
+    },
+    {
+      "type": "tv",
       "id": "country-cz",
       "name": "CZ Live TV"
     },
@@ -207,8 +237,18 @@
     },
     {
       "type": "tv",
+      "id": "country-fi",
+      "name": "FI Live TV"
+    },
+    {
+      "type": "tv",
       "id": "country-fr",
       "name": "FR Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-gh",
+      "name": "GH Live TV"
     },
     {
       "type": "tv",
@@ -312,6 +352,11 @@
     },
     {
       "type": "tv",
+      "id": "country-lb",
+      "name": "LB Live TV"
+    },
+    {
+      "type": "tv",
       "id": "country-lc",
       "name": "LC Live TV"
     },
@@ -407,6 +452,11 @@
     },
     {
       "type": "tv",
+      "id": "country-pt",
+      "name": "PT Live TV"
+    },
+    {
+      "type": "tv",
       "id": "country-py",
       "name": "PY Live TV"
     },
@@ -469,6 +519,11 @@
       "type": "tv",
       "id": "country-sy",
       "name": "SY Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "country-th",
+      "name": "TH Live TV"
     },
     {
       "type": "tv",

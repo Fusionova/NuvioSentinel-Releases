@@ -1,9 +1,27 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-9ea3abb03402ace3799b6037",
+      "type": "tv",
+      "name": "Bibeltvimpuls",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8de2bb487b6891538a6ac10d",
+      "type": "tv",
+      "name": "Dasding908",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-150e1027b43d83744b7885bc",
       "type": "tv",
       "name": "Dmf",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9951199b8800ecb5bc1775db",
+      "type": "tv",
+      "name": "Dw · Arabic",
       "description": "IPTV-org playlist · DE · Playback not verified"
     },
     {
@@ -55,6 +73,12 @@
       "description": "IPTV-org playlist · DE · Playback not verified"
     },
     {
+      "id": "sentinel-tv-654c5e06f284896211538aee",
+      "type": "tv",
+      "name": "Regiotvstuttgart",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-3906c9bbad089e3956975199",
       "type": "tv",
       "name": "Sachsenfernsehenchemnitz",
@@ -70,6 +94,12 @@
       "id": "sentinel-tv-0f61bcdf0bff3ee25d43dc90",
       "type": "tv",
       "name": "Tva",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-bdaa9f73091bc1836368662f",
+      "type": "tv",
+      "name": "Unserding",
       "description": "IPTV-org playlist · DE · Playback not verified"
     },
     {

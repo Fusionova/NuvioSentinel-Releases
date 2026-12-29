@@ -37,6 +37,12 @@
       "description": "IPTV-org playlist · PE · Playback not verified"
     },
     {
+      "id": "sentinel-tv-077729f452f6d589d8a2761a",
+      "type": "tv",
+      "name": "Radioondadigital",
+      "description": "IPTV-org playlist · PE · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-a2eeeac5144a7a523aa2f91e",
       "type": "tv",
       "name": "Radiorumbatv",

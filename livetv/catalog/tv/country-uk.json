@@ -7,6 +7,12 @@
       "description": "IPTV-org playlist · UK · Playback not verified"
     },
     {
+      "id": "sentinel-tv-7da443d5ad05484201771ff7",
+      "type": "tv",
+      "name": "Bbcdrama · Us",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-e8d163e58742f8b815d9477c",
       "type": "tv",
       "name": "Bbcnews · Europe",
@@ -25,15 +31,33 @@
       "description": "IPTV-org playlist · UK · Playback not verified"
     },
     {
+      "id": "sentinel-tv-46d231092e2f12735951ce74",
+      "type": "tv",
+      "name": "Horsecountrytv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-9070e65e4d74b08ffb7421af",
       "type": "tv",
       "name": "Nollyafrica",
       "description": "IPTV-org playlist · UK · Playback not verified"
     },
     {
+      "id": "sentinel-tv-7c5026e92a08f921db966864",
+      "type": "tv",
+      "name": "Now80s",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-9dfb730f9fdd45d1207729b0",
       "type": "tv",
       "name": "Setarehtv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0ad662ec1eff7556ee4efee1",
+      "type": "tv",
+      "name": "Starplus",
       "description": "IPTV-org playlist · UK · Playback not verified"
     },
     {

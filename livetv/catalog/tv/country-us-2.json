@@ -1,6 +1,150 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-30b10f07d53a2355f9a35f79",
+      "type": "tv",
+      "name": "Pbctvchannel20",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9ee89a39839390915385b9ba",
+      "type": "tv",
+      "name": "Pbs · Wjxt",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-deafbccc507765af588356bd",
+      "type": "tv",
+      "name": "Placid · Easthd",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2bcd5cfc9a4fd7c44bd73eea",
+      "type": "tv",
+      "name": "Ptltvnetwork",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-664cba303aecc77cff8a49e4",
+      "type": "tv",
+      "name": "Pursuitup",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d5db9c154cfcb37a60404914",
+      "type": "tv",
+      "name": "Qvc2",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dbd4f64762d67f9479b88339",
+      "type": "tv",
+      "name": "Qvc3",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b878a1c21c87b254ef14df16",
+      "type": "tv",
+      "name": "Rctv3",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d91e1c60ac46bcd8f24340a8",
+      "type": "tv",
+      "name": "Realamericasvoice · Kpvmld",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9f0fb70d4c48f102636d5614",
+      "type": "tv",
+      "name": "Revrylatinx",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9eae73e9bc450f98f4d4249f",
+      "type": "tv",
+      "name": "Schwabnetwork",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a48e6d0586820e20b26a0842",
+      "type": "tv",
+      "name": "Shabakeh7",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dc64d7eaae7653fb9e8fc58f",
+      "type": "tv",
+      "name": "Sonycanalnovelas",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-57c473287b12db495eddcc88",
+      "type": "tv",
+      "name": "Tastemade · Us",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c106a4ca1eef7f655525a059",
+      "type": "tv",
+      "name": "Telecyan",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-47ec335584a6f5ec407f38d3",
+      "type": "tv",
+      "name": "Telemundocorpuschristi",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-edb92fbfb8deb98f4a1b1839",
+      "type": "tv",
+      "name": "Televisioncaribe",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6b2108011f845e45147409c8",
+      "type": "tv",
+      "name": "Thecarolburnettshow",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2bd1c73b266f65b3bcef5138",
+      "type": "tv",
+      "name": "Thepetcollective · Sweden",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f2e68715aef77bf4a09cd614",
+      "type": "tv",
+      "name": "Topstoriesbynewsy",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-239888c0e7f70e01fde3b5aa",
+      "type": "tv",
+      "name": "Unidentified",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-eef50728af7ec11afe2230bc",
+      "type": "tv",
+      "name": "Unwebtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6298c306404be03a9a87995b",
+      "type": "tv",
+      "name": "Velayattvnetwork",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-120db19532c6c96302223150",
+      "type": "tv",
+      "name": "Vevohiphop",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-c461b1a1902b3669402d2a7e",
       "type": "tv",
       "name": "Videomixtv",

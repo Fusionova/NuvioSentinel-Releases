@@ -31,6 +31,12 @@
       "description": "IPTV-org playlist · CO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-81158c36858f6aea2907e7ee",
+      "type": "tv",
+      "name": "Canalchd",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-6bcf946f9f961dd0972728a2",
       "type": "tv",
       "name": "Canalmastelevision",
@@ -91,15 +97,39 @@
       "description": "IPTV-org playlist · CO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-9e816f848374bf0b2df80316",
+      "type": "tv",
+      "name": "Panchetelevision",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-39a37f1035864c6a8d057227",
       "type": "tv",
       "name": "Radiolakalle969fmbogota",
       "description": "IPTV-org playlist · CO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-8e3f4861e46262de4a3bcff3",
+      "type": "tv",
+      "name": "Soonatv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-4f48f5e170a99d43ff475309",
       "type": "tv",
       "name": "Suramtv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-511e496ae7ce3cb6de413c89",
+      "type": "tv",
+      "name": "Telesanjacinto",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-097dad0380c3fa4de9c5576a",
+      "type": "tv",
+      "name": "Tvgracia",
       "description": "IPTV-org playlist · CO · Playback not verified"
     },
     {

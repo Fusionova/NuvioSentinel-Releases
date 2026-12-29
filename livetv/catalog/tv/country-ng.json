@@ -7,6 +7,12 @@
       "description": "IPTV-org playlist · NG · Playback not verified"
     },
     {
+      "id": "sentinel-tv-eb4e3be921ab7bfcdc6d546a",
+      "type": "tv",
+      "name": "Dondedieutv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-f287ef2d39f393091c9c70a0",
       "type": "tv",
       "name": "Fortistv",

@@ -64,6 +64,10 @@
     "key": "7smusic.in"
   },
   {
+    "id": "sentinel-tv-e7e711b07d8c4139a25a5c23",
+    "key": "8lamarinatv.es"
+  },
+  {
     "id": "sentinel-tv-590ea2ff33d82ea920951a8b",
     "key": "99tv.in"
   },
@@ -102,6 +106,10 @@
   {
     "id": "sentinel-tv-ee96dfa7e90f5c98cfc32a72",
     "key": "abadantv.ir"
+  },
+  {
+    "id": "sentinel-tv-fa59799846947b3e8b599029",
+    "key": "abc.us@kmghtv"
   },
   {
     "id": "sentinel-tv-ac517bd9f4af01ec9370538a",
@@ -152,6 +160,10 @@
     "key": "aflaktv.ir"
   },
   {
+    "id": "sentinel-tv-deed5f802b3e15e24b594bf7",
+    "key": "afrafilm.ir"
+  },
+  {
     "id": "sentinel-tv-b2a8fa40425c8c99781684b0",
     "key": "afraseries.ir"
   },
@@ -180,6 +192,14 @@
     "key": "alborztv.ir"
   },
   {
+    "id": "sentinel-tv-7de4d9f0af3e733c3298c250",
+    "key": "alfaomegatv.ro"
+  },
+  {
+    "id": "sentinel-tv-b47f8c29e23feebc8a1a1de8",
+    "key": "alimantv.lb"
+  },
+  {
     "id": "sentinel-tv-de93f212c5ae0dc5481b102f",
     "key": "aliraqia.iq"
   },
@@ -200,8 +220,20 @@
     "key": "alistiqamatv.om"
   },
   {
+    "id": "sentinel-tv-38be0ae5eadca389e4ad1c24",
+    "key": "aljazeera2.qa"
+  },
+  {
     "id": "sentinel-tv-ca591fba2c4921c30522b513",
     "key": "aljazeeradocumentary.qa"
+  },
+  {
+    "id": "sentinel-tv-e1a6e10b54b1698da709d0e8",
+    "key": "allblkgems.us"
+  },
+  {
+    "id": "sentinel-tv-c8c1830ab91f7e6fd88f1e19",
+    "key": "alsharqiyaminkabla.ae"
   },
   {
     "id": "sentinel-tv-209b8146e6af102fa280dadd",
@@ -224,6 +256,14 @@
     "key": "alwilayah.ir"
   },
   {
+    "id": "sentinel-tv-7fcafecbb880f981f16659e4",
+    "key": "alwoustatv.ae"
+  },
+  {
+    "id": "sentinel-tv-17ad369bde86e6256534aef0",
+    "key": "amgatv.us"
+  },
+  {
     "id": "sentinel-tv-276895abf18c878170eba699",
     "key": "amgtv.us"
   },
@@ -244,6 +284,14 @@
     "key": "andestelevision.pe"
   },
   {
+    "id": "sentinel-tv-081a29e935c32b675bbb8861",
+    "key": "anhuitv.cn"
+  },
+  {
+    "id": "sentinel-tv-e977a36614c126e3cb3018b6",
+    "key": "aniplusasia.sg"
+  },
+  {
     "id": "sentinel-tv-a2a9d7986edb9695128a94cb",
     "key": "antena1.ro"
   },
@@ -256,8 +304,16 @@
     "key": "antenainternational.ro"
   },
   {
+    "id": "sentinel-tv-1833317eead20ecd28166376",
+    "key": "antenamonden.ro"
+  },
+  {
     "id": "sentinel-tv-3f00f0edca172d1a374429ec",
     "key": "antenaplayevents.ro"
+  },
+  {
+    "id": "sentinel-tv-9b1911231ad26bccd236140d",
+    "key": "antenasport.ro"
   },
   {
     "id": "sentinel-tv-430bb35051a69e6cf5e91b13",
@@ -274,6 +330,10 @@
   {
     "id": "sentinel-tv-3ef994b06566c26457089310",
     "key": "apsaratv11.kh"
+  },
+  {
+    "id": "sentinel-tv-fdccb9bb1f8b89af86506ba2",
+    "key": "aptv.gh"
   },
   {
     "id": "sentinel-tv-4e4626081c6d244df5b7fa21",
@@ -296,8 +356,32 @@
     "key": "arkadagtv.tm"
   },
   {
+    "id": "sentinel-tv-2f4ade20965f4bb17cda8eb1",
+    "key": "artntv.us"
+  },
+  {
+    "id": "sentinel-tv-4f7e91bb122ab4e222e9e29d",
+    "key": "artv.pt"
+  },
+  {
     "id": "sentinel-tv-7bda83a39452ed8e0e3aeaef",
     "key": "asgabat.tm"
+  },
+  {
+    "id": "sentinel-tv-5bb154a36767a541c22b192a",
+    "key": "asharqdiscovery.sa"
+  },
+  {
+    "id": "sentinel-tv-c6b25a12b08307b9842a3354",
+    "key": "asharqdocumentary.sa"
+  },
+  {
+    "id": "sentinel-tv-eadc79ee89a571a1421d6156",
+    "key": "asharqradio.sa"
+  },
+  {
+    "id": "sentinel-tv-ff507d09390f2a004e22b04a",
+    "key": "ashiiltv.id"
   },
   {
     "id": "sentinel-tv-ae2ccdf4d8c8b50da3c0c480",
@@ -344,6 +428,10 @@
     "key": "axstv.us"
   },
   {
+    "id": "sentinel-tv-8519c3d5d9c924877f390310",
+    "key": "ayaztv.az"
+  },
+  {
     "id": "sentinel-tv-620d9913fd5406d64fc91518",
     "key": "aztecahonduras.hn"
   },
@@ -364,12 +452,20 @@
     "key": "babysharktv.us"
   },
   {
+    "id": "sentinel-tv-60aa7bc03d00143640d01e1b",
+    "key": "bacanteveo.ec"
+  },
+  {
     "id": "sentinel-tv-4dcb8cf8ff52253942b3c16e",
     "key": "balabol.ru"
   },
   {
     "id": "sentinel-tv-0010ed72f1d9707f3cdf7864",
     "key": "balastan.kg"
+  },
+  {
+    "id": "sentinel-tv-eee376cc959c20e94c185c2f",
+    "key": "banjartv.id"
   },
   {
     "id": "sentinel-tv-cae404435eabc5b5a76998b9",
@@ -382,6 +478,10 @@
   {
     "id": "sentinel-tv-8c922a0423b9b3ee50588468",
     "key": "batvgovernmenttv.us"
+  },
+  {
+    "id": "sentinel-tv-7da443d5ad05484201771ff7",
+    "key": "bbcdrama.uk@us"
   },
   {
     "id": "sentinel-tv-e8d163e58742f8b815d9477c",
@@ -404,6 +504,10 @@
     "key": "bhakthitv.in"
   },
   {
+    "id": "sentinel-tv-9ea3abb03402ace3799b6037",
+    "key": "bibeltvimpuls.de"
+  },
+  {
     "id": "sentinel-tv-de912bee1d99b69bf425ee45",
     "key": "blueskytv.gr"
   },
@@ -418,6 +522,10 @@
   {
     "id": "sentinel-tv-8250eb9054609b031c78d320",
     "key": "boliviapuntotv.bo"
+  },
+  {
+    "id": "sentinel-tv-2451d7d1940d9f54c7aa2a4d",
+    "key": "bomcine.es"
   },
   {
     "id": "sentinel-tv-1220efc4ce506b3db4a927bc",
@@ -464,6 +572,10 @@
     "key": "canal10durango.mx"
   },
   {
+    "id": "sentinel-tv-3e4f780600eb8e600b1e956b",
+    "key": "canal13chiquimula.gt"
+  },
+  {
     "id": "sentinel-tv-418e22346efba7ad566f089d",
     "key": "canal3.bf"
   },
@@ -478,6 +590,10 @@
   {
     "id": "sentinel-tv-aa12476c0c25042051c68245",
     "key": "canal44.mx"
+  },
+  {
+    "id": "sentinel-tv-1d56b33720cedd51388d2bf2",
+    "key": "canal4villadolores.ar"
   },
   {
     "id": "sentinel-tv-a9acd2c766701466f6bf9d7a",
@@ -512,16 +628,32 @@
     "key": "canalcdelzulia.ve"
   },
   {
+    "id": "sentinel-tv-81158c36858f6aea2907e7ee",
+    "key": "canalchd.co"
+  },
+  {
     "id": "sentinel-tv-9b46c18385bbc740cce6cb6a",
     "key": "canaldelsol.do"
+  },
+  {
+    "id": "sentinel-tv-2cbd883a69a0bea29f9395ff",
+    "key": "canaldiocesano.es"
   },
   {
     "id": "sentinel-tv-b4c6ee5227ec3c0e8a7d9504",
     "key": "canalfdr.br"
   },
   {
+    "id": "sentinel-tv-6a35f48d97479cf9031e5927",
+    "key": "canalisb.cl"
+  },
+  {
     "id": "sentinel-tv-e8fd9f0a117bd43ff8453243",
     "key": "canallibras.br"
+  },
+  {
+    "id": "sentinel-tv-c0bd8fe20fd290a1aab81d59",
+    "key": "canalmalagartv.es"
   },
   {
     "id": "sentinel-tv-6bcf946f9f961dd0972728a2",
@@ -548,16 +680,36 @@
     "key": "canalparlamento.es"
   },
   {
+    "id": "sentinel-tv-dd28560887f33ee7217176fa",
+    "key": "canalpulpotv.ar"
+  },
+  {
+    "id": "sentinel-tv-2b0dabdd1b4c159a2d62051f",
+    "key": "canalshowsport.ar"
+  },
+  {
     "id": "sentinel-tv-85f334627d2b2ad23f0eda29",
     "key": "carac3.ch"
+  },
+  {
+    "id": "sentinel-tv-5b17be388068e7040ce30b57",
+    "key": "carastv.ar"
   },
   {
     "id": "sentinel-tv-c14f43e9892372ab091a3ce0",
     "key": "caribbeanhot7tv.lc"
   },
   {
+    "id": "sentinel-tv-12cace593df927607b838b6f",
+    "key": "cbs.us@kmtvtv"
+  },
+  {
     "id": "sentinel-tv-081824cea26165804b0e5d7a",
     "key": "cbs.us@krtv"
+  },
+  {
+    "id": "sentinel-tv-109a7336ffa4b6a22469fda2",
+    "key": "cbs.us@kztv"
   },
   {
     "id": "sentinel-tv-e15c50022c0cacce2299d669",
@@ -636,6 +788,10 @@
     "key": "citychannelhd.in"
   },
   {
+    "id": "sentinel-tv-f28f574146926703ff43e661",
+    "key": "cityoffairfieldchannel26.us"
+  },
+  {
     "id": "sentinel-tv-181c0e4613df31a48e910e04",
     "key": "cityofmonroegovernmentchannel.us"
   },
@@ -680,12 +836,20 @@
     "key": "cncsantanderdequilichao.co"
   },
   {
+    "id": "sentinel-tv-668a1412188f849f8153df19",
+    "key": "cnnbrasil.br"
+  },
+  {
     "id": "sentinel-tv-e19c2714471200cecb5acc7f",
     "key": "cnnheadlines.us"
   },
   {
     "id": "sentinel-tv-75821fe06af77c77039fe014",
     "key": "cnnoriginals.us"
+  },
+  {
+    "id": "sentinel-tv-6a7e4010569c1630d5bd866f",
+    "key": "comedyplay.ro"
   },
   {
     "id": "sentinel-tv-9a888f0baf9921af102fdf10",
@@ -720,6 +884,10 @@
     "key": "constanzatv.do"
   },
   {
+    "id": "sentinel-tv-78d12dd47de0e5e4d1505a56",
+    "key": "coolchannel.th"
+  },
+  {
     "id": "sentinel-tv-7c596e04add91647a18281d0",
     "key": "creatvchannel15.us"
   },
@@ -740,6 +908,18 @@
     "key": "crimeplusinvestigationasia.sg"
   },
   {
+    "id": "sentinel-tv-c799bdda3fc85b03aa7ef092",
+    "key": "ctn.kh"
+  },
+  {
+    "id": "sentinel-tv-9f58f5e103372a7988e74d56",
+    "key": "ctv8hd.kh"
+  },
+  {
+    "id": "sentinel-tv-94b8114a2f8fb206bd6d0339",
+    "key": "cumbiamix.ar"
+  },
+  {
     "id": "sentinel-tv-8588d12892aa48b7e9a41361",
     "key": "cvrenglish.in"
   },
@@ -758,6 +938,14 @@
   {
     "id": "sentinel-tv-666cf51d7b0d1582aa1b5bde",
     "key": "darshanatv.in"
+  },
+  {
+    "id": "sentinel-tv-8de2bb487b6891538a6ac10d",
+    "key": "dasding908.de"
+  },
+  {
+    "id": "sentinel-tv-32b67df1968d9a215a4025ef",
+    "key": "daystartv.us@wslfld"
   },
   {
     "id": "sentinel-tv-4c88e0ea5640acdfc1395fce",
@@ -852,8 +1040,16 @@
     "key": "dim.ua"
   },
   {
+    "id": "sentinel-tv-60f88b6a8e57e02977b123a5",
+    "key": "diostvtalanga.hn"
+  },
+  {
     "id": "sentinel-tv-db654216806f2110c3369253",
     "key": "discoveringchina.cn"
+  },
+  {
+    "id": "sentinel-tv-07a622f92906cb615eab697f",
+    "key": "distritotv.es"
   },
   {
     "id": "sentinel-tv-d1f365f84a921e29b71fb7bf",
@@ -870,6 +1066,14 @@
   {
     "id": "sentinel-tv-623fadcaeed4f483d1075479",
     "key": "don24.ru"
+  },
+  {
+    "id": "sentinel-tv-eb4e3be921ab7bfcdc6d546a",
+    "key": "dondedieutv.ng"
+  },
+  {
+    "id": "sentinel-tv-aee88f61043492d9214a0c70",
+    "key": "dragontvinternational.cn"
   },
   {
     "id": "sentinel-tv-7d4a8214e1d98a0f57685fea",
@@ -902,6 +1106,18 @@
   {
     "id": "sentinel-tv-8ea7cf8e4b349a50b8093449",
     "key": "dudelangetv.lu"
+  },
+  {
+    "id": "sentinel-tv-49f85154428c9eb01f41d506",
+    "key": "durangaldekotelebista.es"
+  },
+  {
+    "id": "sentinel-tv-35376d34baf81b0458acc37e",
+    "key": "dutatv.id"
+  },
+  {
+    "id": "sentinel-tv-9951199b8800ecb5bc1775db",
+    "key": "dw.de@arabic"
   },
   {
     "id": "sentinel-tv-fc76040cd6377486c5826817",
@@ -940,12 +1156,20 @@
     "key": "elchavotv.mx"
   },
   {
+    "id": "sentinel-tv-1da4599e9daac8ba9b4c6038",
+    "key": "elche7tv.es"
+  },
+  {
     "id": "sentinel-tv-3767b3a807f63485a78ea15b",
     "key": "elevationchurchnetwork.us"
   },
   {
     "id": "sentinel-tv-99020652c58ca7ba60840ead",
     "key": "eltv.az"
+  },
+  {
+    "id": "sentinel-tv-34cb78439422cdebd743fc45",
+    "key": "empordatv.es"
   },
   {
     "id": "sentinel-tv-991a45e6df5c10607a27ce0c",
@@ -962,6 +1186,10 @@
   {
     "id": "sentinel-tv-5a0672135ab05c308aa1b833",
     "key": "englishclubtv.uk"
+  },
+  {
+    "id": "sentinel-tv-cb8415da00622f870ab1bcac",
+    "key": "equtv.it"
   },
   {
     "id": "sentinel-tv-47ed5c835370207424f51e2e",
@@ -1020,6 +1248,10 @@
     "key": "eurotv.gr"
   },
   {
+    "id": "sentinel-tv-9add5a688f393d03b0bd7fab",
+    "key": "evandisgospeltv.fr"
+  },
+  {
     "id": "sentinel-tv-834fedb16bab54cd2037fc0d",
     "key": "evtele.cg"
   },
@@ -1056,6 +1288,10 @@
     "key": "fcpublicmedia.us"
   },
   {
+    "id": "sentinel-tv-0252d32e057eb9bf8046593a",
+    "key": "filmex.mx"
+  },
+  {
     "id": "sentinel-tv-3f2e04caac1d0b91975066f5",
     "key": "filmuadrama.ua"
   },
@@ -1084,6 +1320,10 @@
     "key": "fox.us@wbrc"
   },
   {
+    "id": "sentinel-tv-357409c216066b3dd2b954cb",
+    "key": "fox.us@wftxtv"
+  },
+  {
     "id": "sentinel-tv-079451a0f3d85ac653994a86",
     "key": "foxdeportes.us"
   },
@@ -1104,6 +1344,10 @@
     "key": "frikanalen.no"
   },
   {
+    "id": "sentinel-tv-6c1cbd0d6ce4ff903dca3c27",
+    "key": "fubosportsnetwork.us"
+  },
+  {
     "id": "sentinel-tv-d430f89bbbdf85d440d62074",
     "key": "fx1.ir"
   },
@@ -1118,6 +1362,10 @@
   {
     "id": "sentinel-tv-b0b0af62b6b219777cd1102e",
     "key": "gigglemug.us"
+  },
+  {
+    "id": "sentinel-tv-2437772e7e16e287c19127d8",
+    "key": "globalfashionchannel.us"
   },
   {
     "id": "sentinel-tv-85fa0b29a7c69d9b64b4a197",
@@ -1164,6 +1412,10 @@
     "key": "grandcinema.tr"
   },
   {
+    "id": "sentinel-tv-1c5096c644f4095c1991b2ac",
+    "key": "grandetv.ve"
+  },
+  {
     "id": "sentinel-tv-6bd26625025c51e643d43ddd",
     "key": "grjngowesternmovies.de"
   },
@@ -1174,6 +1426,10 @@
   {
     "id": "sentinel-tv-fdcfe97cd2190d0dbeed6450",
     "key": "gtcpunjabi.in"
+  },
+  {
+    "id": "sentinel-tv-34a2c5c87222020642a2f505",
+    "key": "guadalupemedia.bz"
   },
   {
     "id": "sentinel-tv-2cc0f31fa22ecf3a22d5bbea",
@@ -1220,6 +1476,10 @@
     "key": "happychannel.ro"
   },
   {
+    "id": "sentinel-tv-36a24c7b8c2379e6179fdf5e",
+    "key": "harpalgeo.pk"
+  },
+  {
     "id": "sentinel-tv-ffe9fda4e334f8bab86f9e1a",
     "key": "harvesttv.in"
   },
@@ -1236,8 +1496,16 @@
     "key": "heartland.us@eastern"
   },
   {
+    "id": "sentinel-tv-1aa0ca3f4a51de3749f0af91",
+    "key": "hebeitv.cn"
+  },
+  {
     "id": "sentinel-tv-7a198300d6ae66b428804c86",
     "key": "hidost.in"
+  },
+  {
+    "id": "sentinel-tv-f4535c4b9a9c84ea6b2a9db5",
+    "key": "highvisiontv.us"
   },
   {
     "id": "sentinel-tv-50fe603f80134ca8ef0647fc",
@@ -1264,6 +1532,10 @@
     "key": "hodhodfarsitv.ir"
   },
   {
+    "id": "sentinel-tv-cead496c75f83d370e65db27",
+    "key": "holvoettv.cl"
+  },
+  {
     "id": "sentinel-tv-3ed2bfc52c1587e46c2132c9",
     "key": "homemadenation.us"
   },
@@ -1274,6 +1546,10 @@
   {
     "id": "sentinel-tv-937f637eb31cfb829b3706ac",
     "key": "hopechannelindia.in"
+  },
+  {
+    "id": "sentinel-tv-46d231092e2f12735951ce74",
+    "key": "horsecountrytv.uk"
   },
   {
     "id": "sentinel-tv-b347ab7c5ccf2be59e3b1ced",
@@ -1306,6 +1582,58 @@
   {
     "id": "sentinel-tv-527f1e9ecd6b01b99c483870",
     "key": "ibmsoultv.gn"
+  },
+  {
+    "id": "sentinel-tv-342255ccaee6a75efca1c1df",
+    "key": "iciradiocanadatele.ca@cbaftdt"
+  },
+  {
+    "id": "sentinel-tv-c648a9809186f062d48f1267",
+    "key": "iciradiocanadatele.ca@cbkftdt"
+  },
+  {
+    "id": "sentinel-tv-6086f8132c659c87b91626b8",
+    "key": "iciradiocanadatele.ca@cblftdt"
+  },
+  {
+    "id": "sentinel-tv-77a5c1b16d5ea0a139a95bad",
+    "key": "iciradiocanadatele.ca@cboftdt"
+  },
+  {
+    "id": "sentinel-tv-02d446192d161d9de8a6820b",
+    "key": "iciradiocanadatele.ca@cbuftdt"
+  },
+  {
+    "id": "sentinel-tv-353a7b2a8fb6cbc7be990499",
+    "key": "iciradiocanadatele.ca@cbvtdt"
+  },
+  {
+    "id": "sentinel-tv-c48f6764518b09cc62153d4d",
+    "key": "iciradiocanadatele.ca@cbwftdt"
+  },
+  {
+    "id": "sentinel-tv-d9069ebe9b8b7456101a5ae1",
+    "key": "iciradiocanadatele.ca@cbxftdt"
+  },
+  {
+    "id": "sentinel-tv-33dabfbcc096544dd58b2e89",
+    "key": "iciradiocanadatele.ca@cjbrdt"
+  },
+  {
+    "id": "sentinel-tv-dd322e5c120c08f8cd444288",
+    "key": "iciradiocanadatele.ca@ckshdt"
+  },
+  {
+    "id": "sentinel-tv-93085428232ba61c92da74a8",
+    "key": "iciradiocanadatele.ca@cktmdt"
+  },
+  {
+    "id": "sentinel-tv-3b98233eb4980ac309878ae3",
+    "key": "iciradiocanadatele.ca@cktvdt"
+  },
+  {
+    "id": "sentinel-tv-e62f7f6a715337be5d26ff7a",
+    "key": "icirdi.ca"
   },
   {
     "id": "sentinel-tv-3a15a790e4800d7e0861021a",
@@ -1354,6 +1682,10 @@
   {
     "id": "sentinel-tv-67add270b504d457219706ab",
     "key": "inthekitchen.us"
+  },
+  {
+    "id": "sentinel-tv-a67256ce97e5398fd6e837ac",
+    "key": "intocrime.fr"
   },
   {
     "id": "sentinel-tv-77fc0ffc3347e94f87bc3dc8",
@@ -1420,8 +1752,20 @@
     "key": "istuff.de"
   },
   {
+    "id": "sentinel-tv-2d38f10c0429eaa4c7529294",
+    "key": "itssupernaturalnetwork.us"
+  },
+  {
+    "id": "sentinel-tv-f280b54dd2f35a237839a5bf",
+    "key": "itvhd.kh"
+  },
+  {
     "id": "sentinel-tv-697ade82a76d457c6d7d682e",
     "key": "iumor.ro"
+  },
+  {
+    "id": "sentinel-tv-cfcdf62116e104a8138050b9",
+    "key": "j3newstv.br"
   },
   {
     "id": "sentinel-tv-6ee4c71b3b34cad045512716",
@@ -1432,8 +1776,20 @@
     "key": "jahonnamo.tj"
   },
   {
+    "id": "sentinel-tv-93c80c80748d4eb2ad91a3d7",
+    "key": "jambitv.id"
+  },
+  {
     "id": "sentinel-tv-64999b6cf1e3d4e1e2fa226e",
     "key": "jayatv.lk"
+  },
+  {
+    "id": "sentinel-tv-db658587c1ce3ff5453c46c0",
+    "key": "jbntv.hn"
+  },
+  {
+    "id": "sentinel-tv-1065a4c6cf1ced8d0d4b226c",
+    "key": "jemrtv.hn"
   },
   {
     "id": "sentinel-tv-66d60d35b3d28e9f03abfcfb",
@@ -1476,6 +1832,10 @@
     "key": "jordantv.jo"
   },
   {
+    "id": "sentinel-tv-def2a79f93a1ddb0d205a24c",
+    "key": "k19.at"
+  },
+  {
     "id": "sentinel-tv-cb899c6d261d4e1e5342f533",
     "key": "k7keralamchannel.in"
   },
@@ -1500,6 +1860,10 @@
     "key": "kalingatv.in"
   },
   {
+    "id": "sentinel-tv-59baf567fdb894897757b844",
+    "key": "kanald.ro"
+  },
+  {
     "id": "sentinel-tv-dee1f9fef9b0b705b4d2bf39",
     "key": "kannurvision.in"
   },
@@ -1510,6 +1874,14 @@
   {
     "id": "sentinel-tv-748154d526d5a188b584063e",
     "key": "kassouatv.bj"
+  },
+  {
+    "id": "sentinel-tv-784dde65de7c41102413693a",
+    "key": "kaumudytv.in"
+  },
+  {
+    "id": "sentinel-tv-854a06248a0e2ffed03077fa",
+    "key": "kayhantv.af"
   },
   {
     "id": "sentinel-tv-8924ff4fb7fc81adafc9244e",
@@ -1530,6 +1902,10 @@
   {
     "id": "sentinel-tv-ad03ac8dcf6f3bc2e0853a87",
     "key": "kermantv.ir"
+  },
+  {
+    "id": "sentinel-tv-13bcf6ca62188c697a4aaf9b",
+    "key": "kfontv.us"
   },
   {
     "id": "sentinel-tv-2471b74f62fd6faa4153c19f",
@@ -1554,6 +1930,10 @@
   {
     "id": "sentinel-tv-d232a7cdb4ac0942e35d9335",
     "key": "khushboobangla.in"
+  },
+  {
+    "id": "sentinel-tv-acf097137ac8411c16170976",
+    "key": "kiiold104.us"
   },
   {
     "id": "sentinel-tv-91e23e93eee5b436b814142f",
@@ -1588,8 +1968,16 @@
     "key": "koreancentraltelevision.kp"
   },
   {
+    "id": "sentinel-tv-df9dcc1732ca83b0e55a25a3",
+    "key": "kpopmix.ar"
+  },
+  {
     "id": "sentinel-tv-f89a5ef6fc624f92ed899ea0",
     "key": "ksce381.us"
+  },
+  {
+    "id": "sentinel-tv-13fd7bedb44fc5c11e19b5a0",
+    "key": "ktv.at"
   },
   {
     "id": "sentinel-tv-a89f0e2d7b7e455bbef93f49",
@@ -1640,6 +2028,10 @@
     "key": "lamorerockshowwebtv.br"
   },
   {
+    "id": "sentinel-tv-86496f175df8586df94fb0b3",
+    "key": "landletv.at"
+  },
+  {
     "id": "sentinel-tv-6d9ea9b4e7406d18d3c2a612",
     "key": "latinanoticias247.pe"
   },
@@ -1654,6 +2046,10 @@
   {
     "id": "sentinel-tv-aa7397c893014f854d63525f",
     "key": "localnow.us"
+  },
+  {
+    "id": "sentinel-tv-a1f59662cca93db2d40d700c",
+    "key": "losangelestvradio.py"
   },
   {
     "id": "sentinel-tv-dd63dd8da0aebb01b0cfaf31",
@@ -1716,6 +2112,10 @@
     "key": "makkaltv.in"
   },
   {
+    "id": "sentinel-tv-d2770fc55f5a758d76b2fe4e",
+    "key": "mango.in"
+  },
+  {
     "id": "sentinel-tv-2be712f025bad46f93750201",
     "key": "manoranjangrand.in"
   },
@@ -1742,6 +2142,10 @@
   {
     "id": "sentinel-tv-4e8802167dcc7929f59a9999",
     "key": "masmusicafm.co"
+  },
+  {
+    "id": "sentinel-tv-eeddcaf4583d9021645b8663",
+    "key": "masnetworktelevision.ve"
   },
   {
     "id": "sentinel-tv-4188eab19cbfea67374fc034",
@@ -1772,6 +2176,10 @@
     "key": "mbctv.in"
   },
   {
+    "id": "sentinel-tv-817cdb044b24c9e0105d9baf",
+    "key": "mdtv.id"
+  },
+  {
     "id": "sentinel-tv-19994204084dabdc147af374",
     "key": "mediaone.in"
   },
@@ -1782,6 +2190,10 @@
   {
     "id": "sentinel-tv-9281f864174a68aeac747341",
     "key": "mediavisionlivetv.in"
+  },
+  {
+    "id": "sentinel-tv-2a6b8c0c07dfd00534806a43",
+    "key": "mediavisiontv.in"
   },
   {
     "id": "sentinel-tv-14897c0bc862e1e96be76cff",
@@ -1800,12 +2212,20 @@
     "key": "mercytv.in"
   },
   {
+    "id": "sentinel-tv-df6c3dc8ad5e4c9322f81029",
+    "key": "metaleitortv.us"
+  },
+  {
     "id": "sentinel-tv-69978b80a18b8b66c3bf9fbc",
     "key": "mexiquensetv.mx"
   },
   {
     "id": "sentinel-tv-d97e69ba3950bc515e46b332",
     "key": "mh1prime.in"
+  },
+  {
+    "id": "sentinel-tv-1ae9853213bcf33148f29554",
+    "key": "middleeasttv.cy"
   },
   {
     "id": "sentinel-tv-a84cd6c9f10a9f59dd509a63",
@@ -1816,8 +2236,16 @@
     "key": "mierschtv.lu"
   },
   {
+    "id": "sentinel-tv-4750b69d22f95314d3ce547f",
+    "key": "ministeriolavozdeunremanentetv.us"
+  },
+  {
     "id": "sentinel-tv-5fc2da90c2f990c98c828f69",
     "key": "miras.tm"
+  },
+  {
+    "id": "sentinel-tv-92592e4e1f4bb363ec3f32f5",
+    "key": "mireasa.ro"
   },
   {
     "id": "sentinel-tv-5678c04c24701e561798ba82",
@@ -1916,6 +2344,10 @@
     "key": "multimediossaltillo.mx"
   },
   {
+    "id": "sentinel-tv-ee5b1321ac20013df81f483e",
+    "key": "muzsoyuz.ru"
+  },
+  {
     "id": "sentinel-tv-233a2a4e8b6e12c2c9dd9648",
     "key": "mythbusters.us@uk"
   },
@@ -1942,6 +2374,14 @@
   {
     "id": "sentinel-tv-3d69b62a6cbe673bd0422ebb",
     "key": "nattuvartha.in"
+  },
+  {
+    "id": "sentinel-tv-d5b0acb28fb6b0ee417f058a",
+    "key": "nbaantenaplay.ro"
+  },
+  {
+    "id": "sentinel-tv-9b0779544433953110780932",
+    "key": "nbc.us@kristv"
   },
   {
     "id": "sentinel-tv-0572e1c2e47a5bf2fc8ae5c5",
@@ -2032,6 +2472,10 @@
     "key": "newstar.in"
   },
   {
+    "id": "sentinel-tv-9a99c38c1bb8d5af90af0278",
+    "key": "newstvindia.in"
+  },
+  {
     "id": "sentinel-tv-1a7948ddc36361ff4a9fdbbd",
     "key": "newsx.in"
   },
@@ -2052,6 +2496,14 @@
     "key": "nhkworldjapan.jp"
   },
   {
+    "id": "sentinel-tv-5f5008ded0dbfc1e17c2ceb9",
+    "key": "nhlantenaplay.ro"
+  },
+  {
+    "id": "sentinel-tv-67425346de497618d5a8579b",
+    "key": "nitidatv.do"
+  },
+  {
     "id": "sentinel-tv-e1969c148f9bb8f17437fc04",
     "key": "nmmediachannelhd.in"
   },
@@ -2068,8 +2520,44 @@
     "key": "noroctv.md"
   },
   {
+    "id": "sentinel-tv-cc34d0ea1f53484f45ee581b",
+    "key": "nortenatv.ve"
+  },
+  {
+    "id": "sentinel-tv-42982e69c1b255c2fc3b0509",
+    "key": "notele.be"
+  },
+  {
     "id": "sentinel-tv-9bce7557cd4b7e1aad4c478b",
     "key": "noticiero90minutos.co"
+  },
+  {
+    "id": "sentinel-tv-75b5f1c1cddfba7ecf61ee37",
+    "key": "nouralkoddass.lb"
+  },
+  {
+    "id": "sentinel-tv-7e3827d2e33024c1ea60840f",
+    "key": "nouralsharq.lb"
+  },
+  {
+    "id": "sentinel-tv-fc901dc4e2175618a6d64c79",
+    "key": "nourelshabeb.lb"
+  },
+  {
+    "id": "sentinel-tv-0ec68c0bf587315012544c01",
+    "key": "nourmariam.lb"
+  },
+  {
+    "id": "sentinel-tv-18ce5a20b0dd495411291c0f",
+    "key": "noursat.lb"
+  },
+  {
+    "id": "sentinel-tv-d19420ad3424481e59e78444",
+    "key": "noursatenglish.lb"
+  },
+  {
+    "id": "sentinel-tv-7c5026e92a08f921db966864",
+    "key": "now80s.uk"
   },
   {
     "id": "sentinel-tv-3bfe6a73e298ad5e5f3a5dcd",
@@ -2112,6 +2600,10 @@
     "key": "ofoghtv.ir"
   },
   {
+    "id": "sentinel-tv-d37f7f316b625ab1a06d0f64",
+    "key": "olympicchannel.es"
+  },
+  {
     "id": "sentinel-tv-3c34742db9bb09843f0a6ec2",
     "key": "omroepflevoland.nl"
   },
@@ -2122,6 +2614,10 @@
   {
     "id": "sentinel-tv-8a1be7555f8b4dd608709624",
     "key": "ondanovaratv.it"
+  },
+  {
+    "id": "sentinel-tv-339bcea2fb55e3087116673f",
+    "key": "onnitv.fi"
   },
   {
     "id": "sentinel-tv-51f264869fbea3b32da499bf",
@@ -2148,6 +2644,10 @@
     "key": "otvprim.ru"
   },
   {
+    "id": "sentinel-tv-709af3aaa671cd92ee3a0cec",
+    "key": "outlaw.us@wggstv"
+  },
+  {
     "id": "sentinel-tv-4fdf20fe76fc07dc38caef5c",
     "key": "pac12insider.us"
   },
@@ -2158,6 +2658,10 @@
   {
     "id": "sentinel-tv-da4e425dc08cd6ebe76df6ce",
     "key": "palestinetv.ir"
+  },
+  {
+    "id": "sentinel-tv-9e816f848374bf0b2df80316",
+    "key": "panchetelevision.co"
   },
   {
     "id": "sentinel-tv-d759cb2765df4dd023f9b6e6",
@@ -2172,6 +2676,10 @@
     "key": "payamearameshtv.us"
   },
   {
+    "id": "sentinel-tv-30b10f07d53a2355f9a35f79",
+    "key": "pbctvchannel20.us"
+  },
+  {
     "id": "sentinel-tv-9ee89a39839390915385b9ba",
     "key": "pbs.us@wjxt"
   },
@@ -2182,6 +2690,14 @@
   {
     "id": "sentinel-tv-5183aac3c063c909c407429e",
     "key": "pequestv.pe"
+  },
+  {
+    "id": "sentinel-tv-c88ad8632afcc15fcc01e417",
+    "key": "persianacinema.fr"
+  },
+  {
+    "id": "sentinel-tv-bf1745253a8713035b1ad2fe",
+    "key": "persianamedical.fr"
   },
   {
     "id": "sentinel-tv-0c0cf556ebc547f25bc47033",
@@ -2204,8 +2720,16 @@
     "key": "placid.us@easthd"
   },
   {
+    "id": "sentinel-tv-28f2a5e07b1cb419ec6c8b1d",
+    "key": "planetachannel.ec"
+  },
+  {
     "id": "sentinel-tv-61e3e05b43c70e3c30327812",
     "key": "platzitv.es"
+  },
+  {
+    "id": "sentinel-tv-da6c707a9590c57a351c2816",
+    "key": "pmc.ae"
   },
   {
     "id": "sentinel-tv-49e0862ff11d4e595de74a7e",
@@ -2244,6 +2768,10 @@
     "key": "pratidintime.in"
   },
   {
+    "id": "sentinel-tv-e4fb5af01e3e14ad8258dfd5",
+    "key": "prima.ru"
+  },
+  {
     "id": "sentinel-tv-7abb928e9f7d0278effb1326",
     "key": "ptcchakde.in"
   },
@@ -2262,6 +2790,10 @@
   {
     "id": "sentinel-tv-46962a63760095903034327d",
     "key": "publictv.in"
+  },
+  {
+    "id": "sentinel-tv-e70016c741455c56dd14b221",
+    "key": "pulse95radio.ae"
   },
   {
     "id": "sentinel-tv-1cfa381e641fa93ff2481117",
@@ -2320,8 +2852,16 @@
     "key": "radioedelweiss.cl"
   },
   {
+    "id": "sentinel-tv-6639a1bc5191de137fc66466",
+    "key": "radiofiestademilagrostv.hn"
+  },
+  {
     "id": "sentinel-tv-39a37f1035864c6a8d057227",
     "key": "radiolakalle969fmbogota.co"
+  },
+  {
+    "id": "sentinel-tv-077729f452f6d589d8a2761a",
+    "key": "radioondadigital.pe"
   },
   {
     "id": "sentinel-tv-a2eeeac5144a7a523aa2f91e",
@@ -2332,12 +2872,20 @@
     "key": "radiosublimegraciatv.ar"
   },
   {
+    "id": "sentinel-tv-e0765d27c8c478fc370c0d38",
+    "key": "radiotelevisionmarbella.es"
+  },
+  {
     "id": "sentinel-tv-938296d0faafdaff3a3b3d9b",
     "key": "radiotvmega.bo"
   },
   {
     "id": "sentinel-tv-837582555378156aa530d52c",
     "key": "radiounotacna.pe"
+  },
+  {
+    "id": "sentinel-tv-feec88ec6d7fc00380df4645",
+    "key": "radiozu.ro"
   },
   {
     "id": "sentinel-tv-f47a5a83bad33ccbdce2293e",
@@ -2432,12 +2980,20 @@
     "key": "redemeionorte.br"
   },
   {
+    "id": "sentinel-tv-3ab4e8b9017cb1c247e64017",
+    "key": "redesbc.br"
+  },
+  {
     "id": "sentinel-tv-bc60fcde2ef30f0a7e97b6b5",
     "key": "redesptv.br"
   },
   {
     "id": "sentinel-tv-eb09c0e85c171542bdd054e0",
     "key": "regiontvcallao.pe"
+  },
+  {
+    "id": "sentinel-tv-654c5e06f284896211538aee",
+    "key": "regiotvstuttgart.de"
   },
   {
     "id": "sentinel-tv-a0cc80748dfe5a9a34a20f49",
@@ -2472,8 +3028,24 @@
     "key": "riddimhopetv.tt"
   },
   {
+    "id": "sentinel-tv-db36b90ca0d025c09b76ca47",
+    "key": "ritoquetv.cl"
+  },
+  {
+    "id": "sentinel-tv-f9fa6ed36041d77eabaa847f",
+    "key": "rmcdecouverte.fr"
+  },
+  {
+    "id": "sentinel-tv-81886bc1abfb66666db43eff",
+    "key": "rn7.nl"
+  },
+  {
     "id": "sentinel-tv-3591e50dac5a9485b7b32094",
     "key": "romanticatv.it"
+  },
+  {
+    "id": "sentinel-tv-93768464d2ee789b0aad39d6",
+    "key": "romanticfm.ro"
   },
   {
     "id": "sentinel-tv-33877a88c90ec38302d55489",
@@ -2502,6 +3074,14 @@
   {
     "id": "sentinel-tv-e8959a3405f036a0d11499a1",
     "key": "rtv1.nl"
+  },
+  {
+    "id": "sentinel-tv-dda8c30e346b09a800a860a8",
+    "key": "rtvbap.rs"
+  },
+  {
+    "id": "sentinel-tv-31e3d66c80054d154386a6d7",
+    "key": "rtvhorizon.nl"
   },
   {
     "id": "sentinel-tv-c87a2492f10dba6ac988f80f",
@@ -2604,12 +3184,32 @@
     "key": "sat1gold.de"
   },
   {
+    "id": "sentinel-tv-33c19ffbcbf2bd69272a810c",
+    "key": "sat7arabic.cy"
+  },
+  {
+    "id": "sentinel-tv-58d06477137f3d3e442ac8d1",
+    "key": "sat7kids.cy"
+  },
+  {
     "id": "sentinel-tv-e9a7f198b6f472aab23b375f",
     "key": "sbtnews.br"
   },
   {
+    "id": "sentinel-tv-9f5fc3edb7b6887147fe019e",
+    "key": "sbtv.hr"
+  },
+  {
+    "id": "sentinel-tv-9eae73e9bc450f98f4d4249f",
+    "key": "schwabnetwork.us"
+  },
+  {
     "id": "sentinel-tv-0e1e26ff3eb76eff8cc3a0f3",
     "key": "semnantv.ir"
+  },
+  {
+    "id": "sentinel-tv-812138fdf8252be791130a46",
+    "key": "senalestv.do"
   },
   {
     "id": "sentinel-tv-915ec0692a1043eb2a5d0aa9",
@@ -2618,6 +3218,10 @@
   {
     "id": "sentinel-tv-1100d37dc93f93cc6d39a01e",
     "key": "sepehrtv.ir"
+  },
+  {
+    "id": "sentinel-tv-0c2f4b498ef8df5312fb52e6",
+    "key": "servustv.at"
   },
   {
     "id": "sentinel-tv-9dfb730f9fdd45d1207729b0",
@@ -2630,6 +3234,18 @@
   {
     "id": "sentinel-tv-aa8d697b0000d6133a03170e",
     "key": "shamstv.iq"
+  },
+  {
+    "id": "sentinel-tv-7792026362712cf4fa3c58c5",
+    "key": "sharjah2.ae"
+  },
+  {
+    "id": "sentinel-tv-091cd13a8b220b82d67edfc1",
+    "key": "sharjahradio.ae"
+  },
+  {
+    "id": "sentinel-tv-edfa3feb0636e9efba6192d0",
+    "key": "sharjahsports.ae"
   },
   {
     "id": "sentinel-tv-9a847a4f3f58fac619c818bb",
@@ -2650,6 +3266,10 @@
   {
     "id": "sentinel-tv-c3f2544201570df6913e403c",
     "key": "shubhsandeshtv.in"
+  },
+  {
+    "id": "sentinel-tv-a78ccbfb44504fbecf8d0c9a",
+    "key": "sigmatv.cy"
   },
   {
     "id": "sentinel-tv-e5a75fbf066bbecb8363e3f4",
@@ -2676,12 +3296,24 @@
     "key": "snntv.ir"
   },
   {
+    "id": "sentinel-tv-39e78667c44f27c20f253ee4",
+    "key": "solivetv.ar"
+  },
+  {
     "id": "sentinel-tv-23c9c4331bf8df76a6db0ce6",
     "key": "solotv.cl"
   },
   {
+    "id": "sentinel-tv-d74c76b2427d44771f422f40",
+    "key": "somostv.ve"
+  },
+  {
     "id": "sentinel-tv-dc64d7eaae7653fb9e8fc58f",
     "key": "sonycanalnovelas.us"
+  },
+  {
+    "id": "sentinel-tv-8e3f4861e46262de4a3bcff3",
+    "key": "soonatv.co"
   },
   {
     "id": "sentinel-tv-9ac1bf79c0fb2b6925d93ebf",
@@ -2692,6 +3324,14 @@
     "key": "southvision.in"
   },
   {
+    "id": "sentinel-tv-da1fc6426e122cd91236b388",
+    "key": "soyuz.ru"
+  },
+  {
+    "id": "sentinel-tv-e9c237515fdbd594e27b088b",
+    "key": "soyuzny.ru"
+  },
+  {
     "id": "sentinel-tv-c6dd8b57a71020099beece9f",
     "key": "spccanal15.bo"
   },
@@ -2700,12 +3340,28 @@
     "key": "sportstelevision.kp"
   },
   {
+    "id": "sentinel-tv-31a68c53a4632ea1737a0746",
+    "key": "squirrel.es"
+  },
+  {
+    "id": "sentinel-tv-cb12a7e611dce4ecc0e2d38f",
+    "key": "squirrel2.es"
+  },
+  {
+    "id": "sentinel-tv-818e8112e875214396552174",
+    "key": "srktv.in"
+  },
+  {
     "id": "sentinel-tv-ff428479aca3268273e0dec3",
     "key": "starcinema.ru"
   },
   {
     "id": "sentinel-tv-c78eb5fb5383e58c9fad97d3",
     "key": "starfamily.ru"
+  },
+  {
+    "id": "sentinel-tv-0ad662ec1eff7556ee4efee1",
+    "key": "starplus.uk"
   },
   {
     "id": "sentinel-tv-6da5f8d82b0002211f26124a",
@@ -2734,6 +3390,14 @@
   {
     "id": "sentinel-tv-4f48f5e170a99d43ff475309",
     "key": "suramtv.co"
+  },
+  {
+    "id": "sentinel-tv-36504bcc59c596c143f0eb21",
+    "key": "surautv.id"
+  },
+  {
+    "id": "sentinel-tv-1001dd775431ef82b43386db",
+    "key": "surenatv.cl"
   },
   {
     "id": "sentinel-tv-c4c042f09bdac54482ca605d",
@@ -2784,6 +3448,10 @@
     "key": "tbc2.tz"
   },
   {
+    "id": "sentinel-tv-13335afb1575c1c0f1fb8b3b",
+    "key": "tdtmultimedia.bo"
+  },
+  {
     "id": "sentinel-tv-202777b00274cb074e54ffee",
     "key": "tehrantv.ir"
   },
@@ -2808,12 +3476,20 @@
     "key": "teleformula.mx"
   },
   {
+    "id": "sentinel-tv-b786eb5d7fb4fa99143cd721",
+    "key": "teleganes.es"
+  },
+  {
     "id": "sentinel-tv-8b545420cb42a24e59af2966",
     "key": "telemistretta.it"
   },
   {
     "id": "sentinel-tv-98bbd7697aa12445ba4d9458",
     "key": "telemontecarlo.it"
+  },
+  {
+    "id": "sentinel-tv-47ec335584a6f5ec407f38d3",
+    "key": "telemundocorpuschristi.us"
   },
   {
     "id": "sentinel-tv-1b10072d3babe30b521d0580",
@@ -2826,6 +3502,10 @@
   {
     "id": "sentinel-tv-9bac9015bae563c2ceeebda5",
     "key": "telesahel.ne"
+  },
+  {
+    "id": "sentinel-tv-511e496ae7ce3cb6de413c89",
+    "key": "telesanjacinto.co"
   },
   {
     "id": "sentinel-tv-5698e20575cb1f647e09536f",
@@ -2842,6 +3522,10 @@
   {
     "id": "sentinel-tv-02c04f9108c114bf5db0e74d",
     "key": "televisaoacademica.mz"
+  },
+  {
+    "id": "sentinel-tv-edb92fbfb8deb98f4a1b1839",
+    "key": "televisioncaribe.us"
   },
   {
     "id": "sentinel-tv-3acdeb16b77a6c72e4ba2632",
@@ -2868,8 +3552,16 @@
     "key": "theexplorers.ru"
   },
   {
+    "id": "sentinel-tv-428a8c1cac3c258dffbb242e",
+    "key": "thematelevision.cl"
+  },
+  {
     "id": "sentinel-tv-2bd1c73b266f65b3bcef5138",
     "key": "thepetcollective.us@sweden"
+  },
+  {
+    "id": "sentinel-tv-06facc1f3596daedeb0b71fb",
+    "key": "titotv.es"
   },
   {
     "id": "sentinel-tv-86f44f73ce257a1c67dcbb40",
@@ -2898,6 +3590,10 @@
   {
     "id": "sentinel-tv-ee43e0946e7f2fdb04218ceb",
     "key": "tomandjerry.do"
+  },
+  {
+    "id": "sentinel-tv-f2e68715aef77bf4a09cd614",
+    "key": "topstoriesbynewsy.us"
   },
   {
     "id": "sentinel-tv-091000bb04f35e091f1e97bb",
@@ -2972,6 +3668,10 @@
     "key": "tv4.pl"
   },
   {
+    "id": "sentinel-tv-2b91ef6336c896eda50329b9",
+    "key": "tv5cambodia.kh"
+  },
+  {
     "id": "sentinel-tv-76240fa8f47c3a7450e5a666",
     "key": "tv5mondechefs.fr"
   },
@@ -2998,6 +3698,10 @@
   {
     "id": "sentinel-tv-1b465cbd8d60274f66c2a405",
     "key": "tvanava.ir"
+  },
+  {
+    "id": "sentinel-tv-f3f797bf5214f81e6e4e3390",
+    "key": "tvandes.ve"
   },
   {
     "id": "sentinel-tv-3e24c42a66b750011d65ac58",
@@ -3028,6 +3732,10 @@
     "key": "tvdiariomacapa.br"
   },
   {
+    "id": "sentinel-tv-aa9182e5814b6b249ece7252",
+    "key": "tvdifusao.br"
+  },
+  {
     "id": "sentinel-tv-f167ca9e8049aaf6899f3f4a",
     "key": "tvdirect13.cw"
   },
@@ -3036,8 +3744,20 @@
     "key": "tvfromthedanishparliament.dk"
   },
   {
+    "id": "sentinel-tv-c8669a2546e9e74dd8e2d436",
+    "key": "tvg2.es"
+  },
+  {
+    "id": "sentinel-tv-097dad0380c3fa4de9c5576a",
+    "key": "tvgracia.co"
+  },
+  {
     "id": "sentinel-tv-f4db033ff273c4dc95979b34",
     "key": "tvideonews.br"
+  },
+  {
+    "id": "sentinel-tv-06a360ee6f4aefb59d23d05c",
+    "key": "tvinet.cl"
   },
   {
     "id": "sentinel-tv-d5ba058464392f64648ab45c",
@@ -3072,6 +3792,14 @@
     "key": "tvnnews.in"
   },
   {
+    "id": "sentinel-tv-2a2fa1cc8c3981f88b8604d1",
+    "key": "tvojesus.es"
+  },
+  {
+    "id": "sentinel-tv-2a8fde29ab096cd363f104dd",
+    "key": "tvomix.es"
+  },
+  {
     "id": "sentinel-tv-0ed4a120f8c9d990df4b4557",
     "key": "tvpadrecicero.br"
   },
@@ -3082,6 +3810,10 @@
   {
     "id": "sentinel-tv-53b1da4fdbb0b1e0c8ce1272",
     "key": "tvpworld.pl"
+  },
+  {
+    "id": "sentinel-tv-1f46712409867ce4383ffcaa",
+    "key": "tvr.cl"
   },
   {
     "id": "sentinel-tv-670d2c75798d283dd0eda3d2",
@@ -3116,12 +3848,20 @@
     "key": "tvsugd.tj"
   },
   {
+    "id": "sentinel-tv-6910c0e2de25ec9181c1735d",
+    "key": "tvuct.cl"
+  },
+  {
     "id": "sentinel-tv-5199a0e5e36c57bce44460ee",
     "key": "tvujat.mx"
   },
   {
     "id": "sentinel-tv-21a841244bbbcc8a69749142",
     "key": "tvuniversal.br"
+  },
+  {
+    "id": "sentinel-tv-4a2aa3064e2ec9191b5355fe",
+    "key": "uatv.cl"
   },
   {
     "id": "sentinel-tv-06aeeeda26c97c8b57a88982",
@@ -3132,8 +3872,20 @@
     "key": "unidentified.us"
   },
   {
+    "id": "sentinel-tv-bdaa9f73091bc1836368662f",
+    "key": "unserding.de"
+  },
+  {
     "id": "sentinel-tv-eef50728af7ec11afe2230bc",
     "key": "unwebtv.us"
+  },
+  {
+    "id": "sentinel-tv-2f6c4950f6315690499e6000",
+    "key": "urbanmix.ar"
+  },
+  {
+    "id": "sentinel-tv-d33f00cf4a7157960c9e0aca",
+    "key": "utalcatv.cl"
   },
   {
     "id": "sentinel-tv-8257ae0f678ce8f64993e602",
@@ -3196,12 +3948,24 @@
     "key": "vivarussia.ru"
   },
   {
+    "id": "sentinel-tv-e36b762a242fec11cb86b271",
+    "key": "voiceoflebanon.lb"
+  },
+  {
     "id": "sentinel-tv-252c655749ec64a566d5c3a2",
     "key": "vtv.ar"
   },
   {
+    "id": "sentinel-tv-bccd42a7d21e19fef01c19e0",
+    "key": "vtvvalledeaconcagua.cl"
+  },
+  {
     "id": "sentinel-tv-be4962eee9a0cb3957f0ea7b",
     "key": "w14dkd142.us"
+  },
+  {
+    "id": "sentinel-tv-856770909a7746ddc7ef7f7e",
+    "key": "watarradio.ae"
   },
   {
     "id": "sentinel-tv-b89ce9f146ef098e3a1238a0",
@@ -3312,15 +4076,43 @@
     "key": "zarintv.us"
   },
   {
+    "id": "sentinel-tv-674ea09ef1bac9f1d77ce0f0",
+    "key": "zbbhakti.in"
+  },
+  {
+    "id": "sentinel-tv-c67ab6f124ccb86912b1ec4a",
+    "key": "zbcartoon.in"
+  },
+  {
+    "id": "sentinel-tv-0681be55410405bede1c8e83",
+    "key": "zbcinema.in"
+  },
+  {
+    "id": "sentinel-tv-d8a8ce40c162635f482121fc",
+    "key": "zbmusic.in"
+  },
+  {
     "id": "sentinel-tv-7837cf5e70f576f9cdbb251f",
     "key": "zee24taas.in"
+  },
+  {
+    "id": "sentinel-tv-924b48cfddc697001130ff73",
+    "key": "zeekannadanews.in"
   },
   {
     "id": "sentinel-tv-f1be553637241d82f590142e",
     "key": "zeeone.uk@french"
   },
   {
+    "id": "sentinel-tv-45b7a645ee54a0a51bcbae40",
+    "key": "zillarbartanews.in"
+  },
+  {
     "id": "sentinel-tv-98ce45f2279014db813bc3bd",
     "key": "zoom.in"
+  },
+  {
+    "id": "sentinel-tv-426d9830376778db24f5ce33",
+    "key": "zvezda.ru"
   }
 ]

@@ -13,6 +13,12 @@
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-deed5f802b3e15e24b594bf7",
+      "type": "tv",
+      "name": "Afrafilm",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-b2a8fa40425c8c99781684b0",
       "type": "tv",
       "name": "Afraseries",

@@ -1,328 +1,604 @@
 {
   "metas": [
     {
-      "id": "sentinel-tv-e7b988cc12b34c06f1d27344",
+      "id": "sentinel-tv-40074c24f9c01ace60ed1395",
       "type": "tv",
-      "name": "Tvrivera",
-      "description": "IPTV-org playlist · CO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-95a0630d09c3f45c6943b1a4",
-      "type": "tv",
-      "name": "Tvsafina",
-      "description": "IPTV-org playlist · TJ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-708968425b35be4c3f4168a6",
-      "type": "tv",
-      "name": "Tvsayohi",
-      "description": "IPTV-org playlist · TJ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-5fc24b814d7767d37a984304",
-      "type": "tv",
-      "name": "Tvsinamo",
-      "description": "IPTV-org playlist · TJ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-622d6a9aafa431a55689da25",
-      "type": "tv",
-      "name": "Tvslo1",
-      "description": "IPTV-org playlist · SI · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-be8afdbc7f1afc18a3c25bcf",
-      "type": "tv",
-      "name": "Tvslo2",
-      "description": "IPTV-org playlist · SI · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-3102540ab5f645a94de2e8d7",
-      "type": "tv",
-      "name": "Tvsugd",
-      "description": "IPTV-org playlist · TJ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-5199a0e5e36c57bce44460ee",
-      "type": "tv",
-      "name": "Tvujat",
-      "description": "IPTV-org playlist · MX · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-21a841244bbbcc8a69749142",
-      "type": "tv",
-      "name": "Tvuniversal",
+      "name": "Redemeionorte",
       "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-06aeeeda26c97c8b57a88982",
+      "id": "sentinel-tv-3ab4e8b9017cb1c247e64017",
       "type": "tv",
-      "name": "Unahutv",
-      "description": "IPTV-org playlist · HN · Playback not verified"
+      "name": "Redesbc",
+      "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-239888c0e7f70e01fde3b5aa",
+      "id": "sentinel-tv-bc60fcde2ef30f0a7e97b6b5",
       "type": "tv",
-      "name": "Unidentified",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Redesptv",
+      "description": "IPTV-org playlist · BR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-eef50728af7ec11afe2230bc",
+      "id": "sentinel-tv-eb09c0e85c171542bdd054e0",
       "type": "tv",
-      "name": "Unwebtv",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Regiontvcallao",
+      "description": "IPTV-org playlist · PE · Playback not verified"
     },
     {
-      "id": "sentinel-tv-8257ae0f678ce8f64993e602",
+      "id": "sentinel-tv-654c5e06f284896211538aee",
       "type": "tv",
-      "name": "Utrk",
-      "description": "IPTV-org playlist · KG · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-081d7cc59405e8ace28a4fda",
-      "type": "tv",
-      "name": "Vacationchannel",
-      "description": "IPTV-org playlist · IL · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-7d2a36b7e178d13ad4e64487",
-      "type": "tv",
-      "name": "Vamtv",
-      "description": "IPTV-org playlist · CW · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-6b4939d28a3c21c5f30147b5",
-      "type": "tv",
-      "name": "Varzeshtv",
-      "description": "IPTV-org playlist · IR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-ea0b7852543534d3fa46d52d",
-      "type": "tv",
-      "name": "Vavtv",
-      "description": "IPTV-org playlist · TR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-4aa8a6f3c1298b2192922fd3",
-      "type": "tv",
-      "name": "Velayattv",
-      "description": "IPTV-org playlist · IR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-6298c306404be03a9a87995b",
-      "type": "tv",
-      "name": "Velayattvnetwork",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c50af09a039b1a02b96bdc3a",
-      "type": "tv",
-      "name": "Veotelevision",
-      "description": "IPTV-org playlist · CO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-120db19532c6c96302223150",
-      "type": "tv",
-      "name": "Vevohiphop",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c461b1a1902b3669402d2a7e",
-      "type": "tv",
-      "name": "Videomixtv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-1c98d9e7bb45e7f2cb920f7e",
-      "type": "tv",
-      "name": "Videorola",
-      "description": "IPTV-org playlist · IT · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-e5dc6487983a628fb91e8cf4",
-      "type": "tv",
-      "name": "Vilayettv",
-      "description": "IPTV-org playlist · AZ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-205b2c0a3ec26ebc530260b0",
-      "type": "tv",
-      "name": "Vivarussia",
-      "description": "IPTV-org playlist · RU · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-252c655749ec64a566d5c3a2",
-      "type": "tv",
-      "name": "Vtv",
-      "description": "IPTV-org playlist · AR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-be4962eee9a0cb3957f0ea7b",
-      "type": "tv",
-      "name": "W14dkd142",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-b89ce9f146ef098e3a1238a0",
-      "type": "tv",
-      "name": "Watavision",
-      "description": "IPTV-org playlist · VE · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-594a5b4a57b06823a2411161",
-      "type": "tv",
-      "name": "Wdrfernsehen · Koln",
+      "name": "Regiotvstuttgart",
       "description": "IPTV-org playlist · DE · Playback not verified"
     },
     {
-      "id": "sentinel-tv-b8bd231b1ece2999166d0c45",
+      "id": "sentinel-tv-f93acc73512a6f10cafa2739",
       "type": "tv",
-      "name": "Weathernews",
-      "description": "IPTV-org playlist · JP · Playback not verified"
+      "name": "Republikanewstv",
+      "description": "IPTV-org playlist · RO · Playback not verified"
     },
     {
-      "id": "sentinel-tv-6adaa304148f77cd0decdf94",
+      "id": "sentinel-tv-9f0fb70d4c48f102636d5614",
       "type": "tv",
-      "name": "Weatherspy",
-      "description": "IPTV-org playlist · AU · Playback not verified"
+      "name": "Revrylatinx",
+      "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
-      "id": "sentinel-tv-6e89f09c287530debf7091c6",
+      "id": "sentinel-tv-4930880697aa64462653b417",
       "type": "tv",
-      "name": "Westazerbaijantv",
+      "name": "Riddimhopetv",
+      "description": "IPTV-org playlist · TT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-db36b90ca0d025c09b76ca47",
+      "type": "tv",
+      "name": "Ritoquetv",
+      "description": "IPTV-org playlist · CL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f9fa6ed36041d77eabaa847f",
+      "type": "tv",
+      "name": "Rmcdecouverte",
+      "description": "IPTV-org playlist · FR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-81886bc1abfb66666db43eff",
+      "type": "tv",
+      "name": "Rn7",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3591e50dac5a9485b7b32094",
+      "type": "tv",
+      "name": "Romanticatv",
+      "description": "IPTV-org playlist · IT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-93768464d2ee789b0aad39d6",
+      "type": "tv",
+      "name": "Romanticfm",
+      "description": "IPTV-org playlist · RO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1f5d823eb9cfc02f6e522d16",
+      "type": "tv",
+      "name": "Royatv",
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-5726200d6f62a88512bcfaf8",
+      "id": "sentinel-tv-3b0682995983f5c3defcfe52",
       "type": "tv",
-      "name": "Whiplash",
+      "name": "Rrinet",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d9a7bfc33de8c625a922a718",
+      "type": "tv",
+      "name": "Rthktv35",
+      "description": "IPTV-org playlist · HK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-85ba3ff1381178cb43fb1ebc",
+      "type": "tv",
+      "name": "Rtp",
+      "description": "IPTV-org playlist · PE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-70bf6707eb00e83117281f04",
+      "type": "tv",
+      "name": "Rtrstv",
+      "description": "IPTV-org playlist · BA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e8959a3405f036a0d11499a1",
+      "type": "tv",
+      "name": "Rtv1",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dda8c30e346b09a800a860a8",
+      "type": "tv",
+      "name": "Rtvbap",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-31e3d66c80054d154386a6d7",
+      "type": "tv",
+      "name": "Rtvhorizon",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c87a2492f10dba6ac988f80f",
+      "type": "tv",
+      "name": "Rtvmeppel",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d7992c824737f2721c12644c",
+      "type": "tv",
+      "name": "Rtvnofachtkarspelentytsjerksteradiel",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b65b2918a3e290e4c5642d5a",
+      "type": "tv",
+      "name": "Rtvnovipazar",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f9e436ef087c20722dbd2b7c",
+      "type": "tv",
+      "name": "Rtvveluwezoomtv",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1289dff9e5a059655e17a85b",
+      "type": "tv",
+      "name": "Rutvkids",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1201ad4ea6d8e47c1e239b9e",
+      "type": "tv",
+      "name": "Ruv",
+      "description": "IPTV-org playlist · IS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1dfa3dc4e73e403e0fe402ac",
+      "type": "tv",
+      "name": "Rybalka",
+      "description": "IPTV-org playlist · UA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cce64e51495b65b16aa4c27a",
+      "type": "tv",
+      "name": "Ryongnamsantelevision",
+      "description": "IPTV-org playlist · KP · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-122f1253e1b7350cc2c47689",
+      "type": "tv",
+      "name": "Sabalantv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-40945621be41ca703538cc69",
+      "type": "tv",
+      "name": "Sabztv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3906c9bbad089e3956975199",
+      "type": "tv",
+      "name": "Sachsenfernsehenchemnitz",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-8ac9843b4820e4b46dbbeb4d",
+      "type": "tv",
+      "name": "Sahandtv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-140a21f8224a02da72d2a6b5",
+      "type": "tv",
+      "name": "Salamattv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-639585c93845d3adc8481242",
+      "type": "tv",
+      "name": "Saliratv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-125e7a94dcda9a46f5a12030",
+      "type": "tv",
+      "name": "Sarbedarantv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6ae11d656727e33a2e9578bc",
+      "type": "tv",
+      "name": "Sat1gold",
+      "description": "IPTV-org playlist · DE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-33c19ffbcbf2bd69272a810c",
+      "type": "tv",
+      "name": "Sat7arabic",
+      "description": "IPTV-org playlist · CY · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-58d06477137f3d3e442ac8d1",
+      "type": "tv",
+      "name": "Sat7kids",
+      "description": "IPTV-org playlist · CY · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e9a7f198b6f472aab23b375f",
+      "type": "tv",
+      "name": "Sbtnews",
+      "description": "IPTV-org playlist · BR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9f5fc3edb7b6887147fe019e",
+      "type": "tv",
+      "name": "Sbtv",
+      "description": "IPTV-org playlist · HR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9eae73e9bc450f98f4d4249f",
+      "type": "tv",
+      "name": "Schwabnetwork",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
-      "id": "sentinel-tv-403c06110cb9e889def5b581",
+      "id": "sentinel-tv-0e1e26ff3eb76eff8cc3a0f3",
       "type": "tv",
-      "name": "Whiplashcinema",
+      "name": "Semnantv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-812138fdf8252be791130a46",
+      "type": "tv",
+      "name": "Senalestv",
+      "description": "IPTV-org playlist · DO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-915ec0692a1043eb2a5d0aa9",
+      "type": "tv",
+      "name": "Senalperutv",
+      "description": "IPTV-org playlist · PE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1100d37dc93f93cc6d39a01e",
+      "type": "tv",
+      "name": "Sepehrtv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0c2f4b498ef8df5312fb52e6",
+      "type": "tv",
+      "name": "Servustv",
+      "description": "IPTV-org playlist · AT · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9dfb730f9fdd45d1207729b0",
+      "type": "tv",
+      "name": "Setarehtv",
+      "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a48e6d0586820e20b26a0842",
+      "type": "tv",
+      "name": "Shabakeh7",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
-      "id": "sentinel-tv-31834d92f470764035564097",
+      "id": "sentinel-tv-aa8d697b0000d6133a03170e",
       "type": "tv",
-      "name": "Whiplashii",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Shamstv",
+      "description": "IPTV-org playlist · IQ · Playback not verified"
     },
     {
-      "id": "sentinel-tv-4b2e47f64f931e205aa7493b",
+      "id": "sentinel-tv-7792026362712cf4fa3c58c5",
       "type": "tv",
-      "name": "Willowsports",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Sharjah2",
+      "description": "IPTV-org playlist · AE · Playback not verified"
     },
     {
-      "id": "sentinel-tv-dd2a0752edefeff63c66ce1f",
+      "id": "sentinel-tv-091cd13a8b220b82d67edfc1",
       "type": "tv",
-      "name": "Windowtv",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Sharjahradio",
+      "description": "IPTV-org playlist · AE · Playback not verified"
     },
     {
-      "id": "sentinel-tv-a21d4f4f28c8e271ee9a3fb3",
+      "id": "sentinel-tv-edfa3feb0636e9efba6192d0",
       "type": "tv",
-      "name": "Worldbilliards",
-      "description": "IPTV-org playlist · PL · Playback not verified"
+      "name": "Sharjahsports",
+      "description": "IPTV-org playlist · AE · Playback not verified"
     },
     {
-      "id": "sentinel-tv-1e49a551250944513d6a6f48",
+      "id": "sentinel-tv-9a847a4f3f58fac619c818bb",
       "type": "tv",
-      "name": "Worldchannel",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Shef",
+      "description": "IPTV-org playlist · RU · Playback not verified"
     },
     {
-      "id": "sentinel-tv-8099836626d7c980f896fd50",
+      "id": "sentinel-tv-792ebc6356153714c8a8b2a3",
       "type": "tv",
-      "name": "Worldchannel · Kocetv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-843b38c33f2c4aa7de3ad647",
-      "type": "tv",
-      "name": "Worldtvguatemala",
-      "description": "IPTV-org playlist · GT · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-723cc2a1362ce04a795dd041",
-      "type": "tv",
-      "name": "Wshopping",
+      "name": "Shinsegaetvshopping",
       "description": "IPTV-org playlist · KR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-7d9022fa54a9d23bfd8f45f3",
+      "id": "sentinel-tv-a78ccbfb44504fbecf8d0c9a",
       "type": "tv",
-      "name": "Wtv",
-      "description": "IPTV-org playlist · PE · Playback not verified"
+      "name": "Sigmatv",
+      "description": "IPTV-org playlist · CY · Playback not verified"
     },
     {
-      "id": "sentinel-tv-77101bcfabf856b4464b8fcc",
+      "id": "sentinel-tv-e5a75fbf066bbecb8363e3f4",
       "type": "tv",
-      "name": "Xhijtdt",
-      "description": "IPTV-org playlist · MX · Playback not verified"
+      "name": "Simon",
+      "description": "IPTV-org playlist · UA · Playback not verified"
     },
     {
-      "id": "sentinel-tv-0c004013490902bbee7b3b81",
+      "id": "sentinel-tv-d2cc06b3ab61110c725c1838",
       "type": "tv",
-      "name": "Xhzhztdt",
-      "description": "IPTV-org playlist · MX · Playback not verified"
+      "name": "Skorayapomoshch",
+      "description": "IPTV-org playlist · RU · Playback not verified"
     },
     {
-      "id": "sentinel-tv-0ee2fb67ff212871994f28eb",
+      "id": "sentinel-tv-3ca79c5f7b4cc3a0c0799bd8",
       "type": "tv",
-      "name": "Yahoofinance",
-      "description": "IPTV-org playlist · US · Playback not verified"
+      "name": "Skyracing1",
+      "description": "IPTV-org playlist · AU · Playback not verified"
     },
     {
-      "id": "sentinel-tv-e069174c6f00c39fc67a62f4",
+      "id": "sentinel-tv-b8e37001c48142076c5c8fe1",
       "type": "tv",
-      "name": "Yaslyk",
-      "description": "IPTV-org playlist · TM · Playback not verified"
+      "name": "Skyracing2",
+      "description": "IPTV-org playlist · AU · Playback not verified"
     },
     {
-      "id": "sentinel-tv-cbc3605f53ec81db3b26b758",
+      "id": "sentinel-tv-c92b292671b8c2bd699d7cea",
       "type": "tv",
-      "name": "Yazdtv",
+      "name": "Sl1",
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-d1a70e7d84f62d0716fdfb25",
+      "id": "sentinel-tv-96ab2b6cc7bb23e74a407103",
       "type": "tv",
-      "name": "Yuma77",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-d1de0230cebb90761ce25410",
-      "type": "tv",
-      "name": "Yurimaguastv",
-      "description": "IPTV-org playlist · PE · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c461c6b7356d20ec99c4c9c4",
-      "type": "tv",
-      "name": "Zagrostv",
+      "name": "Snntv",
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-cb3867e863ba699ad3f9c6a6",
+      "id": "sentinel-tv-39e78667c44f27c20f253ee4",
       "type": "tv",
-      "name": "Zapadoslovenskatv",
-      "description": "IPTV-org playlist · SK · Playback not verified"
+      "name": "Solivetv",
+      "description": "IPTV-org playlist · AR · Playback not verified"
     },
     {
-      "id": "sentinel-tv-edb62be66e5d3773e3985539",
+      "id": "sentinel-tv-23c9c4331bf8df76a6db0ce6",
       "type": "tv",
-      "name": "Zarintv",
+      "name": "Solotv",
+      "description": "IPTV-org playlist · CL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d74c76b2427d44771f422f40",
+      "type": "tv",
+      "name": "Somostv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dc64d7eaae7653fb9e8fc58f",
+      "type": "tv",
+      "name": "Sonycanalnovelas",
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
-      "id": "sentinel-tv-f1be553637241d82f590142e",
+      "id": "sentinel-tv-8e3f4861e46262de4a3bcff3",
       "type": "tv",
-      "name": "Zeeone · French",
+      "name": "Soonatv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9ac1bf79c0fb2b6925d93ebf",
+      "type": "tv",
+      "name": "Soundcitytv",
+      "description": "IPTV-org playlist · NG · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-da1fc6426e122cd91236b388",
+      "type": "tv",
+      "name": "Soyuz",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e9c237515fdbd594e27b088b",
+      "type": "tv",
+      "name": "Soyuzny",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c6dd8b57a71020099beece9f",
+      "type": "tv",
+      "name": "Spccanal15",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-7408a2ed3dce0c4df6ea606a",
+      "type": "tv",
+      "name": "Sportstelevision",
+      "description": "IPTV-org playlist · KP · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-31a68c53a4632ea1737a0746",
+      "type": "tv",
+      "name": "Squirrel",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-cb12a7e611dce4ecc0e2d38f",
+      "type": "tv",
+      "name": "Squirrel2",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-ff428479aca3268273e0dec3",
+      "type": "tv",
+      "name": "Starcinema",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c78eb5fb5383e58c9fad97d3",
+      "type": "tv",
+      "name": "Starfamily",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0ad662ec1eff7556ee4efee1",
+      "type": "tv",
+      "name": "Starplus",
       "description": "IPTV-org playlist · UK · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-ab8bbcc5277cbe2e29903dd3",
+      "type": "tv",
+      "name": "Studiopascotv",
+      "description": "IPTV-org playlist · PE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-81edc5d8fc3d956112be66a9",
+      "type": "tv",
+      "name": "Studiorheden",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d448e7b447956370be5288fe",
+      "type": "tv",
+      "name": "Sucremantatv",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0018eee0882f53b4d96e8c06",
+      "type": "tv",
+      "name": "Supercanal",
+      "description": "IPTV-org playlist · PE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d14c2032ca6e7e2ec36a3b45",
+      "type": "tv",
+      "name": "Supertvsmederevo",
+      "description": "IPTV-org playlist · RS · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4f48f5e170a99d43ff475309",
+      "type": "tv",
+      "name": "Suramtv",
+      "description": "IPTV-org playlist · CO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-36504bcc59c596c143f0eb21",
+      "type": "tv",
+      "name": "Surautv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1001dd775431ef82b43386db",
+      "type": "tv",
+      "name": "Surenatv",
+      "description": "IPTV-org playlist · CL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c4c042f09bdac54482ca605d",
+      "type": "tv",
+      "name": "Suyaitv",
+      "description": "IPTV-org playlist · CL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3703c83deb28b52905e530c7",
+      "type": "tv",
+      "name": "Tabarestantv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-38fa14f33d4565b557caf8fe",
+      "type": "tv",
+      "name": "Tac12campdetarragona",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-65a03ce318fb6a5c7f1a365a",
+      "type": "tv",
+      "name": "Taltv",
+      "description": "IPTV-org playlist · NE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-1873ff8612cab3bd35cd5998",
+      "type": "tv",
+      "name": "Tamasha",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-bdb80fa7ef1c19dc9ba93f8e",
+      "type": "tv",
+      "name": "Tamtv",
+      "description": "IPTV-org playlist · VE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-aa7e4b1be0a1425c3a2c5ba3",
+      "type": "tv",
+      "name": "Tanzaniasafarichannel",
+      "description": "IPTV-org playlist · TZ · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-57c473287b12db495eddcc88",
+      "type": "tv",
+      "name": "Tastemade · Us",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-a05442dacb277c44c4033135",
+      "type": "tv",
+      "name": "Tbc2",
+      "description": "IPTV-org playlist · TZ · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-13335afb1575c1c0f1fb8b3b",
+      "type": "tv",
+      "name": "Tdtmultimedia",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-202777b00274cb074e54ffee",
+      "type": "tv",
+      "name": "Tehrantv",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-41a0cd9d7e19b913b6590fb0",
+      "type": "tv",
+      "name": "Tekyemadahi",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-134c7cf79325eb91db6c37ad",
+      "type": "tv",
+      "name": "Tele6",
+      "description": "IPTV-org playlist · BO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c106a4ca1eef7f655525a059",
+      "type": "tv",
+      "name": "Telecyan",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c09b41ae53d35bc1dc82c576",
+      "type": "tv",
+      "name": "Teleformula",
+      "description": "IPTV-org playlist · MX · Playback not verified"
     }
   ]
 }

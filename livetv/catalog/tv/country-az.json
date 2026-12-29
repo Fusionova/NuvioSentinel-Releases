@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-8519c3d5d9c924877f390310",
+      "type": "tv",
+      "name": "Ayaztv",
+      "description": "IPTV-org playlist · AZ · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-99020652c58ca7ba60840ead",
       "type": "tv",
       "name": "Eltv",

@@ -37,6 +37,12 @@
       "description": "IPTV-org playlist · RU · Playback not verified"
     },
     {
+      "id": "sentinel-tv-ee5b1321ac20013df81f483e",
+      "type": "tv",
+      "name": "Muzsoyuz",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-f90073520e3d10e3f6e5d567",
       "type": "tv",
       "name": "Nevskiy",
@@ -67,6 +73,12 @@
       "description": "IPTV-org playlist · RU · Playback not verified"
     },
     {
+      "id": "sentinel-tv-e4fb5af01e3e14ad8258dfd5",
+      "type": "tv",
+      "name": "Prima",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-1289dff9e5a059655e17a85b",
       "type": "tv",
       "name": "Rutvkids",
@@ -82,6 +94,18 @@
       "id": "sentinel-tv-d2cc06b3ab61110c725c1838",
       "type": "tv",
       "name": "Skorayapomoshch",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-da1fc6426e122cd91236b388",
+      "type": "tv",
+      "name": "Soyuz",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e9c237515fdbd594e27b088b",
+      "type": "tv",
+      "name": "Soyuzny",
       "description": "IPTV-org playlist · RU · Playback not verified"
     },
     {
@@ -106,6 +130,12 @@
       "id": "sentinel-tv-205b2c0a3ec26ebc530260b0",
       "type": "tv",
       "name": "Vivarussia",
+      "description": "IPTV-org playlist · RU · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-426d9830376778db24f5ce33",
+      "type": "tv",
+      "name": "Zvezda",
       "description": "IPTV-org playlist · RU · Playback not verified"
     }
   ]

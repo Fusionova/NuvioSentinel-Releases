@@ -1,9 +1,39 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-ff507d09390f2a004e22b04a",
+      "type": "tv",
+      "name": "Ashiiltv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-eee376cc959c20e94c185c2f",
+      "type": "tv",
+      "name": "Banjartv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-60b29cf4105948f42792b626",
       "type": "tv",
       "name": "Dhohotv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-35376d34baf81b0458acc37e",
+      "type": "tv",
+      "name": "Dutatv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-93c80c80748d4eb2ad91a3d7",
+      "type": "tv",
+      "name": "Jambitv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-817cdb044b24c9e0105d9baf",
+      "type": "tv",
+      "name": "Mdtv",
       "description": "IPTV-org playlist · ID · Playback not verified"
     },
     {
@@ -16,6 +46,12 @@
       "id": "sentinel-tv-639585c93845d3adc8481242",
       "type": "tv",
       "name": "Saliratv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-36504bcc59c596c143f0eb21",
+      "type": "tv",
+      "name": "Surautv",
       "description": "IPTV-org playlist · ID · Playback not verified"
     }
   ]

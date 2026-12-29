@@ -19,6 +19,84 @@
       "description": "IPTV-org playlist · CA · Playback not verified"
     },
     {
+      "id": "sentinel-tv-342255ccaee6a75efca1c1df",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbaftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c648a9809186f062d48f1267",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbkftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-6086f8132c659c87b91626b8",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cblftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-77a5c1b16d5ea0a139a95bad",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cboftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-02d446192d161d9de8a6820b",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbuftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-353a7b2a8fb6cbc7be990499",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbvtdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c48f6764518b09cc62153d4d",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbwftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d9069ebe9b8b7456101a5ae1",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cbxftdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-33dabfbcc096544dd58b2e89",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cjbrdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-dd322e5c120c08f8cd444288",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Ckshdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-93085428232ba61c92da74a8",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cktmdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-3b98233eb4980ac309878ae3",
+      "type": "tv",
+      "name": "Iciradiocanadatele · Cktvdt",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e62f7f6a715337be5d26ff7a",
+      "type": "tv",
+      "name": "Icirdi",
+      "description": "IPTV-org playlist · CA · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-3a15a790e4800d7e0861021a",
       "type": "tv",
       "name": "Icnet3",

@@ -85,6 +85,12 @@
       "description": "IPTV-org playlist · IT · Playback not verified"
     },
     {
+      "id": "sentinel-tv-e7e711b07d8c4139a25a5c23",
+      "type": "tv",
+      "name": "8lamarinatv",
+      "description": "IPTV-org playlist · ES · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-c0856b7f6f9f4e66f1f8a1c5",
       "type": "tv",
       "name": "A7tv",
@@ -107,6 +113,12 @@
       "type": "tv",
       "name": "Abadantv",
       "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-fa59799846947b3e8b599029",
+      "type": "tv",
+      "name": "Abc · Kmghtv",
+      "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
       "id": "sentinel-tv-ac517bd9f4af01ec9370538a",
@@ -175,6 +187,12 @@
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-deed5f802b3e15e24b594bf7",
+      "type": "tv",
+      "name": "Afrafilm",
+      "description": "IPTV-org playlist · IR · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-b2a8fa40425c8c99781684b0",
       "type": "tv",
       "name": "Afraseries",
@@ -217,6 +235,18 @@
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-7de4d9f0af3e733c3298c250",
+      "type": "tv",
+      "name": "Alfaomegatv",
+      "description": "IPTV-org playlist · RO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-b47f8c29e23feebc8a1a1de8",
+      "type": "tv",
+      "name": "Alimantv",
+      "description": "IPTV-org playlist · LB · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-de93f212c5ae0dc5481b102f",
       "type": "tv",
       "name": "Aliraqia",
@@ -247,10 +277,28 @@
       "description": "IPTV-org playlist · OM · Playback not verified"
     },
     {
+      "id": "sentinel-tv-38be0ae5eadca389e4ad1c24",
+      "type": "tv",
+      "name": "Aljazeera2",
+      "description": "IPTV-org playlist · QA · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-ca591fba2c4921c30522b513",
       "type": "tv",
       "name": "Aljazeeradocumentary",
       "description": "IPTV-org playlist · QA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e1a6e10b54b1698da709d0e8",
+      "type": "tv",
+      "name": "Allblkgems",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c8c1830ab91f7e6fd88f1e19",
+      "type": "tv",
+      "name": "Alsharqiyaminkabla",
+      "description": "IPTV-org playlist · AE · Playback not verified"
     },
     {
       "id": "sentinel-tv-209b8146e6af102fa280dadd",
@@ -283,6 +331,18 @@
       "description": "IPTV-org playlist · IR · Playback not verified"
     },
     {
+      "id": "sentinel-tv-7fcafecbb880f981f16659e4",
+      "type": "tv",
+      "name": "Alwoustatv",
+      "description": "IPTV-org playlist · AE · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-17ad369bde86e6256534aef0",
+      "type": "tv",
+      "name": "Amgatv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-276895abf18c878170eba699",
       "type": "tv",
       "name": "Amgtv",
@@ -313,6 +373,18 @@
       "description": "IPTV-org playlist · PE · Playback not verified"
     },
     {
+      "id": "sentinel-tv-081a29e935c32b675bbb8861",
+      "type": "tv",
+      "name": "Anhuitv",
+      "description": "IPTV-org playlist · CN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-e977a36614c126e3cb3018b6",
+      "type": "tv",
+      "name": "Aniplusasia",
+      "description": "IPTV-org playlist · SG · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-a2a9d7986edb9695128a94cb",
       "type": "tv",
       "name": "Antena1",
@@ -331,9 +403,21 @@
       "description": "IPTV-org playlist · RO · Playback not verified"
     },
     {
+      "id": "sentinel-tv-1833317eead20ecd28166376",
+      "type": "tv",
+      "name": "Antenamonden",
+      "description": "IPTV-org playlist · RO · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-3f00f0edca172d1a374429ec",
       "type": "tv",
       "name": "Antenaplayevents",
+      "description": "IPTV-org playlist · RO · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9b1911231ad26bccd236140d",
+      "type": "tv",
+      "name": "Antenasport",
       "description": "IPTV-org playlist · RO · Playback not verified"
     },
     {
@@ -359,6 +443,12 @@
       "type": "tv",
       "name": "Apsaratv11",
       "description": "IPTV-org playlist · KH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-fdccb9bb1f8b89af86506ba2",
+      "type": "tv",
+      "name": "Aptv",
+      "description": "IPTV-org playlist · GH · Playback not verified"
     },
     {
       "id": "sentinel-tv-4e4626081c6d244df5b7fa21",
@@ -391,10 +481,46 @@
       "description": "IPTV-org playlist · TM · Playback not verified"
     },
     {
+      "id": "sentinel-tv-2f4ade20965f4bb17cda8eb1",
+      "type": "tv",
+      "name": "Artntv",
+      "description": "IPTV-org playlist · US · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-4f7e91bb122ab4e222e9e29d",
+      "type": "tv",
+      "name": "Artv",
+      "description": "IPTV-org playlist · PT · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-7bda83a39452ed8e0e3aeaef",
       "type": "tv",
       "name": "Asgabat",
       "description": "IPTV-org playlist · TM · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-5bb154a36767a541c22b192a",
+      "type": "tv",
+      "name": "Asharqdiscovery",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c6b25a12b08307b9842a3354",
+      "type": "tv",
+      "name": "Asharqdocumentary",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-eadc79ee89a571a1421d6156",
+      "type": "tv",
+      "name": "Asharqradio",
+      "description": "IPTV-org playlist · SA · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-ff507d09390f2a004e22b04a",
+      "type": "tv",
+      "name": "Ashiiltv",
+      "description": "IPTV-org playlist · ID · Playback not verified"
     },
     {
       "id": "sentinel-tv-2786ae3247ce3a7a122a476f",
@@ -451,6 +577,12 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
+      "id": "sentinel-tv-8519c3d5d9c924877f390310",
+      "type": "tv",
+      "name": "Ayaztv",
+      "description": "IPTV-org playlist · AZ · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-620d9913fd5406d64fc91518",
       "type": "tv",
       "name": "Aztecahonduras",
@@ -463,142 +595,10 @@
       "description": "IPTV-org playlist · US · Playback not verified"
     },
     {
-      "id": "sentinel-tv-4dcb8cf8ff52253942b3c16e",
+      "id": "sentinel-tv-60aa7bc03d00143640d01e1b",
       "type": "tv",
-      "name": "Balabol",
-      "description": "IPTV-org playlist · RU · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-0010ed72f1d9707f3cdf7864",
-      "type": "tv",
-      "name": "Balastan",
-      "description": "IPTV-org playlist · KG · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-cae404435eabc5b5a76998b9",
-      "type": "tv",
-      "name": "Barantv",
-      "description": "IPTV-org playlist · IR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-8c162211cf9fcd425f4865c1",
-      "type": "tv",
-      "name": "Batv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-8c922a0423b9b3ee50588468",
-      "type": "tv",
-      "name": "Batvgovernmenttv",
-      "description": "IPTV-org playlist · US · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-e8d163e58742f8b815d9477c",
-      "type": "tv",
-      "name": "Bbcnews · Europe",
-      "description": "IPTV-org playlist · UK · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-5bb3b85fab264f960e9d3c2c",
-      "type": "tv",
-      "name": "Beattv",
-      "description": "IPTV-org playlist · NL · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-f258e209ebe02cfb6c7f8f21",
-      "type": "tv",
-      "name": "Benguturktv",
-      "description": "IPTV-org playlist · TR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-e3858f2c85261d3480e87b86",
-      "type": "tv",
-      "name": "Beyaztv",
-      "description": "IPTV-org playlist · TR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-de912bee1d99b69bf425ee45",
-      "type": "tv",
-      "name": "Blueskytv",
-      "description": "IPTV-org playlist · GR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-dd19c482c948ae63d4d60d02",
-      "type": "tv",
-      "name": "Bluradio",
-      "description": "IPTV-org playlist · CO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c12f2798fbf86e99932e15c7",
-      "type": "tv",
-      "name": "Boktv",
-      "description": "IPTV-org playlist · ZA · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-8250eb9054609b031c78d320",
-      "type": "tv",
-      "name": "Boliviapuntotv",
-      "description": "IPTV-org playlist · BO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-1220efc4ce506b3db4a927bc",
-      "type": "tv",
-      "name": "Bonairetv",
-      "description": "IPTV-org playlist · BQ · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-23e21d300b2a57c87d039ac5",
-      "type": "tv",
-      "name": "Boushehrtv",
-      "description": "IPTV-org playlist · IR · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-7d7402f7bcc2c8e4965b8c2f",
-      "type": "tv",
-      "name": "Bruzz",
-      "description": "IPTV-org playlist · BE · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-59c97ebec9bb551f7bf82037",
-      "type": "tv",
-      "name": "Bucovinatv",
-      "description": "IPTV-org playlist · RO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-3c500275faea7498cf69adc4",
-      "type": "tv",
-      "name": "Bumtelevision",
-      "description": "IPTV-org playlist · CO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-78d1300d6bf584c7cb645fdb",
-      "type": "tv",
-      "name": "Cafetv24",
-      "description": "IPTV-org playlist · IT · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-5e146f69d2326cfc69c470be",
-      "type": "tv",
-      "name": "Camutv",
-      "description": "IPTV-org playlist · DO · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-00d8f65391058ef5728db702",
-      "type": "tv",
-      "name": "Canal100chinique",
-      "description": "IPTV-org playlist · GT · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-c8601abdf9ea5608f26be865",
-      "type": "tv",
-      "name": "Canal10durango",
-      "description": "IPTV-org playlist · MX · Playback not verified"
-    },
-    {
-      "id": "sentinel-tv-418e22346efba7ad566f089d",
-      "type": "tv",
-      "name": "Canal3",
-      "description": "IPTV-org playlist · BF · Playback not verified"
+      "name": "Bacanteveo",
+      "description": "IPTV-org playlist · EC · Playback not verified"
     }
   ]
 }

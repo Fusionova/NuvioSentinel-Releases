@@ -31,6 +31,12 @@
       "description": "IPTV-org playlist · IT · Playback not verified"
     },
     {
+      "id": "sentinel-tv-cb8415da00622f870ab1bcac",
+      "type": "tv",
+      "name": "Equtv",
+      "description": "IPTV-org playlist · IT · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-33aaab4cae3ca119c24763f5",
       "type": "tv",
       "name": "Laltrocorrieretv",

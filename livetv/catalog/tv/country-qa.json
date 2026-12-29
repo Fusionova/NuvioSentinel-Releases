@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-38be0ae5eadca389e4ad1c24",
+      "type": "tv",
+      "name": "Aljazeera2",
+      "description": "IPTV-org playlist · QA · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-ca591fba2c4921c30522b513",
       "type": "tv",
       "name": "Aljazeeradocumentary",

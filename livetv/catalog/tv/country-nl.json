@@ -31,9 +31,21 @@
       "description": "IPTV-org playlist · NL · Playback not verified"
     },
     {
+      "id": "sentinel-tv-81886bc1abfb66666db43eff",
+      "type": "tv",
+      "name": "Rn7",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-e8959a3405f036a0d11499a1",
       "type": "tv",
       "name": "Rtv1",
+      "description": "IPTV-org playlist · NL · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-31e3d66c80054d154386a6d7",
+      "type": "tv",
+      "name": "Rtvhorizon",
       "description": "IPTV-org playlist · NL · Playback not verified"
     },
     {

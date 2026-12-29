@@ -7,9 +7,33 @@
       "description": "IPTV-org playlist · KH · Playback not verified"
     },
     {
+      "id": "sentinel-tv-c799bdda3fc85b03aa7ef092",
+      "type": "tv",
+      "name": "Ctn",
+      "description": "IPTV-org playlist · KH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9f58f5e103372a7988e74d56",
+      "type": "tv",
+      "name": "Ctv8hd",
+      "description": "IPTV-org playlist · KH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-f280b54dd2f35a237839a5bf",
+      "type": "tv",
+      "name": "Itvhd",
+      "description": "IPTV-org playlist · KH · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-782df61ec604b9e6da244185",
       "type": "tv",
       "name": "Towntv",
+      "description": "IPTV-org playlist · KH · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-2b91ef6336c896eda50329b9",
+      "type": "tv",
+      "name": "Tv5cambodia",
       "description": "IPTV-org playlist · KH · Playback not verified"
     }
   ]

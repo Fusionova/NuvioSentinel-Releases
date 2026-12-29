@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-36a24c7b8c2379e6179fdf5e",
+      "type": "tv",
+      "name": "Harpalgeo",
+      "description": "IPTV-org playlist · PK · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-11dab7a5a11c880fcd0c6473",
       "type": "tv",
       "name": "Madanichannelenglish",

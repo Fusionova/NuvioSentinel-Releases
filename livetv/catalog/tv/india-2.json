@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "sentinel-tv-bf3d20a3c02de57ea19c5842",
+      "type": "tv",
+      "name": "Moontv",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-103177c7b12212866825d8c9",
+      "type": "tv",
+      "name": "Moviepunjab",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-bf857a2a24d3b87ee927b5d9",
+      "type": "tv",
+      "name": "Nambikkaitv",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-3d69b62a6cbe673bd0422ebb",
       "type": "tv",
       "name": "Nattuvartha",
@@ -58,6 +76,12 @@
       "id": "sentinel-tv-aa6e39fae054aec3d6241332",
       "type": "tv",
       "name": "Newstar",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-9a99c38c1bb8d5af90af0278",
+      "type": "tv",
+      "name": "Newstvindia",
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
@@ -355,6 +379,12 @@
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-818e8112e875214396552174",
+      "type": "tv",
+      "name": "Srktv",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-6da5f8d82b0002211f26124a",
       "type": "tv",
       "name": "Studiooneplus",
@@ -451,9 +481,45 @@
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
+      "id": "sentinel-tv-674ea09ef1bac9f1d77ce0f0",
+      "type": "tv",
+      "name": "Zbbhakti",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-c67ab6f124ccb86912b1ec4a",
+      "type": "tv",
+      "name": "Zbcartoon",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-0681be55410405bede1c8e83",
+      "type": "tv",
+      "name": "Zbcinema",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-d8a8ce40c162635f482121fc",
+      "type": "tv",
+      "name": "Zbmusic",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
       "id": "sentinel-tv-7837cf5e70f576f9cdbb251f",
       "type": "tv",
       "name": "Zee24taas",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-924b48cfddc697001130ff73",
+      "type": "tv",
+      "name": "Zeekannadanews",
+      "description": "IPTV-org playlist · IN · Playback not verified"
+    },
+    {
+      "id": "sentinel-tv-45b7a645ee54a0a51bcbae40",
+      "type": "tv",
+      "name": "Zillarbartanews",
       "description": "IPTV-org playlist · IN · Playback not verified"
     },
     {
