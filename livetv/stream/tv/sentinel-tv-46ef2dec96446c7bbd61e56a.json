@@ -1,9 +1,0 @@
-{
-  "streams": [
-    {
-      "name": "Tsv",
-      "title": "Reviewed playlist link · rights unverified",
-      "url": "https://tsv.md/stream/hls/tsv-online/index.m3u8"
-    }
-  ]
-}
