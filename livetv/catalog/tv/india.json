@@ -1,0 +1,16 @@
+{
+  "metas": [
+    {
+      "id": "sentinel-tv-ndtv-india",
+      "type": "tv",
+      "name": "NDTV India",
+      "description": "News · IN · Public broadcaster feed"
+    },
+    {
+      "id": "sentinel-tv-vyas",
+      "type": "tv",
+      "name": "Vyas",
+      "description": "Education · IN · Public broadcaster feed"
+    }
+  ]
+}

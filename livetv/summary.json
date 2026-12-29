@@ -1,0 +1,29 @@
+{
+  "schema": 1,
+  "sources": [
+    {
+      "id": "india",
+      "rows": 834,
+      "sha256": "1fb857978edb45f4299aa3ba7818a67ed9a2d6bd9981cc597c190170d2605ea5"
+    },
+    {
+      "id": "world",
+      "rows": 11128,
+      "sha256": "ea3a440fd5e6ffa219f7b8d78277a1ec8595530678d4b5f483ebccd1ce6f35e8"
+    }
+  ],
+  "counts": {
+    "rows": 11962,
+    "malformed": 0,
+    "unsupportedDirective": 788,
+    "unsafeUrl": 3483,
+    "unverifiedOrigin": 7685,
+    "dnsRejected": 0,
+    "duplicates": 2,
+    "variantLimit": 0,
+    "approvedStreams": 4,
+    "approvedChannels": 4
+  },
+  "mediaPlayback": "NOT_TESTED",
+  "scope": "reviewed_public_source_subset"
+}

@@ -1,0 +1,39 @@
+{
+  "id": "org.fusionova.sentinel.livetv",
+  "version": "1.0.0",
+  "name": "Sentinel Live TV",
+  "description": "Reviewed public live TV feeds. Direct playback, no client-side plugin code.",
+  "types": [
+    "tv"
+  ],
+  "resources": [
+    "catalog",
+    "meta",
+    "stream"
+  ],
+  "idPrefixes": [
+    "sentinel-tv-"
+  ],
+  "catalogs": [
+    {
+      "type": "tv",
+      "id": "all",
+      "name": "Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "india",
+      "name": "India Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "international",
+      "name": "International Live TV"
+    },
+    {
+      "type": "tv",
+      "id": "news",
+      "name": "Live News"
+    }
+  ]
+}
