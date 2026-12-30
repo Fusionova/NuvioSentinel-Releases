@@ -1,7 +1,7 @@
 {
   "name": "NuvioSentinel Reviewed",
   "version": "1.0.20261230",
-  "description": "Reviewed, pinned, licensed providers (26). Revision 65d164ff7701.",
+  "description": "Reviewed, pinned, licensed providers (25). Revision 2175c1982497.",
   "author": "NuvioSentinel",
   "scrapers": [
     {
@@ -300,6 +300,25 @@
       ]
     },
     {
+      "id": "anikoto",
+      "name": "Anikoto",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/anikoto.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
       "id": "gokuhd",
       "name": "GokuHD",
       "description": "SA7ANI/cb-providers (pinned 4db296ab)",
@@ -345,6 +364,43 @@
       ]
     },
     {
+      "id": "flixtrz",
+      "name": "Flixtrz",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/flixtrz.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "kickassanime",
+      "name": "KickAssAnime",
+      "description": "SA7ANI/cb-providers (pinned 4db296ab)",
+      "version": "1.0.0",
+      "filename": "code/P02/providers/kickassanime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "ja"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
       "id": "P09-hdhub4u",
       "name": "HDHub4u",
       "description": "nick1234-design/Nick-plugin (pinned 40514501)",
@@ -365,133 +421,11 @@
       ]
     },
     {
-      "id": "redflix",
-      "name": "RedFlix",
-      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
-      "version": "1.0.0",
-      "filename": "code/P09/providers/redflix.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "mp4",
-        "m3u8"
-      ]
-    },
-    {
-      "id": "kurage",
-      "name": "Kurage",
-      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
-      "version": "1.0.0",
-      "filename": "code/P09/providers/kurage.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "ja",
-        "en"
-      ],
-      "formats": [
-        "mp4",
-        "m3u8"
-      ]
-    },
-    {
-      "id": "moviesmod",
-      "name": "MoviesMod",
-      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
-      "version": "1.0.1",
-      "filename": "code/P09/providers/moviesmod.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en",
-        "hi"
-      ],
-      "formats": [
-        "mp4",
-        "m3u8"
-      ]
-    },
-    {
-      "id": "reanime",
-      "name": "Reanime",
-      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
-      "version": "1.0.0",
-      "filename": "code/P09/providers/reanime.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "ja",
-        "en"
-      ],
-      "formats": [
-        "mp4",
-        "m3u8"
-      ]
-    },
-    {
-      "id": "einthusan",
-      "name": "Einthusan",
-      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
-      "version": "1.0.0",
-      "filename": "code/P09/providers/einthusan.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "hi",
-        "ta",
-        "te",
-        "ml",
-        "kn",
-        "bn",
-        "mr",
-        "pa"
-      ],
-      "formats": [
-        "mp4"
-      ]
-    },
-    {
-      "id": "vidlink",
-      "name": "Vidlink",
-      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
-      "version": "2.1.0",
-      "filename": "code/P23/providers/vidlink.js",
-      "supportedTypes": [
-        "movie",
-        "tv"
-      ],
-      "enabled": true,
-      "contentLanguage": [
-        "en"
-      ],
-      "formats": [
-        "m3u8"
-      ]
-    },
-    {
-      "id": "tamilmv",
-      "name": "TamilMV",
+      "id": "tamilblasters",
+      "name": "Tamilblasters",
       "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
-      "version": "1.0.0",
-      "filename": "code/P25/src/providers/tamilmv.js",
+      "version": "1.0.1",
+      "filename": "code/P25/src/providers/tamilblasters.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -504,11 +438,28 @@
       "formats": []
     },
     {
-      "id": "xdmovies",
-      "name": "XDmovies",
+      "id": "tamilian",
+      "name": "Tamilian",
       "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
       "version": "1.0.0",
-      "filename": "code/P25/src/providers/xdmovies.js",
+      "filename": "code/P25/src/providers/tamilian.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "formats": []
+    },
+    {
+      "id": "movies4u",
+      "name": "Movies4u",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.1",
+      "filename": "code/P25/src/providers/movies4u.js",
       "supportedTypes": [
         "movie",
         "tv"
@@ -516,13 +467,31 @@
       "enabled": true,
       "contentLanguage": [
         "en",
+        "ta",
         "hi"
+      ],
+      "formats": []
+    },
+    {
+      "id": "isaidub",
+      "name": "Isaidub",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/isaidub.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
       ],
       "formats": []
     }
   ],
   "sentinel": {
-    "revision": "65d164ff7701",
-    "generatedAt": "2026-12-30T18:48:56.247Z"
+    "revision": "2175c1982497",
+    "generatedAt": "2026-12-30T20:43:38.875Z"
   }
 }
