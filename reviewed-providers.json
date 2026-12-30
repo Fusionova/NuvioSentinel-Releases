@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "716a3d7731df",
+  "revision": "65d164ff7701",
   "scope": "SECURITY_REVIEW_METADATA_ONLY_NOT_INSTALLABLE",
   "providers": [
     {
@@ -560,7 +560,7 @@
       "sourceId": "P05",
       "entryId": "4khdhub",
       "sha256": "481ab38ff714f578133aba4f80a03ab4a0e4629fe0f744d26ca3872186d33064",
-      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/fa8e76cafe45dd29a5e5d0aecdc034943a617123/providers/4khdhub.js",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/4khdhub.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -572,100 +572,86 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "aniarsiv",
-      "sha256": "d1bb892ac4c34823a87eb5b7e87d0b586557ba6aa6a862b57fd65bfd32d1ef5c",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/aniarsiv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "animeler",
-      "sha256": "bc9e8c1cda8e718802fe73ceed3311f18dd2aab8d978a400e9a8bb3f4044be70",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/animeler.js",
+      "sha256": "440efe86f9a365beb750ffdf092c3cb99102d6b0875262ea76aa6eb4ed15f952",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/animeler.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "animetr",
-      "sha256": "75cb42b6673476e5a5619588a8bdb6107af380762968e1fa4028737e302d162d",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/animetr.js",
+      "sha256": "cd094b6a8b260a5724c7a6def4f0cde53b0a49f4023d9453a048fa623735c729",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/animetr.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
-      "entryId": "asyadizi",
-      "sha256": "fccd52cddab7442be4a02ad558e04ba648ce43fbc49e8f301ef3bc0846db5b78",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyadizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "asyafanatikleri",
-      "sha256": "a9bd8ee66fc4c5780a641df674d1c7993ba4be5a7fb998504998007f85c42531",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyafanatikleri.js",
+      "entryId": "asyadizileriizle",
+      "sha256": "f70ca6b0dc74f6c1d7d2e6bf7105bdee64dbe630084e0ffaaa1df476a10388ee",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyadizileriizle.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "asyafilmizle",
-      "sha256": "739129c59309a6f008a3dd62af268aa41802f2d086b4aa80ab22369fc19e2264",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyafilmizle.js",
+      "sha256": "c8b299991b47623a9521c84aa4a7dec1c22fd80395451500cd8bd79bb87a0a3a",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyafilmizle.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "asyamax",
-      "sha256": "82eafac29321b43608b2b442c866bae00aec2b3b69f839a930aa6774a96f4260",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyamax.js",
+      "sha256": "6393eb0cdffcc718ca5fc8e25e054168b52895e32d396ec4fe8b25caf21f4d73",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyamax.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "asyawatch",
-      "sha256": "652f017194ee778905bbac206b608fa71f8f63c78fe6b1a35195a4ec478f18ad",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/asyawatch.js",
+      "sha256": "633116fc4aa0dc6099a3210bc4d977498a01aa65570967c8dfd4a42f45f125a1",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyawatch.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "atv",
-      "sha256": "452867dc7501033d10d449c0699c778e5f55c8cbdfd9cbc5c8809c7f8c02389a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/atv.js",
+      "sha256": "ce522fb2ee9dede55648e3341299e081710dca0d00106a4688722f537a58e878",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/atv.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "belgeselx",
-      "sha256": "a32b67a1d2e0ac6d48940357ba6e272af46b8cd04d23c098205ab3dda9ac9a39",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/belgeselx.js",
+      "sha256": "b1889a9247db77408faebfcea912d4859d7e3911780cd1da3e7e2423921d52d2",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/belgeselx.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "bicaps",
-      "sha256": "4e8a0108f30b45f0b13cd3a5c29410814d42da542619c6ac26ccff4007ac4a08",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/bicaps.js",
+      "sha256": "1ca61e33348e2b4a5fae852d6d888d154771247b42f22e30c94ab31a901ecd1f",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/bicaps.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "birasyadizi",
-      "sha256": "1d698b6858ee191ff4318f45aafbc58fb75f514c4e95f12eba1bc714b007720e",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/birasyadizi.js",
+      "sha256": "aa6299f3416d15142874b68f4fa6717c95f4afb721b2710b877b9587e10d64d4",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/birasyadizi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "buzfilmizle3",
-      "sha256": "d0feae67e03aca8998415c44099e66b2ba29644699c78e1f3f8c53d15150d961",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/buzfilmizle3.js",
+      "sha256": "4a9c2c43ff63daf26f594524e8598d01d8ecb95a4891440f6e28688432f76bbc",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/buzfilmizle3.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "canlidizi",
-      "sha256": "dc01387e105d1e8e478b8918dd2779b4ce5e52f1738de9670f9a8267b9e0a6bc",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/canlidizi.js",
+      "sha256": "2d64d8aedec857fb0968eef7188b18f2f4f60ac65b5c144659ad5caf3ce584e2",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/canlidizi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -685,8 +671,8 @@
     {
       "sourceId": "P05",
       "entryId": "cizgisite",
-      "sha256": "5f07a91dc9b05fddcf98dc98abba7a091cecfae7405c8816007be2f73ddaaab4",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/cizgisite.js",
+      "sha256": "41df864a6218e5dd71971a0aec49e42e9c3b0a4f7057f6d36b1fa9b4d93673ce",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/cizgisite.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -705,37 +691,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "ddizimag",
-      "sha256": "46e104fa60f1dbf589f9ba3d9522bf8e6173ff0ae186eed31c83f854d0b1d257",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/ddizimag.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "dizi89",
       "sha256": "6f5b648cdff623635ca3fb84ed86446bbb00373d129266ebc6361e7fa5d69092",
       "upstream": "https://raw.githubusercontent.com/mhr-1453/nuvio-mhr-1453/eb972ed3c70db36a514de8a95610753682aaf6bd/providers/dizi89.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "diziabi",
-      "sha256": "c85085d797ab56aac1f55cb6531fbbf1f2ccbfe69d5f2be382bf5c3fdd1743c9",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/diziabi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "diziasia",
-      "sha256": "f6ee7c9537b0b8c8d6dee0bfaf9df375fbceeffd8f4ad73cc4cdde0e0ebd45cc",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/diziasia.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizibol",
-      "sha256": "48cafdd60ee4e328e809fec55629742056e3e9bb167378ea86c46d8f987ab17f",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizibol.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -747,48 +705,6 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "dizican",
-      "sha256": "f248515af3d7885b7f2a9bd11456ed6ec9db8ea6d761b56a1624d23cc21c2080",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizican.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizicehennemi",
-      "sha256": "aeada18b40036755851867c89081ceb3ea45bea3fae15f543992201cc155b65e",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizicehennemi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizidad",
-      "sha256": "cdc742d8d2b63038022cd784a27cb663e1e7fa4dd76dae86c804616c18042eea",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizidad.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizifilmizle",
-      "sha256": "6baa20f7029fd16efda70c788805634417404371be6c9724763bb05d7f744f97",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizifilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizifon",
-      "sha256": "7a1704b0802cd3b3c072db9ca84c5025c2e66a51bd56eddb0bf67b7246159c4c",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizifon.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizigecesi",
-      "sha256": "2efa2974e920bd2627c0b4caba4e2ffd9a0131c0115931e6a9c61de8a4418e49",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizigecesi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-dizigom",
       "sha256": "8d86b70c5c164c8933daa714953e1f2a1cd8b30516445e8022d673ac8fee1bcb",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/dizigom.js",
@@ -796,37 +712,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "diziizle",
-      "sha256": "fe92483f0aec35afe8c1290696a32c019a141285808a139a82ba8528190dff0b",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/diziizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-dizikorea",
       "sha256": "a42749ab14161718f888635a42d880c908b3ccf934007e0a2c194dec492bfc14",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/dizikorea.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizikorea3",
-      "sha256": "3ac12583d030035be3e0f0ec4d4d714e03403f1c63bb64938412a2475f06d53a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizikorea3.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizikutusu",
-      "sha256": "3f8a27e6f79cb81d87849b28ded6bdc7921eeb637e883f3c02039e87a53447ff",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizikutusu.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizilab",
-      "sha256": "4d515f4296ef9c53a4e345df1e44b7451ec643427e42d3fedd9095ba0bfbcd20",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizilab.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -852,44 +740,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "dizimanya",
-      "sha256": "b30870a1004960173029127cd19305f9f22950cd89741b3362da37bd93be85e2",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizimanya.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-dizipal",
       "sha256": "0fff4ff43e973540f953d6cde05dab3e21d3f86e92d6bba31fe39a812a01dc24",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/dizipal.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizirella",
-      "sha256": "0d8e1b2ee19eee4768b86c7e11eb1742086322f95352a827513518b8cfbe06a7",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizirella.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "diziroll",
-      "sha256": "f1c6391512d06326335bf1065794b016205d87eab157cfc9c297aaa8e3ede17b",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/diziroll.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizisol",
-      "sha256": "56c9d219fc76ca1532ed24b29db569602f34d2ac2815b6e5a218da04ee141ea0",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizisol.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dizist",
-      "sha256": "3c1d5dade536ab9034d2368ee9363aade1ab9e1465c848fcbe6d5ba0547afb2e",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dizist.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -901,65 +754,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "dmax",
-      "sha256": "ef343b87641dced2d36f896f16d70f7f86be4526966bb2d98f32a38454a3ec04",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dmax.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dramadizilerim",
-      "sha256": "79f75df758b89d21bbf35af4044d1abc1a0ea9e4530c8deb700c7ecd58ba59d5",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dramadizilerim.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dramadunyam",
-      "sha256": "709d8e531c5e57a5038f4b146c69a1576265739717ddb0ddaae47266348c4157",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dramadunyam.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "dramavakti",
-      "sha256": "948c76e335db3794e096bd362a7d1e4043321f8251f88373dfee2e6368a32f80",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/dramavakti.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "filmekseni",
       "sha256": "73d537ae49aafc446a4b803c3621e18126040e778fc9952a8d2d2b410501dcfd",
       "upstream": "https://raw.githubusercontent.com/Wekmed/nuvio/c48881cb0b6ce191af3eba4163f2f8016ae3531d/providers/filmekseni.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmburada",
-      "sha256": "b2d4988e9231f56a93556da167e63c5a654a1ce326eaa87bc945b9202ccd84d6",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmburada.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmcibaba",
-      "sha256": "b5095e108842ab65f323f0c01f68ff3a7f5a89d56d4390a14372ae945da2939d",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmcibaba.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmdozu",
-      "sha256": "0facd95877100e626b5fe9c0755fe04f28cc8518f804697aac5d3f24bacbbff7",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmdozu.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmgecesi",
-      "sha256": "2b34dac860dae416d474af4960783700e69b88b147e6f1ad3d3fa49b2fffbcd7",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmgecesi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -978,44 +775,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "filmifullizle",
-      "sha256": "53599464be9d0d4fd9358e61db3c486fe501654ff5f07cb4f8ac5c8a9186da9d",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmifullizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmizle",
-      "sha256": "2e7b8fcaf7b1cac6f1e54be47f970ca38e744e8902b59586684f3aec6c7420ac",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmizlech",
-      "sha256": "67c5d0fe7782d488eaa871abcdf04ba60606f795e5409de16b606dc523a5912f",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmizlech.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmizlehell",
-      "sha256": "78da022a66771a85a16578e331b9125296be8422b504675fdbee31f88a521f4e",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmizlehell.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-filmkovasi",
       "sha256": "505cf663568b6f258f79d87c530a4a2ba30fd04fe111577ead2d6215b11f686d",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/filmkovasi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "filmkovasi",
-      "sha256": "f8aa4dccc4c39610c410a1a248eb20dfeea105882499a239e3b63db576c940f1",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/filmkovasi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1041,65 +803,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "hdfilmcehennemi2",
-      "sha256": "7405f2308b073c1101b24ed2d68e6ecadebe447fc28d88dee654439f7f979a98",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/hdfilmcehennemi2.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "hdfilmdiziizle",
-      "sha256": "9ca9b8dccd81f6d8f744eb50e996b4abf6c69f86d7f422f5c52a3bb4eb669a35",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/hdfilmdiziizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "hdfilmizlebest",
-      "sha256": "8e1d948ca04e906576a16ccbea7409c34102f1ac622e815c8eb1f2b3302f381a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/hdfilmizlebest.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "hdkore",
-      "sha256": "240cf578a5d842aadb3f51220635be81152bbc9f2cd8de60779e92353fcf2a0d",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/hdkore.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-hintfilmizle",
       "sha256": "1b7b060b0796d7f98f08a58e86d93f2c06f0d1541b9ce1db7850097b9204e03f",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/hintfilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "izle7",
-      "sha256": "fb7b6f5ca88ce58823883f43021c9a85cf43fae302da69b1d1a72d9755185103",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/izle7.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "izlefilm",
-      "sha256": "ab77ddaa9211a3fadb28c71c36b6b50e753a0ae65ec9e1851b3177b1c0b0ef77",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/izlefilm.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "inattvdizi",
-      "sha256": "39cc61e7a977eb09c8826b27d88e7893ab691b760256c89a97ef79b38af51e5a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/inattvdizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "inattvfilmler",
-      "sha256": "5644acdbf60f04de8f94a0c041e4cb8695db8d2f052acc8610ef6bfb7210fead",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/inattvfilmler.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1113,14 +819,7 @@
       "sourceId": "P05",
       "entryId": "justbox",
       "sha256": "76f9cc932b057b2fc407c51d311aaf9c131f4b9dd73de12b456d99a49e9d5daa",
-      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/fa8e76cafe45dd29a5e5d0aecdc034943a617123/providers/justbox.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "kanald",
-      "sha256": "c878da7fd9f4510fd063ddd958f5cbd19847e9037382e479145bcabcd73bdc7f",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/kanald.js",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/justbox.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1132,30 +831,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "koreanturk",
-      "sha256": "8a72363779f07c6d006c2276efa42482d2f0e5943c53b4904eed24b611b97bae",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/koreanturk.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "kralfilmizle",
-      "sha256": "e8c29688c87d7b3d2b1d4d93d8ac924b2f3601eccf25de411276fbdcef923ddf",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/kralfilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-kultfilmler",
       "sha256": "78fa7561e4bd2eabfaa0cef24c97fc2bb5950dc4b7f94020afa1053c35c5667d",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/kultfilmler.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "lovefilm",
-      "sha256": "5853a0c2a52ea24de140eb2713eba559e7e2d2857f1516bb0f6070e83baf0ccb",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/lovefilm.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1170,27 +848,6 @@
       "entryId": "m3u_provider",
       "sha256": "a9980334d52f1cf2cc82af1cbf83d2654c902ed5dd78e4cdaf179b6b2241cc23",
       "upstream": "https://raw.githubusercontent.com/Wekmed/nuvio/c48881cb0b6ce191af3eba4163f2f8016ae3531d/providers/m3u_provider.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "minidiziizle",
-      "sha256": "997f4cef9d51902cd1a41bb2a4602acda44242515a7e7c4c9d1fcd70ad2fdaeb",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/minidiziizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "minikacocuk",
-      "sha256": "5ad58548e0f77bbfb6a1b3052ffec6071067700847c9ab44fe3fff3a14e61da0",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/minikacocuk.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "minikago",
-      "sha256": "d2ed8b3ca2c8e81aaf5a71c5ae21f6df277eb350b5064ff56631d320d9b76196",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/minikago.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1223,44 +880,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "netfilmizle",
-      "sha256": "5c797e009e7dd86b7bf348ec6edb405dbb5e449205d644ae706706e0ec627531",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/netfilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "netmirror",
       "sha256": "8bc36ecb95ac9e9b6c44ed4e0aff2d86f899b4c26566b2381d2c9cf63fc2a1cc",
       "upstream": "https://raw.githubusercontent.com/mooncrown04/nuviotr/bc7e20bf1a6929f6637867b03145b0e18bdd2c55/providers/netmirror.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "nowtv",
-      "sha256": "69dc83613302d5ade80abbd9da69d4b98e1742bb6bcd82ba8764d82c84fb72b8",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/nowtv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "onepacetr",
-      "sha256": "c18b30b1de56f763ba4dc7eed98bbaa8af94d0fc837fe3cfd5a8e7726a29754a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/onepacetr.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "onlinedizi",
-      "sha256": "188f536aee0f911ae7ab145607f7c67a9b2411313d02cd040fb28eeac337d397",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/onlinedizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "onlinefilmizle",
-      "sha256": "364681d59c95eb8441d8d5ece71fccb0c417685b5fc498a8e50b0caa9baa85b8",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/onlinefilmizle.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1335,23 +957,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "rectv",
-      "sha256": "5e53c3d5d83d45e13cde58cafda3886889f83028efcf3279323e01c1a59aeec9",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/rectv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "roketdizi",
-      "sha256": "f42f999de177c2530b831881e42c81757e03242e17a9cd2e8ebcb430752db7b3",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/roketdizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "selcukflix",
       "sha256": "a392b646209368034b033e1a35fbcf82e06c6ed46151474975caa2d229f88ec9",
-      "upstream": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/9ce0a4dd06a225fdee8986e010c21b7ba2391c14/nuvio/providers/selcukflix.js",
+      "upstream": "https://raw.githubusercontent.com/re-cox/cloudstream-dizi-repo/4eecd62cff65bcc9454912fac97f7eb8604ba3e9/nuvio/providers/selcukflix.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1370,58 +978,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "shortizle",
-      "sha256": "166d62bb68ce0f42ff7fbb4bc5d23462cc49672576e9aadb7037d9c5a8ab1f58",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/shortizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "showtv",
-      "sha256": "c135ed1271e638eccb761f11c117666a0af06c4aec7ad08bf94db5cc24e8049f",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/showtv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "sinemaizle",
-      "sha256": "a1c7426b555d14e95bf7397930f5b41701dc9968ba6b7806e6ef6166b655ead0",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/sinemaizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "sinemakolik",
-      "sha256": "e986811592662b5a819efe2d84e5978369ae02d0f77bfc28af6dfee0c8c34baa",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/sinemakolik.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-sinematv",
       "sha256": "2bb2d0b88555d102595623e8f6916ec3ffbde2bc1d579f360829f0fe16fd9e4b",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/sinematv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "sinemetrik",
-      "sha256": "8b26d6b4e8fcf7d6782805bfc9c955fbb2d4fc1634f4cf5e66f5540205700388",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/sinemetrik.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "sinezy",
-      "sha256": "ded0fdd32fe9ce303dfa5bc4019755aadaad1e0cd68a689ec1dbe1d5ffcb0880",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/sinezy.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "startv",
-      "sha256": "5aeee401133c8138e22bf8e2a66a8ebcf8c5d0337f1efb48d84aa074e9fd874f",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/startv.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1440,58 +999,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "tlctr",
-      "sha256": "68229d938c874fd7662363eb0dc521f3afb502b0586d5ed4de76ca561285ee72",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/tlctr.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "trt1",
-      "sha256": "5bdcec704d2f8368c892177e20fd5f39b5d800f025c7bafe0e54b7d7a69be41a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/trt1.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "tungtube",
       "sha256": "f6c2402c24bc0bfca19d98f2fbd7a3385e585181f3ab89abda13841dfa78effe",
-      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/fa8e76cafe45dd29a5e5d0aecdc034943a617123/providers/tungtube.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "turkanimetv",
-      "sha256": "979d3819234c80987c0fd4db46c62cd6e4499ed2597a68d0164ec56a3f2b622d",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/turkanimetv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "turkcecizgi",
-      "sha256": "74d0b195537f2b909792784b762981e88392c4559c2249b7e4a509b3a20d7a81",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/turkcecizgi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "turkcedizi",
-      "sha256": "9de7e4e9f728a233227dfc4b351cbc9e2b3b00168ac2da9a91262989c15edef0",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/turkcedizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "tv2",
-      "sha256": "61bd819322a44717a085939833605d86368e22921e08f4abc861b2b53070c553",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/tv2.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "tv8",
-      "sha256": "2db9562fe15c35b710dd06798822dc65c9e9203f5d355a1bc2f76d67e663b7db",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/tv8.js",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/tungtube.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1503,20 +1013,6 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "ultrafilmizle",
-      "sha256": "1dae5a5b7ec2a923ae46f62d4bf503e2bd757df4168fe5abed3f65b9c3adec10",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/ultrafilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "venusfilmizle",
-      "sha256": "4fb27630d54319a0bfd3d86352fba12a625faa651c31bf0952dc69bf32eb8ec5",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/venusfilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "csnuvio-watch2movies",
       "sha256": "f424a231398b31a6b4685dacfcf86436719e9cefb1b7177b2eafcbcee7a30964",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/watch2movies.js",
@@ -1524,226 +1020,170 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "webdramaturkey2",
-      "sha256": "9e0e6481ea285c4a65e8f104bd9345443f2537f43ace7fd0e08701823f92fdd4",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/webdramaturkey2.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "webfilmizle",
-      "sha256": "9526d0b807c4c2179109870c0eda1823d14271a70780b5465c337e2207bcecc3",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/webfilmizle.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "weboo",
-      "sha256": "3fe9e9b3b0019700accc657a3695bdb88361e65b9e059816d5b224fb128b0175",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/weboo.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
       "entryId": "wiocinema-7reels",
       "sha256": "b59aadf8f7a92d0dff83e5f081a3b5262048d2f2d3456f053327f968f8337d00",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-7reels.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-7reels.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-bingebang",
       "sha256": "022882790c2539a064e2eed17a42cca56f3cfdf7e094363fb88eaf04a18815ec",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-bingebang.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-bingebang.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-cinecat",
       "sha256": "4867ffa9c5266f9ddc5aaf172b114951161ca3eedf87c3cd7068598cf70bae03",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-cinecat.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-cinecat.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-cinestream",
       "sha256": "07c2c803e0b394f684442a5a5f764454096ba895a29fc192442b405114b5eb8c",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-cinestream.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-cinestream.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-clipbox",
       "sha256": "960d487f6bb34347191f13994eda8cec737b1f26893efbdb0067a3ac0b747196",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-clipbox.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-clipbox.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-flixnetwork",
       "sha256": "8a17f50f0f40a99a7d5ba036111e163831ebc60856d105bca6276155cfadb1d2",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-flixnetwork.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-flixnetwork.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-mapple",
       "sha256": "af1c2ce6dd720f4590f8736e79357c766fa318041a91300bb9c0f2e2a27182fa",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-mapple.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-mapple.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-newtane",
       "sha256": "362b7bffb360c606637e6e90e4f5a7a0d72e16954f9066409270d3c1d872588d",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-newtane.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-newtane.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-velarium",
       "sha256": "de0285c18dfc744d0b1b0b62730060b5cc12f2827b0f2782175ae4c67c4fa243",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-velarium.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-velarium.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiocinema-watch2movies",
       "sha256": "58fa2c0bcd7fe3fc57ea871ad613d0c94c86d708431811166e8f465a8024a0be",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/wiocinema/providers/wiocinema-watch2movies.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/wiocinema/providers/wiocinema-watch2movies.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-animecix",
       "sha256": "312723b082f6dc645ff7bed57cfdd90074eb9e7dba5902c4efda91db46557127",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-animecix.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-animecix.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-cizgimax",
       "sha256": "849c00b74954cba6696d50e2eb31ec3121ab808d9265c085603c992e3140d4af",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-cizgimax.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-cizgimax.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-dizibox",
       "sha256": "97d10d5099ba668129632cf4df84e29f00e4acbdd176aaef0252b1e3f008ad83",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-dizibox.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-dizibox.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-dizimom",
       "sha256": "d1e070d7eec4a972752c73cbb9be8f376800f290303d9864660d335d86d939ae",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-dizimom.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-dizimom.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-filmmakinesi",
       "sha256": "687ae870007385ecf4a763d263301f14c5feac881259eb664b2d7c43b6b1f2a7",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-filmmakinesi.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-filmmakinesi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-filmmodu",
       "sha256": "581f46f7e1cc1521662d8f0e3102d3f9b8c89959652139712853d8f839ceeaf7",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-filmmodu.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-filmmodu.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-hdfilmcehennemi",
       "sha256": "df272fab3cd074ca8692efe9da6c57869862d01a59fdb2550668594cdb5c1faa",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-hdfilmcehennemi.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-hdfilmcehennemi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-hdfilmdelisi",
       "sha256": "85a6a926a7e745637001ef8505b5df1523de892215ea754753ab52d1713ccbe3",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-hdfilmdelisi.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-hdfilmdelisi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-hexa",
       "sha256": "3a2d4ec48f4a91dc8928ea8c1ef5fc2dbd23a598b16c688b24c4c0f73a2fe727",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-hexa.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-hexa.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-setfilmizle",
       "sha256": "843e08264580405b41071c5713a495c971996a65551b0d41675499bd07c1b008",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-setfilmizle.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-setfilmizle.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-vidcore",
       "sha256": "1ff2db3d583a3c74917afd27c0ee605d3f52e934d4286e7a070701c1a4a1fea9",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-vidcore.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-vidcore.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-vidfastpro",
       "sha256": "fc5608b9d92fa7e26fc9719f70b4e3cf4579fa3e11ed7926b10379e53c67f6c3",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-vidfastpro.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-vidfastpro.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-vidup",
       "sha256": "333d904baf4f0bae96a574a8198cbe58aee9346eb22a9a43084ea034d53adec0",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-vidup.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-vidup.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
       "sourceId": "P05",
       "entryId": "wiosinema-xpass",
       "sha256": "a5d279c190eba54c3ffa3c6433ec469c7ea837d9515d26eadf37e9c09bd1105e",
-      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/40efdebdaeb089b56f0c7a1a000ce03936405546/providers/wiosinema-xpass.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "yerlidiziler",
-      "sha256": "04de9ed706b9a9f4d83c9ef05e3b8efe92dccd5755ce0531bdc3c7cc30a118be",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/yerlidiziler.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "yesilcamtv",
-      "sha256": "5318198139ae247fabc41c7dad48bc6c3cf1e118e884d0d16773f4e3134831c2",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/yesilcamtv.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "youtubedizifilm",
-      "sha256": "228f0afe3fd78308be170bd241fd3a42227c5e6e9147e8328a68d5ccaf07b65a",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/youtubedizifilm.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "zdizi",
-      "sha256": "1abc25af91a78df954e01f72222f980141090055a6147113b00fedfad0a9d294",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/zdizi.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P05",
-      "entryId": "zipfilmizle",
-      "sha256": "c764a4797809cb1b806580ca2ff8317e4fbaae50c3a6fdfd066f731ef13ed586",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/b142ab1452d73323b0c8d60c50416fc939035e18/nuvio/providers/zipfilmizle.js",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/dc7c740a56a6a6696098a4146e29404800b1745f/providers/wiosinema-xpass.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
