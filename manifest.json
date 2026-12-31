@@ -1,7 +1,7 @@
 {
   "name": "NuvioSentinel Reviewed",
   "version": "1.0.20261231",
-  "description": "Reviewed, pinned, licensed providers (26). Revision d5330cb2182d.",
+  "description": "Reviewed, pinned, licensed providers (46). Revision c4f7c6622fdf.",
   "author": "NuvioSentinel",
   "scrapers": [
     {
@@ -421,6 +421,411 @@
       ]
     },
     {
+      "id": "redflix",
+      "name": "RedFlix",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/redflix.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "kurage",
+      "name": "Kurage",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/kurage.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "moviesmod",
+      "name": "MoviesMod",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.1",
+      "filename": "code/P09/providers/moviesmod.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "playimdb",
+      "name": "PlayIMDb",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/playimdb.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "reanime",
+      "name": "Reanime",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/reanime.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ja",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "einthusan",
+      "name": "Einthusan",
+      "description": "nick1234-design/Nick-plugin (pinned 40514501)",
+      "version": "1.0.0",
+      "filename": "code/P09/providers/einthusan.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn",
+        "bn",
+        "mr",
+        "pa"
+      ],
+      "formats": [
+        "mp4"
+      ]
+    },
+    {
+      "id": "movieblast",
+      "name": "MovieBlast",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.0.0",
+      "filename": "code/P23/providers/movieblast.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "te",
+        "hi",
+        "en"
+      ],
+      "formats": [
+        "mp4",
+        "mkv"
+      ]
+    },
+    {
+      "id": "P23-hdhub4u",
+      "name": "HDHub4u",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.2.0",
+      "filename": "code/P23/providers/hdhub4u.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ]
+    },
+    {
+      "id": "cinezo",
+      "name": "Cinezo",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.0.12",
+      "filename": "code/P23/providers/cinezo.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "hdmovie2",
+      "name": "🎬 HDMovie2",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.1.0",
+      "filename": "code/P23/providers/hdmovie2.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "P23-moviesdrive",
+      "name": "MoviesDrive",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.8.1",
+      "filename": "code/P23/providers/moviesdrive.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi",
+        "bn",
+        "ta",
+        "te"
+      ],
+      "formats": [
+        "mkv",
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "nxsha",
+      "name": "Nxsha",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.1.0",
+      "filename": "code/P23/providers/nxsha.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "rivestream",
+      "name": "RiveStream",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.0.8",
+      "filename": "code/P23/providers/rivestream.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "ml",
+        "bn"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "ssrmovies",
+      "name": "SSR Movies",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.0.6",
+      "filename": "code/P23/providers/ssrmovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4",
+        "mkv"
+      ]
+    },
+    {
+      "id": "vidbox",
+      "name": "Vidbox",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.0.8",
+      "filename": "code/P23/providers/vidbox.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en",
+        "ta",
+        "te",
+        "ur",
+        "ml",
+        "bn"
+      ],
+      "formats": [
+        "m3u8",
+        "mp4"
+      ]
+    },
+    {
+      "id": "movielinkbd",
+      "name": "MovieLinkBD",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.1.0",
+      "filename": "code/P23/providers/movielinkbd.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "bn"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8"
+      ]
+    },
+    {
+      "id": "play4u",
+      "name": "Play4u",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "1.1.0",
+      "filename": "code/P23/providers/play4u.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi",
+        "ta",
+        "te",
+        "ml",
+        "kn"
+      ],
+      "formats": [
+        "mp4",
+        "m3u8",
+        "mkv"
+      ]
+    },
+    {
+      "id": "vidlink",
+      "name": "Vidlink",
+      "description": "Shreesh-o/nuvio-in (pinned 2d46b20a)",
+      "version": "2.1.0",
+      "filename": "code/P23/providers/vidlink.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en"
+      ],
+      "formats": [
+        "m3u8"
+      ]
+    },
+    {
+      "id": "tamilmv",
+      "name": "TamilMV",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/tamilmv.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "ta",
+        "en"
+      ],
+      "formats": []
+    },
+    {
       "id": "tamilblasters",
       "name": "Tamilblasters",
       "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
@@ -490,6 +895,23 @@
       "formats": []
     },
     {
+      "id": "toonhub",
+      "name": "ToonHub",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/toonhub.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "hi",
+        "en"
+      ],
+      "formats": []
+    },
+    {
       "id": "xdmovies",
       "name": "XDmovies",
       "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
@@ -508,7 +930,7 @@
     }
   ],
   "sentinel": {
-    "revision": "d5330cb2182d",
-    "generatedAt": "2026-12-31T03:47:46.774Z"
+    "revision": "c4f7c6622fdf",
+    "generatedAt": "2026-12-31T19:52:18.363Z"
   }
 }
