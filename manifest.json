@@ -1,7 +1,7 @@
 {
   "name": "NuvioSentinel Reviewed",
-  "version": "1.0.20261230",
-  "description": "Reviewed, pinned, licensed providers (25). Revision 2175c1982497.",
+  "version": "1.0.20261231",
+  "description": "Reviewed, pinned, licensed providers (26). Revision d5330cb2182d.",
   "author": "NuvioSentinel",
   "scrapers": [
     {
@@ -488,10 +488,27 @@
         "en"
       ],
       "formats": []
+    },
+    {
+      "id": "xdmovies",
+      "name": "XDmovies",
+      "description": "Abinanthankv/NuvioRepo (pinned 83f0d168)",
+      "version": "1.0.0",
+      "filename": "code/P25/src/providers/xdmovies.js",
+      "supportedTypes": [
+        "movie",
+        "tv"
+      ],
+      "enabled": true,
+      "contentLanguage": [
+        "en",
+        "hi"
+      ],
+      "formats": []
     }
   ],
   "sentinel": {
-    "revision": "2175c1982497",
-    "generatedAt": "2026-12-30T20:43:38.875Z"
+    "revision": "d5330cb2182d",
+    "generatedAt": "2026-12-31T03:47:46.774Z"
   }
 }

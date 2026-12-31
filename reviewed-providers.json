@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "2175c1982497",
+  "revision": "d5330cb2182d",
   "scope": "SECURITY_REVIEW_METADATA_ONLY_NOT_INSTALLABLE",
   "providers": [
     {
@@ -71,13 +71,6 @@
       "entryId": "moviesmod",
       "sha256": "634568eb4b60067bde3b166043c959cdcd4f226ef965c8526f22153fd0e566a2",
       "upstream": "https://raw.githubusercontent.com/Shreesh-o/nuvio-lite/1026949adb262fd304ccc94dd965b26cba8b45b8/providers/moviesmod.js",
-      "distribution": "PINNED_PROVENANCE_ONLY"
-    },
-    {
-      "sourceId": "P01",
-      "entryId": "xdmovies",
-      "sha256": "f5214dda1b0e7e0492a4ef3c64c369908c6efe238cf432b97a88fbb149221ec4",
-      "upstream": "https://raw.githubusercontent.com/Shreesh-o/nuvio-lite/1026949adb262fd304ccc94dd965b26cba8b45b8/providers/xdmovies.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -712,9 +705,9 @@
     },
     {
       "sourceId": "P05",
-      "entryId": "asyadizileriizle",
-      "sha256": "f70ca6b0dc74f6c1d7d2e6bf7105bdee64dbe630084e0ffaaa1df476a10388ee",
-      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyadizileriizle.js",
+      "entryId": "asyadizi",
+      "sha256": "91968f4c2351df1b08e8649b1755813872ca73416c8c268d648ee4a9a7b41a22",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/asyadizi.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1601,6 +1594,48 @@
     },
     {
       "sourceId": "P05",
+      "entryId": "tungtube",
+      "sha256": "f6c2402c24bc0bfca19d98f2fbd7a3385e585181f3ab89abda13841dfa78effe",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/tungtube.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "turkanimetv",
+      "sha256": "75fe281469faf05be19c6b4cbad458d1835003f813196884469c23dbb3af18d1",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/turkanimetv.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "turkcecizgi",
+      "sha256": "e01c03938e4c6a624bdb307c41e0a0997af10c1156dc46fd6f95416b0b8869a0",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/turkcecizgi.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "turkcedizi",
+      "sha256": "b3a49a07d6fa2f7c3e5e0c6d9a8e140e5cce280e55d68f67e5ff6ab8d2d608f5",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/turkcedizi.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "tv2",
+      "sha256": "4ab646b9822031c0be9fe54895213b276eef34ed837fc59a7b71d3f4af7ad50f",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/tv2.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "tv8",
+      "sha256": "e42de3157ea2c0e1e113c238c34e3b52c2661afcc483c165fb16e3664fcef0ab",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/tv8.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
       "entryId": "plugin.tvvoo",
       "sha256": "ab426fb717e2c54f22552813551c76e36d0b16284e55dd82863e91ffbf4f5b46",
       "upstream": "https://raw.githubusercontent.com/tvmatik/nuviotr-live/dd4110ba7963f19f0471ee33ac9830ab484314ab/providers/tvvoo.js",
@@ -1608,9 +1643,149 @@
     },
     {
       "sourceId": "P05",
+      "entryId": "ultrafilmizle",
+      "sha256": "ebd2dc20f02ba97f257440881172688af642376fda33f4085e25b871d5cb3129",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/ultrafilmizle.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "venusfilmizle",
+      "sha256": "231923b11af42b2e9e4e12cd244d405bb98e54a6ae79306ccfc8c16a6c020e96",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/venusfilmizle.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "vidcloud",
+      "sha256": "5f0c10662ae95864322f0264a3bc6fe95f24020b0b562df83dc993082327fc67",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/vidcloud.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "vidrift",
+      "sha256": "712be94c67d34bc65adcdac939893135f629887f8c602a217652986708b4d6b6",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/vidrift.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "vixsrc",
+      "sha256": "3b0699bc79bf44ddb952b335073058044bef4931b75f3f18b850d08f3f4b024b",
+      "upstream": "https://raw.githubusercontent.com/justemir84/nuvio-dexter-plugin/c08991d8fec64b4527681897ed6f2914b40fd77a/providers/vixsrc.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
       "entryId": "csnuvio-watch2movies",
       "sha256": "f424a231398b31a6b4685dacfcf86436719e9cefb1b7177b2eafcbcee7a30964",
       "upstream": "https://raw.githubusercontent.com/csprofesor/csnuvio/799d3b16bd345027314593674be603683a492da3/providers/watch2movies.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "webdramaturkey2",
+      "sha256": "38c34689e8deed2911b83f11ec746c90a35da66003b137788b818fc372890ae0",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/webdramaturkey2.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "webfilmizle",
+      "sha256": "dba030806d2b35a5ae3fd3e7e8330de96d8d1b6a1cee7e2894921e7a902366da",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/webfilmizle.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "weboo",
+      "sha256": "1a7d715d8dd9669802b0a8516e695140422390eda0066e8a46f346c779800f18",
+      "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/weboo.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-7reels",
+      "sha256": "b59aadf8f7a92d0dff83e5f081a3b5262048d2f2d3456f053327f968f8337d00",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-7reels.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-bingebang",
+      "sha256": "022882790c2539a064e2eed17a42cca56f3cfdf7e094363fb88eaf04a18815ec",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-bingebang.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-cinecat",
+      "sha256": "4867ffa9c5266f9ddc5aaf172b114951161ca3eedf87c3cd7068598cf70bae03",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-cinecat.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-cinestream",
+      "sha256": "07c2c803e0b394f684442a5a5f764454096ba895a29fc192442b405114b5eb8c",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-cinestream.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-clipbox",
+      "sha256": "960d487f6bb34347191f13994eda8cec737b1f26893efbdb0067a3ac0b747196",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-clipbox.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-flixnetwork",
+      "sha256": "8a17f50f0f40a99a7d5ba036111e163831ebc60856d105bca6276155cfadb1d2",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-flixnetwork.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-mapple",
+      "sha256": "af1c2ce6dd720f4590f8736e79357c766fa318041a91300bb9c0f2e2a27182fa",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-mapple.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-newtane",
+      "sha256": "362b7bffb360c606637e6e90e4f5a7a0d72e16954f9066409270d3c1d872588d",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-newtane.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-velarium",
+      "sha256": "de0285c18dfc744d0b1b0b62730060b5cc12f2827b0f2782175ae4c67c4fa243",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-velarium.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiocinema-watch2movies",
+      "sha256": "58fa2c0bcd7fe3fc57ea871ad613d0c94c86d708431811166e8f465a8024a0be",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/wiocinema/providers/wiocinema-watch2movies.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-animecix",
+      "sha256": "312723b082f6dc645ff7bed57cfdd90074eb9e7dba5902c4efda91db46557127",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-animecix.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-cizgimax",
+      "sha256": "849c00b74954cba6696d50e2eb31ec3121ab808d9265c085603c992e3140d4af",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-cizgimax.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
     },
     {
@@ -1646,6 +1821,13 @@
       "entryId": "isaidub",
       "sha256": "9480e4359f8c6630705c0e06d7521d50659b49c4794b9d686bb721a5fd3dd7a9",
       "upstream": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/83f0d168cef7a8c759897e6474e7dbf748ec04c0/src/providers/isaidub.js",
+      "distribution": "MIRRORED_WITH_PERMISSION"
+    },
+    {
+      "sourceId": "P25",
+      "entryId": "xdmovies",
+      "sha256": "f5214dda1b0e7e0492a4ef3c64c369908c6efe238cf432b97a88fbb149221ec4",
+      "upstream": "https://raw.githubusercontent.com/Abinanthankv/NuvioRepo/83f0d168cef7a8c759897e6474e7dbf748ec04c0/src/providers/xdmovies.js",
       "distribution": "MIRRORED_WITH_PERMISSION"
     },
     {
