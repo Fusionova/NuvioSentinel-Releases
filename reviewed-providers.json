@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "revision": "c4f7c6622fdf",
+  "revision": "71f786a4642a",
   "scope": "SECURITY_REVIEW_METADATA_ONLY_NOT_INSTALLABLE",
   "providers": [
     {
@@ -1776,6 +1776,90 @@
     },
     {
       "sourceId": "P05",
+      "entryId": "wiosinema-dizibox",
+      "sha256": "97d10d5099ba668129632cf4df84e29f00e4acbdd176aaef0252b1e3f008ad83",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-dizibox.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-dizimom",
+      "sha256": "d1e070d7eec4a972752c73cbb9be8f376800f290303d9864660d335d86d939ae",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-dizimom.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-filmmakinesi",
+      "sha256": "687ae870007385ecf4a763d263301f14c5feac881259eb664b2d7c43b6b1f2a7",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-filmmakinesi.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-filmmodu",
+      "sha256": "581f46f7e1cc1521662d8f0e3102d3f9b8c89959652139712853d8f839ceeaf7",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-filmmodu.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-hdfilmcehennemi",
+      "sha256": "df272fab3cd074ca8692efe9da6c57869862d01a59fdb2550668594cdb5c1faa",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-hdfilmcehennemi.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-hdfilmdelisi",
+      "sha256": "85a6a926a7e745637001ef8505b5df1523de892215ea754753ab52d1713ccbe3",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-hdfilmdelisi.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-hexa",
+      "sha256": "3a2d4ec48f4a91dc8928ea8c1ef5fc2dbd23a598b16c688b24c4c0f73a2fe727",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-hexa.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-setfilmizle",
+      "sha256": "843e08264580405b41071c5713a495c971996a65551b0d41675499bd07c1b008",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-setfilmizle.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-vidcore",
+      "sha256": "1ff2db3d583a3c74917afd27c0ee605d3f52e934d4286e7a070701c1a4a1fea9",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-vidcore.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-vidfastpro",
+      "sha256": "fc5608b9d92fa7e26fc9719f70b4e3cf4579fa3e11ed7926b10379e53c67f6c3",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-vidfastpro.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-vidup",
+      "sha256": "333d904baf4f0bae96a574a8198cbe58aee9346eb22a9a43084ea034d53adec0",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-vidup.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
+      "entryId": "wiosinema-xpass",
+      "sha256": "a5d279c190eba54c3ffa3c6433ec469c7ea837d9515d26eadf37e9c09bd1105e",
+      "upstream": "https://raw.githubusercontent.com/Wiojelt/Nuvio-Addons/3434efa0a9b6a2f8d76290a142834a7512b72349/providers/wiosinema-xpass.js",
+      "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P05",
       "entryId": "yerlidiziler",
       "sha256": "3b0c3f77e14d7741e9bbe2e057256fe4dcaf4199bf63db797bf6a26fd9b64314",
       "upstream": "https://raw.githubusercontent.com/F0Rextasy/bigbullapp-cs/e8cec2b263f01c2054726263a8161af49f26afe5/nuvio/providers/yerlidiziler.js",
@@ -2298,6 +2382,13 @@
       "sha256": "931d0f342ef8090b3bc4e56ccec5f79fba95137dd8a723b714aee60b57674fa5",
       "upstream": "https://raw.githubusercontent.com/mooncrown04/nuviotr/bc7e20bf1a6929f6637867b03145b0e18bdd2c55/providers/vidlink.js",
       "distribution": "PINNED_PROVENANCE_ONLY"
+    },
+    {
+      "sourceId": "P20",
+      "entryId": "animecix",
+      "sha256": "068363c12afc5967dcea87f320dc77e7f5504d99b8da69769e1b84ad161ad338",
+      "upstream": "https://raw.githubusercontent.com/fmustafayaman/turkish-nuvio/20206fd6a947ac262f98e5e4ce621c7b06e232d0/providers/animecix.js",
+      "distribution": "MIRRORED_WITH_PERMISSION"
     },
     {
       "sourceId": "P21",
